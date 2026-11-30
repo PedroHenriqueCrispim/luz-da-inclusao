@@ -6,9 +6,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pedro Crispim</title>
-<meta name="description" content="Líder do ministério de inclusão da igreja e criador do Projeto Luz da Inclusão. Deus mandou a gente amar as pessoas, e Ele não faz distinção de ninguém.">
+<meta name="description" content="Líder do ministério de inclusão da igreja e criador do Projeto Luz da Inclusão. Deus mandou a gente amar todo mundo, sem distinção.">
 <link rel="canonical" href="https://projetoluzdainclusao.com.br/pedro-crispim/">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#0F1B4C">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="pt_BR">
@@ -32,12 +32,15 @@
 @font-face { font-family: "Texto"; src: url("fontes/inter-semibold.woff") format("woff"); font-weight: 600; font-display: swap; }
 
 :root {
-  --preto: #0a0a0a;
-  --cartao: #161616;
-  --cartao-2: #1f1f1f;
-  --linha: #2b2b2b;
-  --branco: #ffffff;
-  --cinza: #a6a6a6;
+  --preto: #0F1B4C;      /* noite (fundo) */
+  --cartao: #18265e;
+  --cartao-2: #1f2e6c;
+  --linha: #2a3a78;
+  --branco: #FAF5EA;     /* creme (texto) */
+  --cinza: #b7bdd6;
+  --vermelho: #FFC83D;   /* amarelo (destaque) */
+  --sobre: #121633;      /* tinta (texto sobre o amarelo) */
+  --num: #2448B8;        /* azul (número do versículo) */
   --titulo: "Titulo", "Helvetica Neue", Arial, sans-serif;
   --texto: "Texto", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   color-scheme: dark;
@@ -61,7 +64,7 @@ a { color: inherit; }
 .topo { position: relative; overflow: hidden; }
 .topo > img { width: 100%; height: auto; aspect-ratio: 4 / 4.7; object-fit: cover; object-position: 50% 30%; animation: zoom 1.4s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
-.topo::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(to bottom, rgba(10,10,10,0), rgba(10,10,10,.75) 55%, var(--preto)); }
+.topo::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(to bottom, rgba(15,27,76,0), rgba(15,27,76,.78) 55%, var(--preto)); }
 .selo { position: absolute; top: max(14px, env(safe-area-inset-top)); left: 16px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px 4px 4px; border-radius: 999px; background: rgba(10,10,10,.55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: .8rem; font-weight: 600; }
 .selo img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
 .selo i { width: 8px; height: 8px; border-radius: 50%; background: var(--branco); box-shadow: 0 0 0 0 rgba(255,255,255,.6); animation: pulsa 2s infinite; }
@@ -69,7 +72,7 @@ a { color: inherit; }
 .topo__nome { position: absolute; left: 16px; right: 16px; bottom: 6px; z-index: 2; }
 .topo h1 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: clamp(3.6rem, 18.5vw, 5.4rem); line-height: .88; letter-spacing: -0.045em; }
 .topo__linha { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.etiqueta { padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); font-size: .78rem; font-weight: 600; white-space: nowrap; }
+.etiqueta { padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(250,245,234,.38); font-size: .78rem; font-weight: 600; white-space: nowrap; }
 
 /* Sobre */
 .sobre { margin-top: 24px; }
@@ -88,20 +91,13 @@ a { color: inherit; }
 .cartao__txt span { display: block; color: var(--cinza); font-size: .86rem; overflow-wrap: anywhere; }
 .cartao__seta { width: 18px; height: 18px; color: var(--cinza); flex-shrink: 0; transition: transform .15s ease; }
 .cartao:hover .cartao__seta { transform: translateX(3px); color: var(--branco); }
-.cartao--destaque { background: var(--branco); color: var(--preto); min-height: 76px; }
-.cartao--destaque:hover { background: #ececec; }
-.cartao--destaque .cartao__ico { background: var(--preto); color: var(--branco); }
-.cartao--destaque .cartao__txt span, .cartao--destaque .cartao__seta { color: #555; }
-
-/* Já falei para */
-.falei { margin-top: 30px; }
-.falei ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.42fr) minmax(0, 1fr); gap: 8px; }
-.falei li { padding: 14px 10px 13px 12px; border-radius: 18px; border: 1px solid var(--linha); min-width: 0; }
-.falei b { display: block; font-family: var(--titulo); font-weight: 900; font-size: clamp(.92rem, 4.1vw, 1.08rem); letter-spacing: -0.025em; line-height: 1.1; white-space: nowrap; }
-.falei span { display: block; margin-top: 4px; color: var(--cinza); font-size: .82rem; }
+.cartao--destaque { background: var(--vermelho); color: var(--sobre); min-height: 76px; }
+.cartao--destaque:hover { background: #f5bb27; }
+.cartao--destaque .cartao__ico { background: var(--sobre); color: var(--vermelho); }
+.cartao--destaque .cartao__txt span, .cartao--destaque .cartao__seta { color: rgba(18,22,51,.78); }
 
 /* Faixa que corre */
-.faixa { margin: 34px 0 0; overflow: hidden; background: var(--branco); color: var(--preto); transform: rotate(-2deg); margin-left: -12px; margin-right: -12px; }
+.faixa { margin: 34px 0 0; overflow: hidden; background: var(--vermelho); color: var(--sobre); transform: rotate(-2deg); margin-left: -12px; margin-right: -12px; }
 .faixa__trilho { display: flex; width: max-content; animation: corre 22s linear infinite; }
 .faixa span { padding: 11px 0; font-family: var(--titulo); font-weight: 900; font-size: 1.05rem; letter-spacing: -0.01em; text-transform: uppercase; white-space: nowrap; }
 .faixa span::after { content: "•"; margin: 0 16px; }
@@ -119,10 +115,10 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
 
 /* Versículo */
 .versiculo { margin-top: 36px; padding: 24px 22px 26px; border-radius: 26px; background: var(--branco); color: var(--preto); position: relative; overflow: hidden; }
-.versiculo__num { font-family: var(--titulo); font-weight: 900; font-size: 6.2rem; line-height: .8; letter-spacing: -0.06em; }
+.versiculo__num { color: var(--num); font-family: var(--titulo); font-weight: 900; font-size: 6.2rem; line-height: .8; letter-spacing: -0.06em; }
 .versiculo__livro { margin-top: 10px; font-family: var(--titulo); font-weight: 900; font-size: 1.2rem; letter-spacing: -0.02em; text-transform: uppercase; }
 .versiculo blockquote { margin: 12px 0 0; font-size: 1.08rem; line-height: 1.5; font-weight: 600; }
-.versiculo small { display: block; margin-top: 12px; color: #555; font-size: .8rem; }
+.versiculo small { display: block; margin-top: 12px; color: #5b6180; font-size: .8rem; }
 
 .fim { margin-top: 16px; }
 .rodape { margin-top: 30px; text-align: center; color: var(--cinza); font-size: .8rem; }
@@ -138,8 +134,7 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
 <main class="pagina">
 
   <header class="topo">
-    <img src="img/topo.jpg" width="960" height="1198" alt="Pedro sorrindo com o microfone na mão, num palco, com jovens levantando a mão.">
-    <span class="selo"><img src="img/perfil.jpg" width="320" height="320" alt="">@pedro_crispiim <i></i></span>
+    <img src="img/topo.jpg" width="960" height="1200" alt="Pedro pregando no palco, com a mão erguida.">
     <div class="topo__nome">
       <h1 class="sobe">Pedro<br>Crispim</h1>
       <div class="topo__linha sobe d1">
@@ -153,8 +148,8 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
   <div class="miolo">
 
     <section class="sobre sobe d2" aria-label="Sobre mim">
-      <p class="frase">Deus mandou a gente amar as pessoas. E Ele não faz distinção de ninguém.</p>
-      <p class="bio">Sou líder do ministério de inclusão da minha igreja e criei o Projeto Luz da Inclusão, para que nenhuma criança e nenhuma pessoa com deficiência fique de fora.</p>
+      <p class="frase">Deus mandou a gente amar todo mundo. Sem distinção.</p>
+      <p class="bio">Sou líder do ministério de inclusão da minha igreja e criei o Projeto Luz da Inclusão, para que ninguém fique de fora. Já preguei para crianças e adolescentes e dei palestra em escola.</p>
     </section>
 
     <nav class="acoes" aria-label="Links">
@@ -180,34 +175,26 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
       </a>
     </nav>
 
-    <section class="falei sobe d5" aria-labelledby="t-falei">
-      <h2 id="t-falei">Já falei para</h2>
-      <ul>
-        <li><b>Crianças</b><span>na igreja</span></li>
-        <li><b>Adolescentes</b><span>na igreja</span></li>
-        <li><b>Escola</b><span>palestra</span></li>
-      </ul>
-    </section>
   </div>
 
   <div class="faixa" aria-hidden="true">
     <div class="faixa__trilho">
-      <span>Amar gente</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span>
-      <span>Amar gente</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span>
+      <span>Amar todo mundo</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span>
+      <span>Amar todo mundo</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span>
     </div>
   </div>
 
   <div class="miolo">
     <section class="galeria" aria-labelledby="t-fotos">
-      <div class="galeria__topo"><h2 id="t-fotos">Por aí</h2><span class="galeria__dica">deslize →</span></div>
+      <div class="galeria__topo"><h2 id="t-fotos">Momentos</h2><span class="galeria__dica">deslize →</span></div>
       <div class="carrossel">
-        <img src="img/f1-laranja.jpg" width="720" height="900" alt="Pedro de camiseta laranja falando ao microfone." loading="lazy">
-        <img src="img/f2-palco.jpg" width="720" height="900" alt="Pedro de camiseta branca pregando num palco azul." loading="lazy">
-        <img src="img/f3-risada.jpg" width="720" height="900" alt="Pedro rindo atrás do púlpito." loading="lazy">
-        <img src="img/f4-jesus-33.jpg" width="720" height="900" alt="Pedro de costas, com uma camiseta escrita Jesus C. 33." loading="lazy">
-        <img src="img/f5-jovens.jpg" width="720" height="901" alt="Pedro falando para um grupo de jovens." loading="lazy">
-        <img src="img/f6-pregando.jpg" width="720" height="900" alt="Pedro pregando ao lado do púlpito." loading="lazy">
-        <img src="img/f7-sorriso.jpg" width="720" height="900" alt="Pedro sorrindo e fazendo hang loose, de camiseta laranja." loading="lazy">
+        <img src="img/maoslevantadas.jpg" width="720" height="900" alt="Pedro sorrindo com o microfone, com jovens levantando a mão." loading="lazy">
+        <img src="img/palco.jpg" width="720" height="900" alt="Pedro no palco azul, visto da plateia." loading="lazy">
+        <img src="img/acampamento.jpg" width="720" height="900" alt="Pedro falando num acampamento, com o celular na mão." loading="lazy">
+        <img src="img/explicando.jpg" width="720" height="900" alt="Pedro explicando com as mãos, de camiseta branca." loading="lazy">
+        <img src="img/jesus33.jpg" width="720" height="900" alt="Pedro de costas, com uma camiseta escrita Jesus C. 33." loading="lazy">
+        <img src="img/maos.jpg" width="720" height="900" alt="Pedro falando no púlpito." loading="lazy">
+        <img src="img/plateia.jpg" width="720" height="900" alt="Pedro pregando para jovens sentados." loading="lazy">
       </div>
     </section>
 
