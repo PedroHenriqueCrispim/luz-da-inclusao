@@ -19,8 +19,8 @@
  *   SITE_ORIGEM    endereço do site sem barra no fim (teste: https://pedrohenriquecrispim.github.io)
  *   INDEXAR        "sim" deixa o Google indexar; "nao" (área de teste) pede para o Google ignorar
  *   DOMINIO        domínio próprio (grava o arquivo CNAME que o GitHub Pages usa). Vazio = sem domínio.
- *   Arquivos soltos na raiz do repositório (PDFs, imagens) e a pasta kids/ são copiados para o site,
- *   para os links antigos continuarem funcionando.
+ *   Arquivos soltos na raiz do repositório (PDFs, imagens) e as pastas kids/ e pedro-crispim/ são copiados
+ *   para o site, para os links antigos continuarem funcionando.
  *   DADOS_ARQUIVO  (só para teste local) arquivo JSON no lugar da porta
  */
 
@@ -242,7 +242,10 @@ async function gravarArquivos(d, portal, versao) {
   await copiarArquivosAntigos();
 }
 
-/** PDFs, imagens e a pasta kids/ que já estavam no repositório continuam com o mesmo endereço. */
+/** Pastas da raiz do repositório que vão inteiras para o site (lista fechada, por segurança). */
+const PASTAS_COPIADAS = ['kids', 'pedro-crispim'];
+
+/** PDFs, imagens e as pastas kids/ e pedro-crispim/ que estão no repositório continuam com o mesmo endereço. */
 async function copiarArquivosAntigos() {
   const itens = await readdir(RAIZ_REPO, { withFileTypes: true });
   let n = 0;
@@ -250,12 +253,12 @@ async function copiarArquivosAntigos() {
     if (it.isFile() && /^[a-z0-9._-]+\.(pdf|png|jpe?g|webp|gif|svg|ico)$/i.test(it.name)) {
       await cp(join(RAIZ_REPO, it.name), join(SAIDA, it.name));
       n++;
-    } else if (it.isDirectory() && it.name === 'kids') {
-      await cp(join(RAIZ_REPO, 'kids'), join(SAIDA, 'kids'), { recursive: true });
+    } else if (it.isDirectory() && PASTAS_COPIADAS.includes(it.name)) {
+      await cp(join(RAIZ_REPO, it.name), join(SAIDA, it.name), { recursive: true });
       n++;
     }
   }
-  console.log(`Arquivos antigos copiados (PDFs, imagens, kids): ${n}.`);
+  console.log(`Arquivos antigos copiados (PDFs, imagens, ${PASTAS_COPIADAS.join(', ')}): ${n}.`);
 }
 
 /* ------------------------------------------------------------------ Fontes no próprio site */
@@ -401,7 +404,7 @@ async function gerarArquivosGoogle(rotas, portal, versao, geradoEm) {
   if (ORIGEM) {
     const dia = String(geradoEm || new Date().toISOString()).slice(0, 10);
     const urls = rotas.map((r) => `<url><loc>${esc(urlCompleta(r))}</loc><lastmod>${dia}</lastmod></url>`)
-      .concat(`<url><loc>${esc(ORIGEM + BASE + 'kids/')}</loc><lastmod>${dia}</lastmod></url>`).join('\n');
+      .concat(PASTAS_COPIADAS.map((p) => `<url><loc>${esc(ORIGEM + BASE + p + '/')}</loc><lastmod>${dia}</lastmod></url>`)).join('\n');
     await gravar('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
   }
   // O robots.txt só vale quando o site estiver na raiz do domínio (Etapa 6).
