@@ -75,10 +75,34 @@ a { color: inherit; }
 .etiqueta { padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(250,245,234,.38); font-size: .78rem; font-weight: 600; white-space: nowrap; }
 
 /* Atalhos (logo abaixo do nome) */
-.redes { margin-top: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.redes { margin-top: 18px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
 .redes a { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 6px 10px; border-radius: 18px; background: var(--cartao); border: 1px solid var(--linha); color: var(--branco); text-decoration: none; font-size: .8rem; font-weight: 600; transition: background .2s; }
 .redes a:hover { background: var(--cartao-2); }
 .redes svg { width: 24px; height: 24px; color: var(--vermelho); }
+
+/* O projeto */
+.projeto { margin-top: 34px; }
+.projeto__intro { margin: 10px 0 0; color: var(--cinza); font-size: 1rem; }
+.vitrine { position: relative; display: block; margin-top: 12px; padding: 20px 20px 18px; border-radius: 24px; background: var(--cartao); border: 1px solid var(--linha); color: var(--branco); text-decoration: none; overflow: hidden; transition: background .2s; }
+.vitrine__topo { display: flex; align-items: center; gap: 12px; }
+.vitrine__ico { width: 48px; height: 48px; border-radius: 15px; background: var(--vermelho); color: var(--sobre); display: grid; place-items: center; flex-shrink: 0; }
+.vitrine__ico svg { width: 26px; height: 26px; }
+.vitrine__nome { font-family: var(--titulo); font-weight: 900; font-size: 1.55rem; letter-spacing: -0.02em; line-height: 1; }
+.vitrine__txt { display: block; margin-top: 12px; color: var(--cinza); font-size: .98rem; line-height: 1.5; }
+.vitrine__chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.vitrine__chips span { padding: 4px 10px; border-radius: 999px; background: rgba(250,245,234,.08); border: 1px solid var(--linha); font-size: .76rem; font-weight: 600; }
+.vitrine--kids { background: #1d3a8f; border-color: #2d4fae; }
+.vitrine--kids::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: linear-gradient(90deg, #FFC83D 0 25%, #E04A3F 25% 50%, #2E9A6B 50% 75%, #6f8cf0 75%); }
+.vitrine--kids .vitrine__ico { background: var(--branco); color: #1d3a8f; }
+.vitrine--kids .vitrine__txt { color: #d3dbf5; }
+
+.vitrine__botoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 16px; }
+.vitrine__ir { display: inline-block; padding: 10px 16px; border-radius: 999px; background: var(--vermelho); color: var(--sobre); font-weight: 700; font-size: .92rem; text-decoration: none; }
+.vitrine__ig { display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px; border-radius: 999px; border: 1.5px solid var(--vermelho); color: var(--branco); font-weight: 700; font-size: .9rem; text-decoration: none; }
+.vitrine__ig svg { width: 18px; height: 18px; color: var(--vermelho); }
+.passagem { margin: 14px 0 0; padding: 2px 0 2px 16px; border-left: 4px solid var(--vermelho); }
+.passagem p { margin: 0; color: var(--cinza); font-size: 1rem; line-height: 1.55; }
+.passagem cite { display: block; margin-top: 8px; font-style: normal; font-weight: 700; font-size: .85rem; color: var(--vermelho); }
 
 /* Sobre */
 .sobre { margin-top: 24px; }
@@ -126,13 +150,6 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
 .versiculo blockquote { margin: 12px 0 0; font-size: 1.08rem; line-height: 1.5; font-weight: 600; }
 .versiculo small { display: block; margin-top: 12px; color: #5b6180; font-size: .8rem; }
 
-/* Outros versículos (deslizar) */
-.palavra { margin-top: 30px; }
-.vers { margin-top: 14px; display: grid; gap: 10px; }
-.vers figure { margin: 0; padding: 20px 20px 22px 26px; border-radius: 22px; background: var(--cartao); border: 1px solid var(--linha); position: relative; overflow: hidden; }
-.vers figure::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--vermelho); }
-.vers figcaption { font-family: var(--titulo); font-weight: 900; font-size: 1.35rem; letter-spacing: -0.02em; color: var(--vermelho); line-height: 1.05; }
-.vers blockquote { margin: 10px 0 0; font-size: 1rem; line-height: 1.5; font-weight: 600; }
 
 .rodape { margin-top: 30px; text-align: center; color: var(--cinza); font-size: .8rem; }
 .rodape p { margin: 0; }
@@ -162,52 +179,49 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
 
     <nav class="redes sobe d1" aria-label="Redes">
       <a href="https://wa.me/5511958122711?text=Oi%2C%20Pedro!%20Vim%20pelo%20seu%20link%20e%20queria%20conversar%20com%20voc%C3%AA." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
-      <a href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener" aria-label="Instagram do projeto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
       <a href="https://www.linkedin.com/in/pedro-henrique-crispim-795049257/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><span>LinkedIn</span></a>
     </nav>
 
-    <section class="sobre sobe d2" aria-label="Sobre mim">
+    <section class="sobre sobe d2" aria-label="A mensagem">
       <p class="frase">Deus mandou a gente amar todo mundo. Sem distinção.</p>
-      <p class="bio">Sou líder do ministério de inclusão da minha igreja e criei o Projeto Luz da Inclusão, para que ninguém fique de fora. Já preguei para crianças e adolescentes e dei palestra em escola.</p>
+      <blockquote class="passagem"><p>“Jesus respondeu: ‘Ame ao Senhor, o seu Deus, com todo o seu coração, com toda a sua alma e com todo o seu entendimento’. Este é o primeiro e maior mandamento. E o segundo é semelhante a ele: ‘Ame ao seu próximo como a você mesmo’.”</p><cite>Mateus 22:37-39 · NVI</cite></blockquote>
     </section>
 
-    <nav class="acoes" aria-label="Links">
-      <a class="cartao cartao--destaque sobe d3" href="https://wa.me/5511958122711?text=Oi%2C%20Pedro!%20Vim%20pelo%20seu%20link%20e%20queria%20conversar%20com%20voc%C3%AA." target="_blank" rel="noopener">
-        <span class="cartao__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
-        <span class="cartao__txt"><b>Vamos conversar?</b><span>Palestras, ministrações ou só trocar uma ideia</span></span>
-        <svg class="cartao__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <a class="cartao sobe d4" href="https://projetoluzdainclusao.com.br/" target="_blank" rel="noopener">
-        <span class="cartao__ico"><svg viewBox="40 40 160 225" fill="none" stroke="currentColor" aria-hidden="true"><path d="M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z" stroke-width="16" stroke-linejoin="round"/><path d="M86 222h68M98 246h44" stroke-width="16" stroke-linecap="round"/></svg></span>
-        <span class="cartao__txt"><b>Projeto Luz da Inclusão</b><span>Conteúdos e materiais grátis</span></span>
-        <svg class="cartao__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <a class="cartao sobe d4" href="https://projetoluzdainclusao.com.br/kids/" target="_blank" rel="noopener">
-        <span class="cartao__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></span>
-        <span class="cartao__txt"><b>Luz Kids</b><span>Histórias e atividades para crianças</span></span>
-        <svg class="cartao__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-    </nav>
+
+    <section class="projeto" aria-labelledby="t-proj">
+      <h2 id="t-proj">O projeto</h2>
+      <p class="projeto__intro">O que eu vivo na igreja virou um projeto aberto para qualquer família, igreja ou escola.</p>
+
+      <div class="vitrine">
+        <span class="vitrine__topo"><span class="vitrine__ico"><svg viewBox="40 40 160 225" fill="none" stroke="currentColor" aria-hidden="true"><path d="M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z" stroke-width="16" stroke-linejoin="round"/><path d="M86 222h68M98 246h44" stroke-width="16" stroke-linecap="round"/></svg></span><span class="vitrine__nome">Luz da Inclusão</span></span>
+        <span class="vitrine__txt">Para pais, líderes e professores: entender o autismo, o TDAH e a síndrome de Down e incluir de verdade.</span>
+        <span class="vitrine__chips"><span>Guias simples</span><span>Materiais grátis em PDF</span><span>Fé e inclusão</span></span>
+        <span class="vitrine__botoes"><a class="vitrine__ir" href="https://projetoluzdainclusao.com.br/" target="_blank" rel="noopener">Abrir o portal →</a><a class="vitrine__ig" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Seguir no Instagram</a></span>
+      </div>
+
+      <div class="vitrine vitrine--kids">
+        <span class="vitrine__topo"><span class="vitrine__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></span><span class="vitrine__nome">Luz Kids</span></span>
+        <span class="vitrine__txt">Para as crianças: histórias da Bíblia e atividades feitas para todo mundo conseguir participar.</span>
+        <span class="vitrine__chips"><span>Livrinhos</span><span>Atividades para imprimir</span><span>Histórias bíblicas</span></span>
+        <span class="vitrine__botoes"><a class="vitrine__ir" href="https://projetoluzdainclusao.com.br/kids/" target="_blank" rel="noopener">Abrir o Luz Kids →</a></span>
+      </div>
+    </section>
 
   </div>
 
   <div class="faixa" aria-hidden="true">
     <div class="faixa__trilho">
-      <span>Amar todo mundo</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span>
-      <span>Amar todo mundo</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span>
+      <span>Amar todo mundo</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span><span>Para mim o viver é Cristo e o morrer é lucro</span>
+      <span>Amar todo mundo</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span><span>Para mim o viver é Cristo e o morrer é lucro</span>
     </div>
   </div>
 
   <div class="miolo">
     <section class="galeria" aria-labelledby="t-fotos">
-      <div class="galeria__topo"><h2 id="t-fotos">Momentos</h2><span class="galeria__dica">deslize →</span></div>
+      <div class="galeria__topo"><h2 id="t-fotos">Servindo</h2><span class="galeria__dica">deslize →</span></div>
       <div class="carrossel">
         <img src="img/maoslevantadas.jpg" width="720" height="900" alt="Pedro sorrindo com o microfone, com jovens levantando a mão." loading="lazy">
         <img src="img/palco.jpg" width="720" height="900" alt="Pedro no palco azul, visto da plateia." loading="lazy">
-        <img src="img/acampamento.jpg" width="720" height="900" alt="Pedro falando num acampamento, com o celular na mão." loading="lazy">
-        <img src="img/explicando.jpg" width="720" height="900" alt="Pedro explicando com as mãos, de camiseta branca." loading="lazy">
-        <img src="img/jesus33.jpg" width="720" height="900" alt="Pedro de costas, com uma camiseta escrita Jesus C. 33." loading="lazy">
-        <img src="img/maos.jpg" width="720" height="900" alt="Pedro falando no púlpito." loading="lazy">
         <img src="img/plateia.jpg" width="720" height="900" alt="Pedro pregando para jovens sentados." loading="lazy">
       </div>
     </section>
@@ -217,14 +231,6 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
       <div class="versiculo__livro">Provérbios</div>
       <blockquote>“Instrua a criança segundo os objetivos que você tem para ela, e mesmo com o passar dos anos não se desviará deles.”</blockquote>
       <small>NVI · o versículo que eu carrego na pele</small>
-    </section>
-
-    <section class="palavra" aria-labelledby="t-vers">
-      <h2 id="t-vers">O que me move</h2>
-      <div class="vers">
-        <figure><figcaption>Mateus 22:37-39</figcaption><blockquote>“Jesus respondeu: ‘Ame ao Senhor, o seu Deus, com todo o seu coração, com toda a sua alma e com todo o seu entendimento’. Este é o primeiro e maior mandamento. E o segundo é semelhante a ele: ‘Ame ao seu próximo como a você mesmo’.”</blockquote></figure>
-        <figure><figcaption>Filipenses 1:21</figcaption><blockquote>“Porque para mim o viver é Cristo e o morrer é lucro.”</blockquote></figure>
-      </div>
     </section>
 
 
