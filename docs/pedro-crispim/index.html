@@ -62,7 +62,7 @@ a { color: inherit; }
 
 /* Topo */
 .topo { position: relative; overflow: hidden; }
-.topo > img { width: 100%; height: auto; aspect-ratio: 4 / 4.7; object-fit: cover; object-position: 50% 30%; animation: zoom 1.4s cubic-bezier(.2,.7,.2,1) both; }
+.topo > img { width: 100%; height: auto; aspect-ratio: 4 / 4.2; object-fit: cover; object-position: 50% 30%; animation: zoom 1.4s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
 .topo::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(to bottom, rgba(15,27,76,0), rgba(15,27,76,.78) 55%, var(--preto)); }
 .selo { position: absolute; top: max(14px, env(safe-area-inset-top)); left: 16px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px 4px 4px; border-radius: 999px; background: rgba(10,10,10,.55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: .8rem; font-weight: 600; }
@@ -73,6 +73,12 @@ a { color: inherit; }
 .topo h1 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: clamp(3.6rem, 18.5vw, 5.4rem); line-height: .88; letter-spacing: -0.045em; }
 .topo__linha { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .etiqueta { padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(250,245,234,.38); font-size: .78rem; font-weight: 600; white-space: nowrap; }
+
+/* Atalhos (logo abaixo do nome) */
+.redes { margin-top: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.redes a { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 6px 10px; border-radius: 18px; background: var(--cartao); border: 1px solid var(--linha); color: var(--branco); text-decoration: none; font-size: .8rem; font-weight: 600; transition: background .2s; }
+.redes a:hover { background: var(--cartao-2); }
+.redes svg { width: 24px; height: 24px; color: var(--vermelho); }
 
 /* Sobre */
 .sobre { margin-top: 24px; }
@@ -120,7 +126,14 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
 .versiculo blockquote { margin: 12px 0 0; font-size: 1.08rem; line-height: 1.5; font-weight: 600; }
 .versiculo small { display: block; margin-top: 12px; color: #5b6180; font-size: .8rem; }
 
-.fim { margin-top: 16px; }
+/* Outros versículos (deslizar) */
+.palavra { margin-top: 30px; }
+.vers { margin-top: 14px; display: grid; gap: 10px; }
+.vers figure { margin: 0; padding: 20px 20px 22px 26px; border-radius: 22px; background: var(--cartao); border: 1px solid var(--linha); position: relative; overflow: hidden; }
+.vers figure::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--vermelho); }
+.vers figcaption { font-family: var(--titulo); font-weight: 900; font-size: 1.35rem; letter-spacing: -0.02em; color: var(--vermelho); line-height: 1.05; }
+.vers blockquote { margin: 10px 0 0; font-size: 1rem; line-height: 1.5; font-weight: 600; }
+
 .rodape { margin-top: 30px; text-align: center; color: var(--cinza); font-size: .8rem; }
 .rodape p { margin: 0; }
 
@@ -147,6 +160,12 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
 
   <div class="miolo">
 
+    <nav class="redes sobe d1" aria-label="Redes">
+      <a href="https://wa.me/5511958122711?text=Oi%2C%20Pedro!%20Vim%20pelo%20seu%20link%20e%20queria%20conversar%20com%20voc%C3%AA." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
+      <a href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener" aria-label="Instagram do projeto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+      <a href="https://www.linkedin.com/in/pedro-henrique-crispim-795049257/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><span>LinkedIn</span></a>
+    </nav>
+
     <section class="sobre sobe d2" aria-label="Sobre mim">
       <p class="frase">Deus mandou a gente amar todo mundo. Sem distinção.</p>
       <p class="bio">Sou líder do ministério de inclusão da minha igreja e criei o Projeto Luz da Inclusão, para que ninguém fique de fora. Já preguei para crianças e adolescentes e dei palestra em escola.</p>
@@ -163,14 +182,9 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
         <span class="cartao__txt"><b>Projeto Luz da Inclusão</b><span>Conteúdos e materiais grátis</span></span>
         <svg class="cartao__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
-      <a class="cartao sobe d4" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener">
-        <span class="cartao__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span>
-        <span class="cartao__txt"><b>Instagram do projeto</b><span>@projetoluzdainclusao</span></span>
-        <svg class="cartao__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <a class="cartao sobe d5" href="https://www.linkedin.com/in/pedro-henrique-crispim-795049257/" target="_blank" rel="noopener">
-        <span class="cartao__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
-        <span class="cartao__txt"><b>LinkedIn</b><span>Engenharia de software e dados</span></span>
+      <a class="cartao sobe d4" href="https://projetoluzdainclusao.com.br/kids/" target="_blank" rel="noopener">
+        <span class="cartao__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></span>
+        <span class="cartao__txt"><b>Luz Kids</b><span>Histórias e atividades para crianças</span></span>
         <svg class="cartao__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
     </nav>
@@ -205,11 +219,14 @@ h2 { margin: 0; font-family: var(--titulo); font-weight: 900; font-size: 1.9rem;
       <small>NVI · o versículo que eu carrego na pele</small>
     </section>
 
-    <a class="cartao cartao--destaque fim" href="https://wa.me/5511958122711?text=Oi%2C%20Pedro!%20Vim%20pelo%20seu%20link%20e%20queria%20conversar%20com%20voc%C3%AA." target="_blank" rel="noopener">
-      <span class="cartao__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
-      <span class="cartao__txt"><b>Me chama no WhatsApp</b><span>Respondo assim que puder</span></span>
-      <svg class="cartao__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
+    <section class="palavra" aria-labelledby="t-vers">
+      <h2 id="t-vers">O que me move</h2>
+      <div class="vers">
+        <figure><figcaption>Mateus 22:37-39</figcaption><blockquote>“Jesus respondeu: ‘Ame ao Senhor, o seu Deus, com todo o seu coração, com toda a sua alma e com todo o seu entendimento’. Este é o primeiro e maior mandamento. E o segundo é semelhante a ele: ‘Ame ao seu próximo como a você mesmo’.”</blockquote></figure>
+        <figure><figcaption>Filipenses 1:21</figcaption><blockquote>“Porque para mim o viver é Cristo e o morrer é lucro.”</blockquote></figure>
+      </div>
+    </section>
+
 
     <footer class="rodape"><p>Pedro Henrique Crispim</p></footer>
   </div>
