@@ -1,45 +1,35 @@
 # Página pessoal — projetoluzdainclusao.com.br/pedro-crispim/
 
 Link da bio do Instagram pessoal do Pedro (@pedro_crispiim). Criada em 30/11/2026.
-Versão atual: **v7 (30/11/2026)** — atalhos no topo, botão do Luz Kids, 3 versículos.
+Versão atual: **v8 (01/12/2026)** — menos "eu", mais projeto e mais Deus.
 
 ## O que tem (de cima para baixo)
 - **Capa:** foto do Pedro pregando no palco azul, de camiseta branca e mão erguida, com o nome grande "Pedro Crispim" e as etiquetas Jovem cristão · Ministério infantil · Inclusão.
-- **Atalhos (3 quadrados lado a lado, aparecem na primeira tela):** WhatsApp · Instagram (leva ao @projetoluzdainclusao) · LinkedIn.
+- **Atalhos (2 quadrados lado a lado, aparecem na primeira tela):** WhatsApp (11 95812-2711, com mensagem pronta) · LinkedIn.
 - **Frase:** "Deus mandou a gente amar todo mundo. Sem distinção."
-- **Bio:** "Sou líder do ministério de inclusão da minha igreja e criei o Projeto Luz da Inclusão, para que ninguém fique de fora. Já preguei para crianças e adolescentes e dei palestra em escola."
-- **Botões:**
-  - Vamos conversar? — palestras, ministrações ou só trocar uma ideia (WhatsApp 11 95812-2711, com mensagem pronta). Botão amarelo.
-  - Projeto Luz da Inclusão — conteúdos e materiais grátis.
-  - Luz Kids — histórias e atividades para crianças (projetoluzdainclusao.com.br/kids/).
-- **Faixa amarela inclinada que corre:** Amar todo mundo · Inclusão · Jesus · Ministério infantil · Ninguém fica de fora.
-- **Momentos** (deslizar para o lado), nesta ordem:
-  1. `maoslevantadas.jpg` — sorrindo, com jovens levantando a mão
-  2. `palco.jpg` — no palco, visto da plateia
-  3. `acampamento.jpg` — acampamento, de moletom
-  4. `explicando.jpg` — de perto, explicando com as mãos
-  5. `jesus33.jpg` — de costas, camiseta "Jesus C. 33" (preto e branco)
-  6. `maos.jpg` — no púlpito, de lado
-  7. `plateia.jpg` — pregando, com jovens sentados na frente
+- **Passagem logo abaixo (no lugar da bio, com faixa amarela na lateral):** Mateus 22:37-39 (NVI) — "Jesus respondeu: 'Ame ao Senhor, o seu Deus, com todo o seu coração, com toda a sua alma e com todo o seu entendimento'. Este é o primeiro e maior mandamento. E o segundo é semelhante a ele: 'Ame ao seu próximo como a você mesmo'."
+- **O projeto:** "O que eu vivo na igreja virou um projeto aberto para qualquer família, igreja ou escola." e dois cartões:
+  - **Luz da Inclusão** — para pais, líderes e professores (autismo, TDAH, síndrome de Down); etiquetas Guias simples · Materiais grátis em PDF · Fé e inclusão; botões "Abrir o portal →" e "Seguir no Instagram" (@projetoluzdainclusao).
+  - **Luz Kids** — para as crianças (histórias da Bíblia e atividades para todo mundo participar); faixinha colorida no topo; etiquetas Livrinhos · Atividades para imprimir · Histórias bíblicas; botão "Abrir o Luz Kids →".
+- **Faixa amarela inclinada que corre:** Amar todo mundo · Inclusão · Jesus · Ministério infantil · Ninguém fica de fora · Para mim o viver é Cristo e o morrer é lucro (Filipenses 1:21, sem referência, a pedido do Pedro).
+- **Servindo** (deslizar, só fotos com gente junto): `maoslevantadas.jpg` (sorrindo, jovens levantando a mão) · `palco.jpg` (palco visto da plateia) · `plateia.jpg` (pregando para jovens sentados).
 - **Versículo principal:** Provérbios 22:6 (NVI) num cartão creme grande — "Instrua a criança segundo os objetivos que você tem para ela, e mesmo com o passar dos anos não se desviará deles." — com a nota "o versículo que eu carrego na pele".
-- **"O que me move"** (dois cartões azuis com faixa amarela na lateral, um embaixo do outro):
-  - Mateus 22:37-39 (NVI): "Jesus respondeu: 'Ame ao Senhor, o seu Deus, com todo o seu coração, com toda a sua alma e com todo o seu entendimento'. Este é o primeiro e maior mandamento. E o segundo é semelhante a ele: 'Ame ao seu próximo como a você mesmo'."
-  - Filipenses 1:21 (NVI): "Porque para mim o viver é Cristo e o morrer é lucro."
 - **Rodapé:** Pedro Henrique Crispim.
 
 ## Visual (cores do Luz da Inclusão)
 | Uso | Cor |
 |---|---|
 | Fundo | noite `#0F1B4C` |
-| Cartões e atalhos | `#18265e` (ao passar o dedo `#1f2e6c`), bordas `#2a3a78` |
+| Cartões, atalhos e cartão Luz da Inclusão | `#18265e` (ao passar o dedo `#1f2e6c`), bordas `#2a3a78` |
 | Texto | creme `#FAF5EA`; texto secundário `#b7bdd6` |
-| Destaque (botão "Vamos conversar?", faixa, ícones dos atalhos, faixa lateral e referência dos versículos) | amarelo `#FFC83D`, com texto tinta `#121633` |
+| Destaque (botões "Abrir…", contorno do "Seguir no Instagram", faixa, ícones, faixa lateral da passagem) | amarelo `#FFC83D`, com texto tinta `#121633` |
+| Cartão Luz Kids | azul `#1d3a8f`, faixinha no topo amarelo/vermelho/verde/azul |
 | Número do versículo principal | azul `#2448B8` |
 
 - Regra 60/30/10: azul-noite (60%), cartões e fotos (30%), amarelo só no que importa (10%).
 - Sem laranja e sem fotos de camiseta laranja (o Pedro não gosta de laranja).
 - Fontes no próprio site, em `fontes/`: Inter Display Black (títulos) e Inter (texto).
-- Fotos comprimidas em `img/`: `topo.jpg` (capa, 960×1200, mostrada em proporção 4:4,2), as 7 de Momentos (720×900), `perfil.jpg` (usada nos dados do Google) e `compartilhar.jpg` (1200×630, imagem que aparece ao mandar o link no WhatsApp/Instagram).
+- Fotos comprimidas em `img/`: `topo.jpg` (capa, 960×1200, mostrada em proporção 4:4,2), as 3 de Servindo (720×900), `perfil.jpg` (usada nos dados do Google) e `compartilhar.jpg` (1200×630, imagem que aparece ao mandar o link no WhatsApp/Instagram).
 - Movimento leve (entrada dos blocos, faixa que corre), desligado para quem pede menos movimento no celular.
 
 ## Busca no Google
@@ -51,10 +41,11 @@ Versão atual: **v7 (30/11/2026)** — atalhos no topo, botão do Luz Kids, 3 ve
 
 ## Como mudar
 - Texto, links ou versículos: editar `pedro-crispim/index.html` no GitHub e rodar o Run workflow.
-- Trocar uma foto de Momentos: subir outra com o mesmo nome em `pedro-crispim/img/` (formato 4:5, 720×900).
+- Trocar uma foto de Servindo: subir outra com o mesmo nome em `pedro-crispim/img/` (formato 4:5, 720×900).
 - Trocar a capa: subir outra `topo.jpg` (960×1200) e, se quiser, refazer `compartilhar.jpg`.
 
 ## Histórico
 - v4 (30/11/2026): fundo preto, selo @pedro_crispiim, seção "Já falei para", "Por aí".
 - v6 (30/11/2026): cores do Luz da Inclusão; capa "mão erguida"; frase e bio novas; sem selo e sem "Já falei para"; "Por aí" virou "Momentos" com 7 fotos novas; faixa "Amar todo mundo".
 - v7 (30/11/2026): atalhos WhatsApp/Instagram/LinkedIn logo abaixo do nome (capa um pouco mais baixa); botão do Luz Kids; cartões de Instagram e LinkedIn saíram da lista; seção "O que me move" com Mateus 22:37-39 e Filipenses 1:21; botão final de WhatsApp removido (o Pedro achou que divulgava demais).
+- v8 (01/12/2026): "menos eu, mais projeto e mais Deus": a bio saiu e no lugar entrou Mateus 22:37-39; saiu o botão amarelo "Vamos conversar?"; atalhos só WhatsApp e LinkedIn; seção "O projeto" com cartões grandes do Luz da Inclusão (com "Seguir no Instagram") e do Luz Kids; "Momentos" virou "Servindo" com só 3 fotos com gente; saiu "O que me move"; Filipenses 1:21 entrou na faixa amarela.
