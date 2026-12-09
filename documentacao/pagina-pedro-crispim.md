@@ -1,9 +1,20 @@
 # Página pessoal — projetoluzdainclusao.com.br/pedro-crispim/
 
 Link da bio do Instagram pessoal do Pedro (@pedro_crispiim). Criada em 30/11/2026.
-Versão atual: **v8 (01/12/2026)** — menos "eu", mais projeto e mais Deus.
+Versão atual: **v9 (09/12/2026)**: visual escuro, foto no palco e links em cartões com ícone.
 
-## O que tem (de cima para baixo)
+## v9 (09/12/2026): o que tem (de cima para baixo)
+- **Topo:** foto do Pedro falando no palco azul (`img/topo.jpg`, com cantos arredondados), o nome grande "Pedro Crispim" e a linha "Cristão, sirvo no ministério infantil, criei o Projeto Luz da Inclusão. Faço apps e sites."
+- **6 links em cartões, cada um com ícone:** Projeto Luz da Inclusão (cartão vermelho, o principal, com a lâmpada) · Luz Kids (livro) · Palestras pelo WhatsApp (microfone, com mensagem pronta) · LinkedIn · Instagram do projeto · Apps e sites sob medida (WhatsApp, com mensagem pronta).
+- **Fé:** Provérbios 22:6 e Mateus 22:39 no texto da NVI 2023, com uma barra vermelha ao lado, e a frase de ligação "Jesus ensinou que o primeiro mandamento é amar a Deus de todo o coração. E o segundo:". O texto bíblico fica abaixo de 25% da página.
+- **Pé:** "Esta é a página pessoal do Pedro. O Luz da Inclusão é um projeto social separado, sem fins lucrativos.", o aviso de direitos da NVI e o link de Privacidade.
+- **Visual:** fundo `#0B0B0C`, cartões `#1B1C1F` com borda `#2D2F34`, texto `#F5F5F4`, destaque vermelho `#DE143C` (botão principal, ícones e barra dos versículos; texto branco no vermelho com contraste 4,9:1). Sem laranja. Letra Archivo no próprio site (`fontes/archivo-var.woff2`, licença OFL em `fontes/OFL-Archivo.txt`). Ícones Lucide (licença ISC), desenhados no próprio HTML.
+- **Técnico:** sem JavaScript; a mesma CSP (só arquivos do próprio site); ícone da aba = `img/pedro-192.jpg`; imagem de compartilhar continua `img/compartilhar.jpg`; dados do Google (schema.org Person) com o endereço da página e `img/pedro-320.jpg`.
+- Os arquivos antigos da v8 (fontes Inter e as fotos de Servindo) continuam na pasta, sem uso.
+
+As seções abaixo descrevem a **v8 (01/12/2026)**, a versão anterior.
+
+## v8 (01/12/2026, anterior): o que tinha (de cima para baixo)
 - **Capa:** foto do Pedro pregando no palco azul, de camiseta branca e mão erguida, com o nome grande "Pedro Crispim" e as etiquetas Jovem cristão · Ministério infantil · Inclusão.
 - **Atalhos (2 quadrados lado a lado, aparecem na primeira tela):** WhatsApp (11 95812-2711, com mensagem pronta) · LinkedIn.
 - **Frase:** "Deus mandou a gente amar todo mundo. Sem distinção."
