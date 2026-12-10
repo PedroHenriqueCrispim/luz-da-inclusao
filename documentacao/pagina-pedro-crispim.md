@@ -1,9 +1,41 @@
 # Página pessoal — projetoluzdainclusao.com.br/pedro-crispim/
 
 Link da bio do Instagram pessoal do Pedro (@pedro_crispiim). Criada em 30/11/2026.
-Versão atual: **v9 (09/12/2026)**: visual escuro, foto no palco e links em cartões com ícone.
+Versão atual: **v10.1 (09/12/2026, à noite)**: a v10 com os ajustes pedidos pelo Pedro (GitHub, Instagram do projeto em cartão, "Apps e sites pelo WhatsApp", frase nova e, no computador, a frase junto do nome).
 
-## v9 (09/12/2026): o que tem (de cima para baixo)
+## v10.1 (09/12/2026, à noite): o que mudou da v10
+- **Frase:** "Sirvo a Deus no ministério infantil e criei o Luz da Inclusão. Toda criança tem lugar." O fecho fica em branco e negrito. A mesma frase entrou na descrição do link (`description` e `og:description`), nos dados do Google e na imagem de compartilhar (`img/compartilhar.jpg`, refeita).
+- **O projeto:** o Instagram do projeto virou o 3º cartão, escuro com borda vermelha e o @projetoluzdainclusao em letra grande.
+- **Fale comigo:** entrou o GitHub (github.com/PedroHenriqueCrispim), abaixo do LinkedIn. "Apps e sites sob medida" virou "Apps e sites pelo WhatsApp", com o mesmo link e a mesma mensagem pronta. A página tem 8 links.
+- **Computador:** a frase fica logo abaixo do nome, no pé da foto. Entre 1024 e 1279 px o nome encolhe um pouco, para não cortar na borda.
+- **Textos bíblicos:** iguais aos da v10. A frase nova passou pela revisão bíblica.
+- **Cor:** o vermelho ficou mais vermelho, #DF1126 (escolha do Pedro em 09/12), com #C41022 ao tocar e #A80E1D nas etiquetas. Texto branco sobre ele: contraste 4,95:1.
+
+## v10 (09/12/2026, à noite): o que tem (de cima para baixo)
+- **Capa:**
+  - A foto do Pedro falando no palco ocupa a largura do celular (`img/capa.jpg`, recorte da `topo.jpg`).
+  - O nome "Pedro Crispim" fica gigante por cima da foto.
+  - A faixa vermelha que corre cruza a foto: Amar todo mundo · Inclusão · Jesus · Ministério infantil · Ninguém fica de fora · Para mim o viver é Cristo, e o morrer é lucro.
+  - A altura da capa se ajusta à tela, para o primeiro link aparecer inteiro ao abrir pelo Instagram (390×664).
+- **Frase:** "Cristão, sirvo no ministério infantil, criei o Projeto Luz da Inclusão. Faço apps e sites."
+- **O projeto:**
+  - Cartão vermelho do Projeto Luz da Inclusão, com as etiquetas Guias simples · Materiais grátis em PDF · Fé e inclusão.
+  - Cartão claro do Luz Kids ("Histórias bíblicas, jogos e desenhos para crianças"), com as etiquetas Livrinhos · Atividades para imprimir.
+  - Instagram do projeto.
+- **Fale comigo:** Palestras pelo WhatsApp, Apps e sites sob medida e LinkedIn. Os endereços e as mensagens prontas são os mesmos da v9.
+- **Servindo:** fotos para deslizar (`maoslevantadas.jpg`, `palco.jpg` e `plateia.jpg`). Elas só carregam quando a pessoa chega nelas.
+- **22:6:** bloco vermelho com o título "O versículo que eu carrego na pele", o "22:6" gigante e Provérbios 22:6 (NVI).
+- **Mateus 22:39:** vem com a frase de ligação.
+- **Pé:** o aviso da NVI e o link de Privacidade.
+- **Técnico:**
+  - sem JavaScript, com a mesma CSP;
+  - "reduzir movimento" desliga a faixa, a entrada do nome e o efeito da foto ao rolar;
+  - cerca de 297 KB no total;
+  - a imagem de compartilhar foi refeita no visual novo, com o mesmo nome (`img/compartilhar.jpg`).
+- **Textos bíblicos:** conferidos letra por letra com a NVI 2023. Filipenses 1:21 ganhou a vírgula da edição de 2023.
+- **Arquivos sem uso:** `topo.jpg`, `perfil.jpg` e as fontes Inter continuam na pasta.
+
+## v9 (09/12/2026, anterior): o que tinha (de cima para baixo)
 - **Topo:** foto do Pedro falando no palco azul (`img/topo.jpg`, com cantos arredondados), o nome grande "Pedro Crispim" e a linha "Cristão, sirvo no ministério infantil, criei o Projeto Luz da Inclusão. Faço apps e sites."
 - **6 links em cartões, cada um com ícone:** Projeto Luz da Inclusão (cartão vermelho, o principal, com a lâmpada) · Luz Kids (livro) · Palestras pelo WhatsApp (microfone, com mensagem pronta) · LinkedIn · Instagram do projeto · Apps e sites sob medida (WhatsApp, com mensagem pronta).
 - **Fé:** Provérbios 22:6 e Mateus 22:39 no texto da NVI 2023, com uma barra vermelha ao lado, e a frase de ligação "Jesus ensinou que o primeiro mandamento é amar a Deus de todo o coração. E o segundo:". O texto bíblico fica abaixo de 25% da página.

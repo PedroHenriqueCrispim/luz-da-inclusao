@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pedro Crispim</title>
-<meta name="description" content="Cristão, sirvo no ministério infantil, criei o Projeto Luz da Inclusão. Faço apps e sites.">
+<meta name="description" content="Sirvo a Deus no ministério infantil e criei o Luz da Inclusão. Toda criança tem lugar.">
 <meta name="theme-color" content="#0B0B0C">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://projetoluzdainclusao.com.br/pedro-crispim/">
@@ -17,11 +17,15 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Pedro Crispim">
-<meta property="og:description" content="Cristão, sirvo no ministério infantil, criei o Projeto Luz da Inclusão. Faço apps e sites.">
+<meta property="og:description" content="Sirvo a Deus no ministério infantil e criei o Luz da Inclusão. Toda criança tem lugar.">
 <link rel="icon" href="img/pedro-192.jpg">
 <link rel="apple-touch-icon" href="img/pedro-192.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Pedro Henrique Crispim","alternateName":"Pedro Crispim","url":"https://projetoluzdainclusao.com.br/pedro-crispim/","image":"https://projetoluzdainclusao.com.br/pedro-crispim/img/pedro-320.jpg","description":"Cristão, sirvo no ministério infantil, criei o Projeto Luz da Inclusão. Faço apps e sites.","sameAs":["https://www.instagram.com/pedro_crispiim/","https://www.linkedin.com/in/pedro-henrique-crispim-795049257"]}</script>
+<link rel="preload" href="fontes/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Pedro Henrique Crispim","alternateName":"Pedro Crispim","url":"https://projetoluzdainclusao.com.br/pedro-crispim/","image":"https://projetoluzdainclusao.com.br/pedro-crispim/img/pedro-320.jpg","description":"Sirvo a Deus no ministério infantil e criei o Luz da Inclusão. Toda criança tem lugar.","sameAs":["https://www.instagram.com/pedro_crispiim/","https://www.linkedin.com/in/pedro-henrique-crispim-795049257","https://github.com/PedroHenriqueCrispim"]}</script>
 <style>
+/* Página pessoal do Pedro Crispim (v10.1). Sem JavaScript; tudo servido pelo próprio site.
+   Conceito: cartaz de culto jovem. Foto do palco ocupando a tela, nome gigante, faixa vermelha que corre.
+   Cores: preto (base), vermelho carmim em blocos, gelo no texto. Letra: Archivo (OFL), pesos 400 a 800. */
 
 @font-face {
   font-family: "Archivo";
@@ -30,7 +34,6 @@
   font-stretch: 100% 110%;
   font-display: swap;
 }
-
 @font-face { font-family: "Archivo Reserva"; src: local("Arial"), local("ArialMT"); font-weight: 400 600;
   size-adjust: 98.31%; ascent-override: 89.31%; descent-override: 21.36%; line-gap-override: 0%; }
 @font-face { font-family: "Archivo Reserva"; src: local("Arial Bold"), local("Arial-BoldMT"); font-weight: 700;
@@ -40,19 +43,20 @@
 
 :root {
   --preto: #0B0B0C;
+  --grafite: #17181B;
+  --grafite-2: #1E1F23;
+  --borda: #2A2B30;
+  --borda-forte: #4A4B52;
   --gelo: #F5F5F4;
+  --suave: #D4D4D3;
+  --cinza: #A3A4AB;
+  --vermelho: #DF1126;
+  --vermelho-hover: #C41022;
+  --vermelho-escuro: #A80E1D;
   --branco: #FFFFFF;
-  --carmim: #DE143C;
-  --apagado: #2D2F34;
-  --grafite: #1B1C1F;
-  --cinza-escuro: #A1A3AA;
-  --cinza-claro: #55565C;
-  --texto-preto-suave: #D9D9D8;
   --letra: "Archivo", "Archivo Reserva", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --margem: 1.25rem;
 }
-@media (min-width: 37.5rem) { :root { --margem: 2rem; } }
-@media (min-width: 80rem)   { :root { --margem: 4rem; } }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--preto); }
@@ -60,133 +64,354 @@ body {
   margin: 0; font-family: var(--letra); font-size: 1.0625rem; line-height: 1.75rem; font-weight: 400;
   background: var(--preto); color: var(--gelo); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
 }
-h1, p, figure, blockquote, ul { margin: 0; }
+h1, h2, p, figure, blockquote, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
 img, svg { display: block; max-width: 100%; }
-a { color: inherit; }
-:focus-visible { outline: 3px solid var(--gelo); outline-offset: 3px; border-radius: 2px; }
+a { color: inherit; -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--gelo); outline-offset: 3px; border-radius: 4px; }
 .sr { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .ic { width: 1.25rem; height: 1.25rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 
-.bio { width: 100%; max-width: calc(36rem + 2 * var(--margem)); margin-inline: auto; padding: 2.5rem var(--margem) 0; }
+.pagina { overflow-x: hidden; overflow-x: clip; }
 
-.foto { width: 100%; height: auto; aspect-ratio: 4 / 3; border-radius: 16px; object-fit: cover; object-position: 50% 8%; background: var(--grafite); }
-h1 {
-  margin-top: 1.5rem; font-size: min(2.5rem, 18.5vw); line-height: 1.2; font-weight: 800; font-stretch: 105%;
-  letter-spacing: -.0625rem; text-wrap: balance; overflow-wrap: break-word;
+/* ---------- Capa: a foto do palco ocupa a tela e o nome entra por cima ---------- */
+/* Altura da capa: no navegador do Instagram (tela baixa) ela encolhe só o bastante para o 1º link aparecer inteiro */
+.capa-palco { position: relative; height: 32rem; height: clamp(22rem, 62vh, 36rem); height: max(22rem, min(36rem, 62svh, 100svh - 19rem)); overflow: hidden; background: #0E1A6E; }
+.capa-foto { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; }
+.capa-palco::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(11,11,12,0) 34%, rgba(11,11,12,.55) 56%, rgba(11,11,12,.9) 78%, #0B0B0C 100%);
 }
-.linha { margin-top: .75rem; max-width: 34em; font-size: 1.125rem; line-height: 1.875rem; color: var(--texto-preto-suave); text-wrap: balance; }
+.capa-nome {
+  position: absolute; z-index: 1; left: var(--margem); right: var(--margem); bottom: 2.75rem;
+  font-size: clamp(4rem, 21.5vw, 7rem); line-height: .86; font-weight: 800; font-stretch: 110%; letter-spacing: -.05em; color: var(--branco);
+}
+.capa-nome span { display: block; }
 
-.links { margin-top: 2rem; }
-.links ul { list-style: none; padding: 0; display: grid; gap: .625rem; }
-.links .link { gap: .875rem; }
-.link { display: flex; align-items: center; gap: 1rem; min-height: 4.5rem; padding: .875rem; border: 1px solid var(--apagado); border-radius: 14px; background: var(--grafite); text-decoration: none; }
-.link-texto { flex: 1; min-width: 0; }
-.link-nome { display: block; font-size: 1.125rem; line-height: 1.625rem; font-weight: 700; text-wrap: balance; overflow-wrap: anywhere; }
-.link-sub { display: block; margin-top: .125rem; font-size: .9375rem; line-height: 1.375rem; color: var(--cinza-escuro); text-wrap: pretty; overflow-wrap: anywhere; }
-.principal { padding: 1rem .875rem; border: 1.5px solid var(--carmim); border-radius: 14px; background: var(--carmim); color: var(--branco); }
-.principal .link-sub { color: var(--branco); }
-.link:not(.principal) > .ic { color: var(--cinza-escuro); }
-.selo { flex: none; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 12px; background: var(--apagado); color: var(--carmim); }
+/* Faixa vermelha que corre (vinda da v8) */
+.faixa { position: relative; z-index: 2; margin: -1.5rem -2rem 0; padding: .8125rem 0; background: var(--vermelho); color: var(--branco); transform: rotate(-2.5deg); overflow: hidden; }
+.faixa-trilho { display: flex; width: max-content; }
+.faixa span { display: flex; align-items: center; font-size: .9375rem; line-height: 1.25rem; font-weight: 800; font-stretch: 110%; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
+.faixa span::after { content: ""; flex: none; width: .5rem; height: .5rem; margin: 0 1.125rem; background: var(--branco); transform: rotate(45deg); }
+
+.linha { margin: 2rem var(--margem) 0; max-width: 32em; font-size: 1.125rem; line-height: 1.875rem; color: var(--suave); text-wrap: pretty; }
+.linha strong { color: var(--branco); font-weight: 700; white-space: nowrap; } /* o fecho "Toda criança tem lugar." nunca quebra no meio */
+
+/* ---------- Links ---------- */
+.miolo { padding: 0 var(--margem); }
+.grupo { margin-top: 2rem; }
+.grupo + .grupo { margin-top: 2.5rem; }
+.rotulo {
+  display: flex; align-items: flex-start; gap: .75rem; margin-bottom: 1rem;
+  font-size: .875rem; line-height: 1.25rem; font-weight: 700; font-stretch: 110%; letter-spacing: .14em; text-transform: uppercase; color: var(--gelo);
+}
+.rotulo::before { content: ""; flex: none; width: .5rem; height: .5rem; margin-top: .375rem; background: var(--vermelho); transform: rotate(45deg); }
+.lista { display: grid; gap: .75rem; }
+
+.selo { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 12px; background: var(--vermelho); color: var(--branco); }
 .selo .ic { width: 1.375rem; height: 1.375rem; }
-.principal .selo { background: #B30F30; color: var(--branco); }
+
+/* Cartões grandes do projeto, com etiquetas */
+.cartao { display: block; padding: 1.25rem 1.25rem 1.375rem; border-radius: 20px; text-decoration: none; }
+.cartao-topo { display: flex; align-items: center; gap: .875rem; }
+.cartao .selo { width: 3rem; height: 3rem; border-radius: 14px; }
+.cartao .selo .ic { width: 1.5rem; height: 1.5rem; }
+.cartao-nome { flex: 1; min-width: 0; font-size: 1.375rem; line-height: 1.75rem; font-weight: 800; font-stretch: 105%; letter-spacing: -.015em; text-wrap: balance; }
+.cartao .ir { width: 1.5rem; height: 1.5rem; }
+.cartao-sub { display: block; margin-top: .875rem; font-size: 1.0625rem; line-height: 1.625rem; text-wrap: pretty; }
+.etiquetas { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.etiquetas span { padding: .3125rem .75rem; border-radius: 999px; font-size: .875rem; line-height: 1.25rem; font-weight: 700; }
+
+/* Celular estreito (360): etiquetas em 2 linhas, nunca uma embaixo da outra */
+@media (max-width: 24rem) {
+  .cartao { padding-inline: 1rem; }
+  .etiquetas { gap: .375rem; }
+  .etiquetas span { padding-inline: .625rem; font-size: .8125rem; }
+}
+
+.cartao-vermelho { background: var(--vermelho); color: var(--branco); }
+.cartao-vermelho .selo { background: var(--branco); color: var(--vermelho); }
+.cartao-vermelho .etiquetas span { background: var(--vermelho-escuro); color: var(--branco); }
+.cartao-claro { background: var(--gelo); color: var(--preto); }
+.cartao-claro .cartao-sub { color: #45464C; }
+.cartao-claro .etiquetas span { background: #E2E2DF; color: #1B1C1F; }
+/* Instagram do projeto (v10.1): 3º cartão do grupo, contornado em vermelho. Aparece sem competir com o vermelho cheio. */
+/* o contorno (2px) sai do espaçamento interno, para o ícone ficar na mesma linha dos ícones dos cartões de cima */
+.cartao-insta { border: 2px solid var(--vermelho); padding: calc(1.25rem - 2px) calc(1.25rem - 2px) calc(1.375rem - 2px); background: var(--grafite); color: var(--gelo); }
+.arroba { display: block; margin-top: 1rem; font-size: 1.25rem; line-height: 1.75rem; font-weight: 800; font-stretch: 105%; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.arroba b { color: var(--vermelho); font-weight: 800; }
+.cartao-insta .cartao-sub { margin-top: .125rem; color: var(--suave); }
+@media (max-width: 24rem) { .cartao-insta { padding-inline: calc(1rem - 2px); } }
+
+/* Linhas de link com ícone (as da v9, mais fortes) */
+.link { display: flex; align-items: center; gap: .875rem; min-height: 4.5rem; padding: .875rem 1rem .875rem .875rem; border: 1px solid var(--borda); border-radius: 16px; background: var(--grafite); text-decoration: none; }
+.link-texto { flex: 1; min-width: 0; }
+.link-nome { display: block; font-size: 1.125rem; line-height: 1.5rem; font-weight: 700; text-wrap: balance; }
+.link-sub { display: block; margin-top: .125rem; font-size: .9375rem; line-height: 1.375rem; color: var(--cinza); text-wrap: pretty; }
+.link > .ic { color: var(--cinza); }
+
+.cartao-vermelho:active { background: var(--vermelho-hover); }
+.cartao-claro:active { background: #E6E6E3; }
+.cartao-insta:active { background: var(--grafite-2); }
+.link:active { background: var(--grafite-2); border-color: var(--borda-forte); }
 @media (hover: hover) {
-  .principal:hover { background: #C4102F; border-color: #C4102F; }
-  .link:not(.principal):hover { border-color: var(--cinza-claro); }
-  .link:not(.principal):hover .link-nome { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+  .cartao-vermelho:hover { background: var(--vermelho-hover); }
+  .cartao-claro:hover { background: var(--branco); }
+  .cartao-insta:hover { background: var(--grafite-2); }
+  .link:hover { background: var(--grafite-2); border-color: var(--borda-forte); }
+  .link:hover .link-nome { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+}
+
+/* ---------- Servindo: fotos para deslizar (vindas da v8) ---------- */
+.servindo { margin-top: 4.5rem; }
+.servindo-topo { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 0 var(--margem); }
+.titulo { font-size: 2.75rem; line-height: 3rem; font-weight: 800; font-stretch: 110%; letter-spacing: -.045em; }
+.dica { display: inline-flex; gap: .375rem; font-size: .9375rem; line-height: 1.5rem; color: var(--cinza); white-space: nowrap; }
+.carrossel {
+  display: flex; gap: .75rem; margin-top: 1.25rem; padding: 0 var(--margem) .25rem;
+  overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--margem); overscroll-behavior-x: contain; scrollbar-width: none;
+}
+.carrossel::-webkit-scrollbar { display: none; }
+.carrossel:focus-visible { outline-offset: -3px; }
+.carrossel figure { flex: 0 0 76%; scroll-snap-align: start; }
+.carrossel img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; background: var(--grafite); }
+
+/* ---------- O versículo da pele: bloco vermelho ---------- */
+.versiculo { margin-top: 4.5rem; padding: 3.5rem var(--margem) 4rem; background: var(--vermelho); color: var(--branco); }
+/* A frase da tatuagem é título de verdade (frase normal, maior), não rótulo miúdo em maiúsculas */
+.versiculo .rotulo { margin-bottom: 0; font-size: 1.375rem; line-height: 1.875rem; font-weight: 800; font-stretch: 105%; letter-spacing: -.01em; text-transform: none; text-wrap: balance; color: var(--branco); }
+.versiculo .rotulo::before { margin-top: .6875rem; background: var(--branco); }
+.numero { margin-top: 1.5rem; font-size: clamp(7rem, 37vw, 15rem); line-height: .8; font-weight: 800; font-stretch: 110%; letter-spacing: -.06em; }
+.versiculo blockquote { margin-top: 2rem; }
+.versiculo blockquote p { font-size: 1.5rem; line-height: 2.125rem; font-weight: 600; letter-spacing: -.01em; text-wrap: pretty; }
+.versiculo figcaption { margin-top: 1rem; font-size: 1rem; line-height: 1.5rem; font-weight: 600; }
+
+/* ---------- O segundo mandamento ---------- */
+.amor { padding: 4rem var(--margem) 0; }
+.ponte { max-width: 32em; color: var(--suave); text-wrap: pretty; }
+.amor blockquote { margin-top: 1rem; }
+.amor blockquote p { font-size: 2.5rem; line-height: 2.875rem; font-weight: 800; font-stretch: 105%; letter-spacing: -.035em; text-wrap: balance; }
+.amor figcaption { margin-top: 1rem; font-size: .9375rem; line-height: 1.5rem; color: var(--cinza); }
+
+/* ---------- Pé ---------- */
+.pe { margin: 4rem var(--margem) 0; padding: 2rem 0 3rem; border-top: 1px solid var(--borda); font-size: .875rem; line-height: 1.375rem; color: var(--cinza); }
+.pe p + p { margin-top: .5rem; }
+.pe a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--gelo); text-underline-offset: .2em; }
+.assinatura { display: flex; align-items: center; gap: .75rem; margin-bottom: 1.25rem; font-size: 1rem; line-height: 1.5rem; font-weight: 700; color: var(--gelo); }
+.assinatura img { width: 2.5rem; height: 2.5rem; border-radius: 50%; }
+
+/* ---------- Movimento (só para quem não pediu menos movimento) ---------- */
+@keyframes corre { to { transform: translateX(-50%); } }
+@keyframes sobe { from { opacity: 0; translate: 0 1.5rem; } to { opacity: 1; translate: 0 0; } }
+@keyframes aproxima { from { scale: 1.08; } to { scale: 1; } }
+@keyframes afasta { to { translate: 0 4.5rem; } }
+@keyframes empurra { 0%, 60%, 100% { translate: 0 0; } 30% { translate: .375rem 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .faixa-trilho { animation: corre 40s linear infinite; }
+  .capa-foto { animation: aproxima 1.6s cubic-bezier(.2,.7,.2,1) both; }
+  .capa-nome span { animation: sobe .7s cubic-bezier(.2,.7,.2,1) .15s both; }
+  .capa-nome span + span { animation-delay: .25s; }
+  .dica b { display: inline-block; animation: empurra 2.4s ease-in-out 1s 3; }
+  .cartao, .link { transition: transform .2s ease-out, background-color .2s ease-out, border-color .2s ease-out; }
+  .cartao:active, .link:active { transform: scale(.98); }
+  .cartao .ir, .link > .ic { transition: transform .2s ease-out; }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .principal { transition: background-color .2s ease-out, border-color .2s ease-out, transform .2s ease-out; }
-  .principal:hover { transform: translateY(-2px); }
-  .principal:active { transform: none; }
-  .link .ic { transition: transform .2s ease-out; }
-  .link:hover .ic { transform: translate(2px, -2px); }
+  .cartao:hover, .link:hover { transform: translateY(-2px); }
+  .cartao:hover .ir, .link:hover > .ic { transform: translate(2px, -2px); }
+  .cartao:active, .link:active { transform: none; }
 }
-
-
-.fe { margin-top: 3rem; }
-.versiculo blockquote { padding-left: 1rem; border-left: 4px solid var(--carmim); }
-.versiculo blockquote p { font-size: 1.5rem; line-height: 2.125rem; font-weight: 600; letter-spacing: -.0125rem; color: var(--gelo); text-wrap: pretty; }
-.versiculo figcaption { margin-top: .75rem; font-size: .9375rem; line-height: 1.5rem; color: var(--cinza-escuro); }
-.ponte { margin-top: 2.5rem; max-width: 34em; color: var(--texto-preto-suave); text-wrap: balance; }
-.ponte + .versiculo { margin-top: .5rem; }
-
-.pe { margin-top: 3rem; padding: 1.5rem 0 3rem; border-top: 1px solid var(--apagado); font-size: .875rem; line-height: 1.375rem; color: var(--cinza-escuro); }
-.pe p + p { margin-top: .5rem; }
-
-@media (min-width: 37.5rem) {
-  .bio { padding-top: 4rem; }
-  h1 { font-size: 3.5rem; letter-spacing: -.09375rem; }
-}
-@media (min-width: 64rem) {
-  .bio {
-    max-width: calc(82rem + 2 * var(--margem)); padding-top: 6rem;
-    display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: auto 1fr auto;
-    grid-template-areas: "ola links" "fe links" "pe pe"; column-gap: 4rem;
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) and (max-width: 63.99rem) {
+    .capa-foto { animation: aproxima 1.6s cubic-bezier(.2,.7,.2,1) both, afasta linear both; animation-timeline: auto, scroll(root); animation-range: normal, 0 32rem; }
   }
-  .ola { grid-area: ola; }
-  .links { grid-area: links; margin-top: 0; }
-  .fe { grid-area: fe; margin-top: 4rem; }
-  .pe { grid-area: pe; margin-top: 6rem; padding-bottom: 4rem; }
-  .foto { max-width: 30rem; }
-  h1 { margin-top: 2rem; }
-  .linha { font-size: 1.25rem; }
-  .versiculo blockquote p { font-size: 1.875rem; line-height: 2.625rem; }
 }
-@media (min-width: 80rem) { h1 { font-size: 4.5rem; letter-spacing: -.125rem; } }
+
+/* ---------- Tablet ---------- */
+@media (min-width: 37.5rem) {
+  :root { --margem: 2rem; }
+  .pagina { max-width: 42rem; margin-inline: auto; }
+  .capa-foto { object-position: 50% 6%; }
+  .carrossel figure { flex-basis: 46%; }
+}
+
+/* ---------- Computador ---------- */
+@media (min-width: 64rem) {
+  :root { --margem: 4rem; }
+  .pagina { max-width: none; }
+  /* v10.1: a frase fica logo abaixo do nome (um bloco só), os dois apoiados no pé da foto, como no celular */
+  .capa {
+    display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-areas: "foto ." "foto nome" "foto linha" "faixa faixa";
+    grid-template-rows: 1fr auto auto auto; column-gap: 4rem; align-items: start;
+    max-width: calc(75rem + 2 * var(--margem)); margin-inline: auto; padding: 4rem var(--margem) 0;
+  }
+  .capa-palco { display: contents; }
+  .capa-palco::after { content: none; }
+  .capa-foto { grid-area: foto; height: auto; aspect-ratio: 4 / 5; border-radius: 24px; }
+  /* o nome encolhe entre 1024 e 1279 px para "Crispim" nunca passar da coluna (em 1024 ele era cortado na borda da tela) */
+  .capa-nome { grid-area: nome; position: relative; inset: auto; font-size: 9.5rem; font-size: min(9.5rem, calc((100vw - 12rem) * .145)); }
+  /* a frase fica mais perto do nome do que da faixa (pedido do CEO: frase junto do nome) */
+  .linha { grid-area: linha; margin: 2rem 0 7rem; max-width: 24em; font-size: 1.375rem; line-height: 2.125rem; }
+  .faixa { grid-area: faixa; margin: -3.25rem calc(50% - 50vw - 2rem) 0; padding: 1rem 0; }
+  .faixa span { font-size: 1.125rem; line-height: 1.5rem; }
+  .faixa span::after { width: .625rem; height: .625rem; margin: 0 1.5rem; }
+
+  .miolo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; max-width: calc(75rem + 2 * var(--margem)); margin-inline: auto; }
+  .grupo, .grupo + .grupo { margin-top: 5.5rem; display: flex; flex-direction: column; }
+  .grupo .lista { flex: 1; align-content: start; }
+  /* As 3 linhas de contato crescem para terminar junto com a coluna do projeto */
+  .grupo-conversa .lista { grid-auto-rows: 1fr; align-content: stretch; }
+  .grupo-conversa .lista > li { display: grid; }
+  .grupo-conversa .link { gap: 1.25rem; padding: 1.25rem 1.5rem 1.25rem 1.25rem; border-radius: 20px; }
+  .grupo-conversa .selo { width: 3.5rem; height: 3.5rem; border-radius: 16px; }
+  .grupo-conversa .selo .ic { width: 1.625rem; height: 1.625rem; }
+  .grupo-conversa .link-nome { font-size: 1.5rem; line-height: 2rem; font-weight: 800; font-stretch: 105%; letter-spacing: -.015em; }
+  .grupo-conversa .link-sub { font-size: 1.0625rem; line-height: 1.625rem; }
+  .grupo-conversa .link > .ic { width: 1.5rem; height: 1.5rem; }
+  .cartao { padding: 1.5rem 1.5rem 1.625rem; }
+  .cartao-nome { font-size: 1.625rem; line-height: 2rem; }
+  .cartao-insta { padding: calc(1.5rem - 2px) calc(1.5rem - 2px) calc(1.625rem - 2px); }
+  .arroba { font-size: 1.5rem; line-height: 2rem; }
+
+  .servindo { max-width: calc(75rem + 2 * var(--margem)); margin: 7rem auto 0; padding: 0 var(--margem); }
+  .servindo-topo { padding: 0; }
+  .titulo { font-size: 4rem; line-height: 4.25rem; }
+  .dica { display: none; }
+  .carrossel { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2rem; padding: 0; overflow: visible; }
+  .carrossel figure { flex: none; }
+  .carrossel img { border-radius: 24px; }
+
+  .versiculo { margin-top: 8rem; padding: 6rem var(--margem) 6.5rem; }
+  .versiculo-dentro {
+    max-width: 75rem; margin-inline: auto; display: grid; grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "rotulo rotulo" "numero texto"; column-gap: 5rem; align-items: end;
+  }
+  .versiculo .rotulo { grid-area: rotulo; font-size: 1.75rem; line-height: 2.25rem; }
+  .versiculo .rotulo::before { width: .625rem; height: .625rem; margin-top: .8125rem; }
+  .numero { grid-area: numero; margin-top: 3rem; font-size: 15rem; }
+  .versiculo figure { grid-area: texto; }
+  .versiculo blockquote p { font-size: 2.25rem; line-height: 3rem; }
+  .versiculo figcaption { font-size: 1.125rem; }
+
+  .amor { max-width: calc(75rem + 2 * var(--margem)); margin-inline: auto; padding-top: 7rem; }
+  .amor .ponte, .amor figure { max-width: 54rem; }
+  .ponte { font-size: 1.25rem; line-height: 2rem; }
+  .amor blockquote p { font-size: 4.5rem; line-height: 4.75rem; }
+  .amor figcaption { font-size: 1.0625rem; }
+
+  .pe { width: min(75rem, 100% - 2 * var(--margem)); margin: 6rem auto 0; padding-bottom: 4rem; }
+}
 
 @media (forced-colors: active) {
-  .principal { border-color: ButtonText; }
+  .cartao, .link { border: 1px solid ButtonText; }
+  .faixa { border-block: 1px solid CanvasText; }
 }
-.pe a { color: var(--gelo); text-underline-offset: .2em; }
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <!-- Ícones: Lucide (lucide.dev), licença ISC -->
   <symbol id="i-conversa" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 1-4.06 15.97L3.5 20.5l1.03-4.44A8.5 8.5 0 0 1 12 3.5Z"/></symbol>
   <symbol id="i-fora" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
-  <!-- Ícones: Lucide (lucide.dev), licença ISC -->
   <symbol id="i-lampada" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
   <symbol id="i-livro" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
   <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
   <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
   <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
   <symbol id="i-celular" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
 </svg>
 
-<main class="bio">
+<main class="pagina">
 
-  <div class="ola">
-    <img class="foto" src="img/topo.jpg" width="960" height="720" decoding="async" fetchpriority="high" alt="Pedro Crispim falando ao microfone num palco">
-    <h1>Pedro Crispim</h1>
-    <p class="linha">Cristão, sirvo no ministério infantil, criei o Projeto Luz da Inclusão. Faço apps e sites.</p>
+  <header class="capa">
+    <div class="capa-palco">
+      <img class="capa-foto" src="img/capa.jpg" width="944" height="1180" decoding="async" fetchpriority="high" alt="Pedro Crispim falando ao microfone num palco">
+      <h1 class="capa-nome"><span>Pedro</span> <span>Crispim</span></h1>
+    </div>
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa-trilho">
+        <span>Amar todo mundo</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span><span>Para mim o viver é Cristo, e o morrer é lucro</span>
+        <span>Amar todo mundo</span><span>Inclusão</span><span>Jesus</span><span>Ministério infantil</span><span>Ninguém fica de fora</span><span>Para mim o viver é Cristo, e o morrer é lucro</span>
+      </div>
+    </div>
+    <p class="linha">Sirvo a Deus no ministério infantil e criei o&nbsp;Luz&nbsp;da&nbsp;Inclusão. <strong>Toda criança tem lugar.</strong></p>
+  </header>
+
+  <div class="miolo">
+
+    <section class="grupo" aria-labelledby="t-projeto">
+      <h2 class="rotulo" id="t-projeto">O projeto</h2>
+      <ul class="lista">
+        <li>
+          <a class="cartao cartao-vermelho" href="https://projetoluzdainclusao.com.br/" target="_blank" rel="noopener">
+            <span class="cartao-topo"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-lampada"/></svg></span><span class="cartao-nome">Projeto Luz da Inclusão</span><svg class="ic ir" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></span>
+            <span class="cartao-sub">Inclusão de crianças e famílias na igreja</span>
+            <span class="etiquetas"><span>Guias simples</span><span>Materiais grátis em PDF</span><span>Fé e inclusão</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="cartao cartao-claro" href="https://projetoluzdainclusao.com.br/kids/" target="_blank" rel="noopener">
+            <span class="cartao-topo"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-livro"/></svg></span><span class="cartao-nome">Luz Kids</span><svg class="ic ir" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></span>
+            <span class="cartao-sub">Histórias bíblicas, jogos e desenhos para crianças</span>
+            <span class="etiquetas"><span>Livrinhos</span><span>Atividades para imprimir</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="cartao cartao-insta" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener">
+            <span class="cartao-topo"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-instagram"/></svg></span><span class="cartao-nome">Instagram do projeto</span><svg class="ic ir" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></span>
+            <span class="arroba"><b>@</b>projetoluzdainclusao</span>
+            <span class="cartao-sub">Acompanhe o Luz da Inclusão</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="grupo grupo-conversa" aria-labelledby="t-conversa">
+      <h2 class="rotulo" id="t-conversa">Fale comigo</h2>
+      <ul class="lista">
+        <li><a class="link" href="https://wa.me/5511958122711?text=Ol%C3%A1%2C%20Pedro!%20Vi%20a%20sua%20bio%20e%20gostaria%20de%20falar%20sobre%20uma%20palestra.%20A%20data%20e%20o%20local%20seriam%3A%20%5Binforme%5D." target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-mic"/></svg></span><span class="link-texto"><span class="link-nome">Palestras pelo WhatsApp</span><span class="link-sub">Convide para falar na sua igreja ou evento</span></span><span class="sr"> (abre o WhatsApp)</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-conversa"/></svg></a></li>
+        <li><a class="link" href="https://wa.me/5511958122711?text=Ol%C3%A1%2C%20Pedro!%20Vi%20a%20sua%20bio%20e%20quero%20conversar%20sobre%20um%20app%20ou%20site%20para%20o%20meu%20neg%C3%B3cio%20ou%20igreja." target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-celular"/></svg></span><span class="link-texto"><span class="link-nome">Apps e sites pelo WhatsApp</span><span class="link-sub">Peça um orçamento sem compromisso</span></span><span class="sr"> (abre o WhatsApp)</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-conversa"/></svg></a></li>
+        <li><a class="link" href="https://www.linkedin.com/in/pedro-henrique-crispim-795049257" target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-linkedin"/></svg></span><span class="link-texto"><span class="link-nome">LinkedIn</span><span class="link-sub">Minha trajetória profissional</span></span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></a></li>
+        <li><a class="link" href="https://github.com/PedroHenriqueCrispim" target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-github"/></svg></span><span class="link-texto"><span class="link-nome">GitHub</span><span class="link-sub">Meu perfil de programador</span></span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></a></li>
+      </ul>
+    </section>
+
   </div>
 
-  <nav class="links" aria-label="Links do Pedro">
-    <ul>
-      <li><a class="link principal" href="https://projetoluzdainclusao.com.br/" target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-lampada"/></svg></span><span class="link-texto"><span class="link-nome">Projeto Luz da Inclusão</span><span class="link-sub">Inclusão de crianças e famílias na igreja</span></span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></a></li>
-      <li><a class="link" href="https://projetoluzdainclusao.com.br/kids/" target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-livro"/></svg></span><span class="link-texto"><span class="link-nome">Luz Kids · histórias e atividades para crianças</span><span class="link-sub">Histórias bíblicas, jogos e desenhos do Projeto Luz da Inclusão</span></span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></a></li>
-      <li><a class="link" href="https://wa.me/5511958122711?text=Ol%C3%A1%2C%20Pedro!%20Vi%20a%20sua%20bio%20e%20gostaria%20de%20falar%20sobre%20uma%20palestra.%20A%20data%20e%20o%20local%20seriam%3A%20%5Binforme%5D." target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-mic"/></svg></span><span class="link-texto"><span class="link-nome">Palestras pelo WhatsApp</span><span class="link-sub">Convide para falar na sua igreja ou evento</span></span><span class="sr"> (abre o WhatsApp)</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-conversa"/></svg></a></li>
-      <li><a class="link" href="https://www.linkedin.com/in/pedro-henrique-crispim-795049257" target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-linkedin"/></svg></span><span class="link-texto"><span class="link-nome">LinkedIn</span><span class="link-sub">Minha trajetória profissional</span></span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></a></li>
-      <li><a class="link" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-instagram"/></svg></span><span class="link-texto"><span class="link-nome">Instagram do projeto</span><span class="link-sub">Acompanhe o Luz da Inclusão</span></span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-fora"/></svg></a></li>
-      <li>
-        <a class="link" href="https://wa.me/5511958122711?text=Ol%C3%A1%2C%20Pedro!%20Vi%20a%20sua%20bio%20e%20quero%20conversar%20sobre%20um%20app%20ou%20site%20para%20o%20meu%20neg%C3%B3cio%20ou%20igreja." target="_blank" rel="noopener"><span class="selo" aria-hidden="true"><svg class="ic" focusable="false"><use href="#i-celular"/></svg></span><span class="link-texto"><span class="link-nome">Apps e sites sob medida</span><span class="link-sub">Peça um orçamento sem compromisso</span></span><span class="sr"> (abre o WhatsApp)</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-conversa"/></svg></a>
-      </li>
-    </ul>
-  </nav>
+  <section class="servindo" aria-labelledby="t-servindo">
+    <div class="servindo-topo">
+      <h2 class="titulo" id="t-servindo">Servindo</h2>
+      <span class="dica" aria-hidden="true">deslize <b>→</b></span>
+    </div>
+    <div class="carrossel" tabindex="0" role="region" aria-label="Fotos do Pedro servindo">
+      <figure><img src="img/maoslevantadas.jpg" width="720" height="899" loading="lazy" decoding="async" alt="Pedro sorrindo com o microfone, com jovens levantando a mão."></figure>
+      <figure><img src="img/palco.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Pedro no palco azul, visto da plateia."></figure>
+      <figure><img src="img/plateia.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Pedro pregando para jovens sentados."></figure>
+    </div>
+  </section>
 
-  <div class="fe">
-    <figure class="versiculo">
-      <blockquote><p>“Instrua a criança no caminho em que deve andar, e, mesmo com o passar dos anos, não se desviará dele.”</p></blockquote>
-      <figcaption>(Provérbios 22:6, NVI)</figcaption>
-    </figure>
+  <section class="versiculo" aria-labelledby="t-pele">
+    <div class="versiculo-dentro">
+      <h2 class="rotulo" id="t-pele">O versículo que eu carrego na pele</h2>
+      <p class="numero" aria-hidden="true">22:6</p>
+      <figure>
+        <blockquote><p>“Instrua a criança no caminho em que deve andar, e, mesmo com o passar dos anos, não se desviará dele.”</p></blockquote>
+        <figcaption>(Provérbios 22:6, NVI)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="amor" aria-label="O segundo mandamento">
     <p class="ponte">Jesus ensinou que o primeiro mandamento é amar a Deus de todo o coração. E o segundo:</p>
-    <figure class="versiculo">
+    <figure>
       <blockquote><p>“Ame ao seu próximo como a você mesmo.”</p></blockquote>
       <figcaption>(Mateus 22:39, NVI)</figcaption>
     </figure>
-  </div>
+  </section>
 
   <footer class="pe">
+    <p class="assinatura"><img src="img/pedro-192.jpg" width="192" height="192" loading="lazy" decoding="async" alt="">Pedro Henrique Crispim</p>
     <p>Esta é a página pessoal do Pedro. O Luz da Inclusão é um projeto social separado, sem fins lucrativos.</p>
     <p>Textos bíblicos: Bíblia Sagrada, Nova Versão Internacional®, NVI® © 1993, 2000, 2011, 2023 por Biblica, Inc. Usado com permissão. Todos os direitos reservados mundialmente.</p>
     <p><a href="/privacidade/">Privacidade</a></p>
