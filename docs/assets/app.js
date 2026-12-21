@@ -4145,6 +4145,23 @@
   };
 
    
+  
+  const CREDITO = {
+    frase: 'Os versículos das respostas vêm de uma tradução da Bíblia, a ONBV.',
+    linha: 'Versículos (ONBV): Biblica® Open Nova Bíblia Viva™ © 2007, 2010 Biblica, Inc. · Licença CC BY-SA 4.0 · Original grátis em www.biblica.com e open.bible · ',
+    titulo: 'Créditos completos',
+    aviso: [
+      'Biblica® Open Nova Bíblia Viva™',
+      'Copyright © 2007, 2010 by Biblica, Inc.',
+      '“Biblica” é uma marca registrada na Oficina de Patentes e Marcas dos Estados Unidos por Biblica, Inc. Usado com permissão.',
+      '“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.',
+      'Licença Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0): creativecommons.org/licenses/by-sa/4.0',
+      'O original, dos detentores dos direitos, está disponível de graça em www.biblica.com e open.bible. Versículos citados sem alteração.'
+    ]
+  };
+  const CREDITO_INTEIROS = /(CC BY-SA 4\.0|creativecommons\.org\/licenses\/by-sa\/4\.0|www\.biblica\.com|open\.bible)/;
+
+   
   const CONVERSA = [
     ['identidade', ['quem e voce', 'quem e vc', 'quem e tu', 'quem esta falando', 'o que voce faz', 'o que vc faz', 'o que voce e', 'voce e uma ia', 'vc e uma ia', 'voce e um robo', 'vc e um robo', 'voce e robo', 'voce e uma pessoa', 'voce e humana', 'como voce funciona', 'qual seu nome', 'qual o seu nome', 'qual e o seu nome', 'como voce se chama', 'o que posso perguntar', 'o que eu posso perguntar', 'pode me ajudar', 'me ajuda', 'ajuda']],
     ['agradecimento', ['muito obrigado', 'muito obrigada', 'obrigado', 'obrigada', 'obg', 'brigado', 'brigada', 'valeu', 'vlw', 'grato', 'grata', 'gratidao', 'agradeco', 'deus te abencoe', 'deus abencoe', 'amem']],
@@ -4308,7 +4325,11 @@
           h('p', { class: 'luz-topo__status' }, h('span', { class: 'luz-topo__ponto', 'aria-hidden': 'true' }), 'Assistente do Projeto Luz da Inclusão'))),
       h('div', { class: 'luz-topo__acoes' }, btnA11y, btnNova));
 
-    const como = criarComoFunciona();
+    const como = criarJanela('luz-como-titulo', 'Como a Luz funciona', listaComoFunciona);
+    const creditos = criarJanela('luz-creditos-titulo', CREDITO.titulo, avisoDeCredito);
+    const credito = h('footer', { class: 'luz-credito' },
+      h('p', null, CREDITO.frase),
+      h('p', null, linhaDoCredito(CREDITO.linha, false), h('button', { class: 'luz-form__link', type: 'button', onclick: creditos.abrir }, CREDITO.titulo)));
 
     const form = h('form', { class: 'luz-form', onsubmit: function (e) { e.preventDefault(); enviar(); } },
       h('label', { for: 'luz-campo', class: 'sr-only' }, 'Sua pergunta para a Luz'),
@@ -4323,18 +4344,19 @@
         h('span', null, 'Precisa conversar? CVV ', h('a', { href: 'tel:188' }, '188')),
         contador, restantesEl));
 
-    const corpo = h('div', { class: 'luz-app__corpo' }, h('div', { class: 'luz-app__coluna' }, boasVindas, conversa));
+    const corpo = h('div', { class: 'luz-app__corpo' }, h('div', { class: 'luz-app__coluna' }, boasVindas, conversa, credito));
     const app = h('section', { class: 'luz-app', 'data-estado': 'inicio', 'aria-label': 'Pergunte à Luz' },
-      topo, corpo, h('div', { class: 'luz-app__base' }, h('div', { class: 'luz-app__coluna' }, form)), como.painel);
+      topo, corpo, h('div', { class: 'luz-app__base' }, h('div', { class: 'luz-app__coluna' }, form)), como.painel, creditos.painel);
 
     ui = {
       app: app, corpo: corpo, conversa: conversa, campo: campo, isca: isca, enviar: enviarBtn, contador: contador,
-      restantes: restantesEl, status: status, boasVindas: boasVindas, avatares: [avatarGrande, avatarTopo]
+      restantes: restantesEl, status: status, credito: credito, boasVindas: boasVindas, avatares: [avatarGrande, avatarTopo]
     };
     atualizarRestantes();
   }
 
-  function criarComoFunciona() {
+   
+  function criarJanela(id, titulo, montar) {
     let anterior = null;
     const fechar = function () {
       painel.hidden = true;
@@ -4345,16 +4367,9 @@
     const fecharBtn = h('button', { class: 'luz-como__fechar', type: 'button', onclick: fechar }, L.icone('fechar'), h('span', { class: 'sr-only' }, 'Fechar'));
     const painel = h('div', { class: 'luz-como', hidden: true },
       h('div', { class: 'luz-como__fundo', onclick: fechar }),
-      h('div', { class: 'luz-como__caixa', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'luz-como-titulo' },
-        h('div', { class: 'luz-como__topo' }, h('h2', { id: 'luz-como-titulo' }, 'Como a Luz funciona'), fecharBtn),
-        h('ul', { class: 'luz-como__lista' },
-          h('li', null, h('strong', null, '📚 Com base no portal: '), 'quando o assunto está no portal, a Luz responde com base nele e mostra onde ler mais.'),
-          h('li', null, h('strong', null, '💡 Resposta geral: '), 'quando não está, mas é dos temas do projeto, ela dá uma resposta geral, sempre marcada.'),
-          h('li', null, h('strong', null, '🔒 Privacidade: '), 'não escreva nomes, telefones, e-mails, documentos ou detalhes de saúde de alguém. As perguntas são processadas pelo Google Gemini e não ficam guardadas no portal. ',
-            h('a', { href: '#/privacidade', 'data-rota': 'privacidade', onclick: fechar }, 'Saiba mais'), '.'),
-          h('li', null, h('strong', null, '💬 Conversa: '), 'até ' + LIMITE_VISITA + ' perguntas por visita ("oi" e "obrigado" não contam). Tudo some ao recarregar ou clicar em "Nova conversa".'),
-          h('li', null, h('strong', null, '🩺 Limites: '), 'a Luz pode errar e não substitui profissionais. Só profissionais de saúde avaliam e diagnosticam.'),
-          h('li', null, h('strong', null, '💛 Precisa conversar agora? '), 'O CVV atende de graça, 24 horas: ligue ', h('a', { href: 'tel:188' }, '188'), '.'))));
+      h('div', { class: 'luz-como__caixa', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': id },
+        h('div', { class: 'luz-como__topo' }, h('h2', { id: id }, titulo), fecharBtn),
+        montar(fechar)));
     return {
       painel: painel,
       abrir: function () {
@@ -4364,6 +4379,33 @@
         fecharBtn.focus();
       }
     };
+  }
+
+  function listaComoFunciona(fechar) {
+    return h('ul', { class: 'luz-como__lista' },
+      h('li', null, h('strong', null, '📚 Com base no portal: '), 'quando o assunto está no portal, a Luz responde com base nele e mostra onde ler mais.'),
+      h('li', null, h('strong', null, '💡 Resposta geral: '), 'quando não está, mas é dos temas do projeto, ela dá uma resposta geral, sempre marcada.'),
+      h('li', null, h('strong', null, '🔒 Privacidade: '), 'não escreva nomes, telefones, e-mails, documentos ou detalhes de saúde de alguém. As perguntas são processadas pelo Google Gemini e não ficam guardadas no portal. ',
+        h('a', { href: '#/privacidade', 'data-rota': 'privacidade', onclick: fechar }, 'Saiba mais'), '.'),
+      h('li', null, h('strong', null, '💬 Conversa: '), 'até ' + LIMITE_VISITA + ' perguntas por visita ("oi" e "obrigado" não contam). Tudo some ao recarregar ou clicar em "Nova conversa".'),
+      h('li', null, h('strong', null, '🩺 Limites: '), 'a Luz pode errar e não substitui profissionais. Só profissionais de saúde avaliam e diagnosticam.'),
+      h('li', null, h('strong', null, '💛 Precisa conversar agora? '), 'O CVV atende de graça, 24 horas: ligue ', h('a', { href: 'tel:188' }, '188'), '.'));
+  }
+
+  function avisoDeCredito() {
+    return h('div', { class: 'luz-como__aviso' }, CREDITO.aviso.map(function (linha) {
+      return h('p', { lang: linha.indexOf('trademark') > -1 ? 'en' : null }, linhaDoCredito(linha, true));
+    }));
+  }
+
+   
+  function linhaDoCredito(texto, comLinks) {
+    return texto.split(CREDITO_INTEIROS).map(function (parte, i) {
+      if (i % 2 === 0) return parte;
+      return comLinks && parte.indexOf('CC') !== 0
+        ? h('a', { href: 'https://' + parte, target: '_blank', rel: 'noopener' }, parte)
+        : h('span', { class: 'luz-inteiro' }, parte);
+    });
   }
 
   function ajustarAltura() {
@@ -4398,9 +4440,14 @@
   }
 
    
+   
+  function fimDaConversa() {
+    return ui.credito.firstChild.offsetTop - ui.corpo.offsetTop - ui.corpo.clientHeight;
+  }
+
   function rolarParaFim() {
     const caixa = ui.corpo;
-    caixa.scrollTo ? caixa.scrollTo({ top: caixa.scrollHeight, behavior: semAnimacao() ? 'auto' : 'smooth' }) : (caixa.scrollTop = caixa.scrollHeight);
+    caixa.scrollTo ? caixa.scrollTo({ top: fimDaConversa(), behavior: semAnimacao() ? 'auto' : 'smooth' }) : (caixa.scrollTop = fimDaConversa());
   }
 
   function msgPessoa(texto) {
@@ -4441,7 +4488,7 @@
         feitos += pega;
         if (atual.no.nodeValue.length >= atual.texto.length) i++;
       }
-      ui.corpo.scrollTop = ui.corpo.scrollHeight;
+      ui.corpo.scrollTop = fimDaConversa();
       if (feitos < total) { requestAnimationFrame(tick); return; }
       alvo.classList.remove('luz-digitando');
       if (depois) depois();
@@ -4580,7 +4627,7 @@
         }
         const resposta = String(d.texto || '');
         const geral = d.origem === 'geral';
-        trocas.push({ p: texto, r: textoSimples(resposta).slice(0, 700) });
+        trocas.push({ p: texto, r: textoSimples(resposta).slice(0, 700), onbv: true });
         trocas = trocas.slice(-2);
         
         const corpoTexto = h('div', { class: 'luz-resposta' }, L.textoRico(resposta.replace(/\s*\[\d\]/g, '')).conteudo);
