@@ -1970,7 +1970,6 @@ html.a11y-links a[class]:focus-visible { outline: 4px solid var(--noite); outlin
   .folha--janela.folha--desenho { width: min(92vw, 860px, calc((100vh - 230px) * 4 / 3 + 48px)); max-width: none }
   .folha--desenho .lupa { max-height: calc(100vh - 230px) }
 }
-a[href^="http"]:not([data-ir]):not([href*="projetoluzdainclusao.com.br/kids"]) { -webkit-touch-callout: none }
 </style>
 </head>
 <body>
@@ -2598,24 +2597,6 @@ function doProjeto(url) { try { return new URL(url).hostname.replace(/^www\./, '
 function doKids(url) { try { const u = new URL(url, location.href); return doProjeto(u.href) && /^\/kids(\/|$)/.test(u.pathname); } catch (e) { return false; } }
  
 const vaiParaFora = a => !a.dataset.ir && /^https?:/.test(a.href) && !doKids(a.href) && (doProjeto(a.href) || a.origin !== location.origin);
-function sair(url, origem) {
-  if (!/^https?:\/\//.test(url)) return;
-  if (doKids(url)) return abrirFora(url);
-  const a = 13 + Math.floor(Math.random() * 7), b = 6 + Math.floor(Math.random() * 4);
-  abrirJanela('Peça para um adulto', '<p class="janela__p">Este link sai do Luz Kids. Para continuar, um adulto precisa responder:</p>' +
-    `<form class="portao" novalidate><label class="campo__rot" for="portao-r">Quanto é ${a} + ${b}?</label><input class="campo-codigo" id="portao-r" type="text" inputmode="numeric" maxlength="3" autocomplete="off" aria-describedby="portao-e">` +
-    '<p class="campo__erro" id="portao-e" role="alert"></p><div class="dupla"><button class="botao botao--contorno" type="button" data-fechar>Voltar</button><button class="botao botao--azul" type="submit">Continuar</button></div></form>', {
-    icone: 'cadeado', origem: origem,
-    aoAbrir: (d, fechar) => {
-      const r = $('#portao-r', d); r.focus();
-      $('form', d).addEventListener('submit', e => {
-        e.preventDefault();
-        if (Number(r.value) === a + b) { fechar(); abrirFora(url); return; }
-        $('#portao-e', d).textContent = 'Resposta errada. Peça ajuda para um adulto.'; r.setAttribute('aria-invalid', 'true'); r.value = ''; r.focus();
-      });
-    }
-  });
-}
 
  
 const MATERIAIS = SITE + 'materiais/';                                            
@@ -3498,16 +3479,12 @@ function falarNome(e) {
   const b = a11y.ouvirBotoes && e.target.closest('a, button, summary, label'); if (!b || b.classList.contains('ouvir') || b.closest('.jogo-area')) return;
   falarCurto(b.getAttribute('aria-label') || ($('b', b) || b).textContent);
 }
- 
-const linkDeFora = e => { const n = e.target, el = n && (n.nodeType === 1 ? n : n.parentElement), lk = el && el.closest('a[href]'); return lk && vaiParaFora(lk) ? lk : null; };
-document.addEventListener('auxclick', e => { const lk = e.button === 1 && linkDeFora(e); if (lk) { e.preventDefault(); sair(lk.href, lk); } });
-['contextmenu', 'dragstart'].forEach(t => document.addEventListener(t, e => { if (linkDeFora(e)) e.preventDefault(); }));
 document.addEventListener('click', e => {
-  const lk = e.target.closest('a[href]'); if (lk && vaiParaFora(lk)) { e.preventDefault(); sair(lk.href, lk); return; }
+  const lk = e.target.closest('a[href]'); if (lk && vaiParaFora(lk)) { e.preventDefault(); abrirFora(lk.href); return; }
   const el = e.target.closest('[data-ir], [data-rola], [data-sair], [data-acao], [data-filtro], [data-pagina], [data-palavra], [data-dia], [data-semana]');
   if (!el) return falarNome(e);
   const d = el.dataset, outraAba = e.ctrlKey || e.metaKey || e.shiftKey || e.altKey;
-  if (d.sair !== undefined) { e.preventDefault(); sair(el.href, el); return; }
+  if (d.sair !== undefined) { e.preventDefault(); abrirFora(el.href); return; }
   if (d.rola) {                                 
     e.preventDefault(); const alvo = document.getElementById(d.rola); if (!alvo) return;
     alvo.scrollIntoView({ block: 'start', behavior: rolagem() }); focar($('h2', alvo) && d.rola !== 'conteudo' ? $('h2', alvo) : alvo); return falarNome(e);
