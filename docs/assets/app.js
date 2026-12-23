@@ -4055,7 +4055,7 @@
   'use strict';
   if (!L) return;
   const h = L.h;
-  const ATUALIZADO = 'outubro de 2026';
+  const ATUALIZADO = 'dezembro de 2026';
 
   function bloco(titulo, paragrafos) {
     return h('section', { class: 'priv__bloco' },
@@ -4084,6 +4084,7 @@
           h('h2', { class: 'priv__titulo' }, 'Em resumo'),
           h('ul', { class: 'priv__lista priv__lista--check' },
             h('li', null, 'Não usamos cookies, anúncios nem rastreamento.'),
+            assistente ? h('li', null, 'O assistente guarda no seu navegador um número sorteado, só para contar as perguntas.') : null,
             h('li', null, 'Não pedimos cadastro e não sabemos quem você é.'),
             h('li', null, 'Nunca vendemos nem repassamos dados.'))),
         bloco('O que registramos', [
@@ -4098,6 +4099,7 @@
           [
             'Sua pergunta é enviada ao Google Gemini (inteligência artificial) para gerar a resposta. Pelos termos do Google, esse conteúdo pode ser usado para melhorar os serviços dele.',
             'Não guardamos as perguntas.',
+            'Para contar as perguntas, o seu navegador guarda um número sorteado, que não diz quem você é, e o envia junto com cada pergunta. Ele vale por 24 horas e é apagado na sua primeira visita depois disso. O servidor guarda só quantas perguntas esse número fez e apaga essa contagem 6 horas depois da última pergunta. Para apagar o número antes, limpe os dados de navegação.',
             'Não escreva nomes, telefones, documentos ou detalhes de saúde de alguém.',
             'Perguntas sobre crise não são enviadas: o site mostra na hora o CVV (188).',
             'As respostas podem conter erros e não substituem profissionais.'
@@ -4129,6 +4131,29 @@
   const h = L.h;
   const LIMITE_VISITA = 10;
   const MAX = 500;
+
+  
+
+  const VALE_CHAVE = 'luz:vale';
+  const VALE_FORMATO = /^v1\.[0-9a-f]{32}\.\d{10}\.[A-Za-z0-9_-]{43}$/;
+  const VALE_VALIDADE = 24 * 60 * 60 * 1000;
+  function lerVale() {
+    try {
+      const bruto = window.localStorage.getItem(VALE_CHAVE);
+      if (bruto === null) return '';
+      let guardado = null;
+      try { guardado = JSON.parse(bruto); } catch (e) { guardado = null; }
+      const idade = guardado ? Date.now() - Number(guardado.em) : NaN;
+      if (guardado && VALE_FORMATO.test(String(guardado.v)) && idade > -300000 && idade < VALE_VALIDADE) return guardado.v;
+      window.localStorage.removeItem(VALE_CHAVE);   
+    } catch (e) {   }
+    return '';
+  }
+  function guardarVale(v) {
+    if (typeof v !== 'string' || !VALE_FORMATO.test(v) || v === lerVale()) return;   
+    try { window.localStorage.setItem(VALE_CHAVE, JSON.stringify({ v: v, em: Date.now() })); } catch (e) {   }
+  }
+  lerVale();   
 
   const cfg = L.config() || {};
   if (cfg.ASSISTENTE_DISPONIVEL !== 'SIM') return;
@@ -4387,7 +4412,7 @@
       h('li', null, h('strong', null, '💡 Resposta geral: '), 'quando não está, mas é dos temas do projeto, ela dá uma resposta geral, sempre marcada.'),
       h('li', null, h('strong', null, '🔒 Privacidade: '), 'não escreva nomes, telefones, e-mails, documentos ou detalhes de saúde de alguém. As perguntas são processadas pelo Google Gemini e não ficam guardadas no portal. ',
         h('a', { href: '#/privacidade', 'data-rota': 'privacidade', onclick: fechar }, 'Saiba mais'), '.'),
-      h('li', null, h('strong', null, '💬 Conversa: '), 'até ' + LIMITE_VISITA + ' perguntas por visita ("oi" e "obrigado" não contam). Tudo some ao recarregar ou clicar em "Nova conversa".'),
+      h('li', null, h('strong', null, '💬 Conversa: '), 'até ' + LIMITE_VISITA + ' perguntas por visita, com um limite por dia ("oi" e "obrigado" não contam). A conversa some ao recarregar ou clicar em "Nova conversa". Para contar as perguntas, fica no navegador só um número sorteado, que vale por 24 horas.'),
       h('li', null, h('strong', null, '🩺 Limites: '), 'a Luz pode errar e não substitui profissionais. Só profissionais de saúde avaliam e diagnosticam.'),
       h('li', null, h('strong', null, '💛 Precisa conversar agora? '), 'O CVV atende de graça, 24 horas: ligue ', h('a', { href: 'tel:188' }, '188'), '.'));
   }
@@ -4612,6 +4637,7 @@
 
     google.script.run
       .withSuccessHandler(function (r) {
+        if (r && r.vale) guardarVale(r.vale);   
         if (!r || !r.ok) {
           concluir(h('p', null, (r && r.message) || 'Não consegui responder agora. Tente de novo em alguns instantes.'), 'luz-msg--aviso', true);
           return;
@@ -4642,7 +4668,7 @@
       .withFailureHandler(function () {
         concluir(h('p', null, 'Não consegui responder agora. Verifique sua conexão e tente de novo.'), 'luz-msg--aviso', true);
       })
-      .perguntarAssistente({ pergunta: texto, tempo: Date.now() - criadoEm, site: ui.isca.value, historico: trocas.slice(-2) });
+      .perguntarAssistente({ pergunta: texto, tempo: Date.now() - criadoEm, site: ui.isca.value, historico: trocas.slice(-2), vale: lerVale() });
   }
 
    
