@@ -1,0 +1,653 @@
+/* Páginas da bio do Instagram (/links/ e a lista de materiais, /links/materiais/) · visual novo do Luz, com os mesmos tokens e a mesma lâmpada com ondas do
+   portal novo. Ideia: "a luz acende e mostra o caminho". A noite fica só no cartão da lâmpada; o resto é papel (creme e
+   branco). Azul #2448B8 só no destaque (o cartão do Portal e a palavra "Inclusão"); amarelo só na lâmpada; a faixa de 5
+   cores é o único arco-íris, fina. Cartões no estilo "Capa" das caixinhas do portal (capa de cor com o desenho). */
+
+/* fontes do próprio site (nada de servidor de fora): Atkinson Hyperlegible no texto e Bricolage Grotesque nos títulos */
+@font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 400; font-display: swap; src: url(../estilo/fontes/atkinson-400.woff2) format('woff2'); }
+@font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 700; font-display: swap; src: url(../estilo/fontes/atkinson-700.woff2) format('woff2'); }
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(../estilo/fontes/bricolage-var.woff2) format('woff2'); }
+
+:root {
+  --noite: #0F1B4C; --amarelo: #FFC83D; --creme: #FAF5EA; --tinta: #121633; --suave: #3E4366; --branco: #FFFFFF;
+  --azul: #2448B8; --azul-fundo: #1E3C9E; --linha: #E6E0D2; --linha-forte: #D9D0BD;
+  --f-azul: #2448B8; --f-vermelho: #E04A3F; --f-verde: #2E9A6B; --f-violeta: #8A5CD6;
+  --fonte-titulo: 'Bricolage Grotesque', 'Trebuchet MS', system-ui, sans-serif;
+  --fonte-texto: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --curva: cubic-bezier(.2, .8, .2, 1);
+}
+/* cores de cada tema: as mesmas das caixinhas do portal (o mesmo nome = a mesma cor no site todo) */
+[data-tema="azul"] { --tema-meio: #C6D3F6; --tema-suave: #E8EDFB; --tema-texto: #1E3C9E; --tema-forte: #2448B8; }
+[data-tema="verde"] { --tema-meio: #BFE2D0; --tema-suave: #E2F3EB; --tema-texto: #1D7350; --tema-forte: #2E9A6B; }
+[data-tema="vermelho"] { --tema-meio: #F3C4C4; --tema-suave: #FCE7E6; --tema-texto: #B3271E; --tema-forte: #E04A3F; }
+[data-tema="violeta"] { --tema-meio: #D7C8F4; --tema-suave: #EFE8FB; --tema-texto: #6438B0; --tema-forte: #8A5CD6; }
+/* no amarelo, a capa usa o tom suave (nunca o amarelo forte numa área grande) e o recheio do desenho, o tom do meio */
+[data-tema="amarelo"] { --tema-meio: #FFF3D1; --tema-suave: #FFF3D1; --tema-texto: #0F1B4C; --tema-du: #FBDE8C; --tema-forte: #FFC83D; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--creme); }
+html.a11y-fonte-1 { font-size: 112.5%; } html.a11y-fonte-2 { font-size: 125%; } html.a11y-fonte-3 { font-size: 140%; }
+body { margin: 0; background: var(--creme); color: var(--tinta); font-family: var(--fonte-texto); font-size: 1.0625rem; line-height: 1.6;
+  -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
+h1, h2, h3, h4, p, ul, ol { margin: 0; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+.sr-only, .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ico, .ic { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+:focus-visible { outline: 3px solid var(--noite); outline-offset: 3px; }
+
+/* ---------- a página: celular primeiro, uma coluna. As duas colunas do computador viram uma só, nesta ordem:
+   a lâmpada, o título, os destinos e o "Fale comigo" (a lâmpada é enfeite; o leitor de tela começa pelo título) ---------- */
+.bio { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; max-width: 480px; margin: 0 auto; padding: 16px 20px 0; }
+.col-a, .col-b { display: contents; }
+.luz { order: 1; } .txt { order: 2; } .destinos { order: 3; } .fale { order: 4; }
+
+/* ---------- o herói: o cartão da noite com a lâmpada e as ondas (o desenho do portal novo, igual) ---------- */
+.luz { position: relative; display: flex; flex-direction: column; }
+/* no celular, o selo "Fé cristã como base" flutua no pé do cartão (metade dentro, metade fora, como o balão do
+   portal): o cartão ganha 8 px e a lâmpada fica 8 px menor, para a base ficar 10 px acima do selo */
+.luz__cartao { order: 1; position: relative; height: 196px; border-radius: 28px; overflow: hidden; background: var(--noite); --lw: 140px; --lt: 11px; forced-color-adjust: none; }
+.luz__ondas, .luz__lamp { position: absolute; left: 50%; top: var(--lt); width: var(--lw); height: auto; transform: translateX(-50%); overflow: visible; }
+.onda-1 { fill: #22378A; } .onda-2 { fill: #1A2C74; } .onda-3 { fill: #142262; }
+.lamp-stop1 { stop-color: var(--amarelo); stop-opacity: .58; } .lamp-stop2 { stop-color: var(--amarelo); stop-opacity: 0; }
+.luz .lamp-vidro { fill: rgba(250, 245, 234, .05); fill-opacity: 1; stroke: var(--amarelo); stroke-width: 6; stroke-linejoin: round; }
+.luz .lamp-peca, .luz .lamp-miolo, .luz .lamp-base { fill: var(--amarelo); }
+.luz .lamp-base--2 { opacity: .8; } .luz .lamp-base--3 { opacity: .6; }
+.luz .lamp-raios line { stroke: var(--amarelo); stroke-width: 6; stroke-linecap: round; }
+.luz__lamp .lamp-raios { opacity: 1; } /* os raios inteiros, como no portal novo (o arquivo do símbolo traz .8, o do medalhão) */
+.faixa { display: flex; height: 6px; border-radius: 999px; overflow: hidden; }
+.faixa i { flex: 1; }
+.faixa i:nth-child(1) { background: var(--f-azul); } .faixa i:nth-child(2) { background: var(--amarelo); } .faixa i:nth-child(3) { background: var(--f-vermelho); }
+.faixa i:nth-child(4) { background: var(--f-verde); } .faixa i:nth-child(5) { background: var(--f-violeta); }
+.luz__faixa { order: 3; margin-top: 12px; }
+.selo-f { order: 2; position: relative; z-index: 2; align-self: flex-start; display: flex; align-items: center; gap: 10px; max-width: calc(100% - 32px);
+  margin: -24px 0 0 16px; padding: 8px 14px 8px 8px; border-radius: 16px; border: 1px solid rgba(15, 27, 76, .10); background: var(--branco);
+  color: var(--tinta); font-weight: 700; font-size: .9375rem; line-height: 1.25; text-wrap: balance;
+  box-shadow: 0 10px 28px rgba(15, 27, 76, .16), 0 2px 6px rgba(15, 27, 76, .08); }
+/* o círculo do selo: 32 px no celular (sem o ".selo-f" na frente, a regra da .luzinha, mais abaixo, deixava 48 px) */
+.selo-f .luzinha--p { flex-shrink: 0; width: max(32px, 1.25em); height: max(32px, 1.25em); } /* cresce com a letra, sempre redondo */
+.selo-f .luzinha--p .ico { width: max(17px, .66em); height: max(17px, .66em); color: var(--amarelo); stroke-width: 2.8; }
+
+/* o botão "Acessibilidade", um só e discreto: no canto da noite, longe da lâmpada, nunca por cima de texto */
+.a11y-bt { position: absolute; top: 12px; right: 12px; z-index: 2; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 44px; min-height: 44px; padding: 0 11px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .34);
+  background: rgba(255, 255, 255, .10); color: #fff; font: 700 1rem/1.2 var(--fonte-texto); cursor: pointer;
+  transition: background-color .18s var(--curva), border-color .18s var(--curva); }
+.a11y-bt:hover { background: rgba(255, 255, 255, .18); border-color: rgba(255, 255, 255, .6); }
+.a11y-bt:focus-visible { outline-color: #fff; outline-offset: 2px; }
+.a11y-bt__txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- título e frase (o texto que está no ar) ---------- */
+.txt { margin-top: 24px; }
+.txt h1 { font-family: var(--fonte-titulo); font-weight: 600; letter-spacing: -0.01em; color: var(--noite); line-height: 1.06;
+  font-size: min(clamp(2rem, 9.6vw, 2.5rem), 15vw); text-wrap: balance; }
+/* o título para de crescer em 15vw: com a letra enorme, "Inclusão" cabe inteira na linha */
+.txt__pre { display: block; margin-bottom: 6px; font-family: var(--fonte-texto); font-size: 1.0625rem; font-weight: 700; letter-spacing: 0; line-height: 1.3; color: var(--suave); }
+.txt h1 em { font-style: normal; color: var(--azul); }
+.txt p { margin-top: 12px; max-width: 34rem; font-size: 1.125rem; line-height: 1.55; color: var(--suave); text-wrap: pretty; }
+
+/* ---------- os destinos: 1 principal (azul, o Portal) e os outros em papel branco com a capa de cor ---------- */
+.destinos { display: grid; gap: 12px; margin-top: 24px; container-type: inline-size; }
+.cartao { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 16px;
+  min-height: 88px; padding: 16px 18px 16px 16px; border-radius: 22px; background: var(--branco); border: 1px solid var(--linha);
+  box-shadow: 0 2px 0 0 var(--linha); color: var(--tinta); text-decoration: none; -webkit-tap-highlight-color: transparent;
+  transition: transform .18s var(--curva), box-shadow .18s var(--curva), border-color .18s var(--curva); }
+.cartao__txt { display: block; min-width: 0; }
+.cartao__txt strong { display: block; font-size: 1.1875rem; line-height: 1.3; color: var(--noite); text-wrap: balance; }
+.cartao__txt > span:not(.sr-only) { display: block; margin-top: 2px; font-size: 1rem; line-height: 1.45; color: var(--suave); text-wrap: pretty; }
+.cartao__seta { width: 1.375rem; height: 1.375rem; color: var(--azul); transition: transform .18s var(--curva); }
+a.cartao:hover, .cartao-det > summary:hover { transform: translateY(-2px); box-shadow: 0 4px 0 0 var(--linha-forte); border-color: var(--linha-forte); }
+a.cartao:active { transform: translateY(1px); box-shadow: 0 1px 0 0 var(--linha-forte); }
+a.cartao:hover .cartao__seta { transform: translateX(3px); }
+a.cartao[rel="noopener"]:hover .cartao__seta { transform: translate(2px, -2px); }
+
+/* principal: papel azul com lábio de tinta (a peça sobe ao apontar e desce ao tocar) */
+.cartao--principal { min-height: 104px; padding: 18px 20px 18px 18px; background: var(--azul); border-color: var(--azul); color: #fff; box-shadow: 0 4px 0 0 var(--noite); }
+.cartao--principal .cartao__ico { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #fff; color: var(--azul); }
+.cartao--principal .cartao__ico .ico { width: 28px; height: 28px; stroke-width: 1.8; }
+.cartao--principal .cartao__txt strong { font-size: 1.3125rem; color: #fff; }
+.cartao--principal .cartao__txt > span { color: #E3E9FB; }
+.cartao--principal .cartao__seta { color: #fff; }
+a.cartao--principal:hover { background: var(--azul-fundo); border-color: var(--azul-fundo); box-shadow: 0 6px 0 0 var(--noite); }
+a.cartao--principal:active { box-shadow: 0 2px 0 0 var(--noite); }
+.cartao--principal:focus-visible { outline-offset: 5px; }
+
+/* capa: a "foto" do cartão, à esquerda, com o desenho de duas cores. Medida em px: como uma foto, não cresce com a letra */
+.cartao--capa { grid-template-columns: 72px minmax(0, 1fr) auto; column-gap: 14px; align-items: stretch; padding: 0 16px 0 0; overflow: hidden; }
+.cartao__capa { display: grid; place-items: center; background: var(--tema-meio); }
+.cartao--capa .cartao__txt { align-self: center; padding: 16px 0; }
+.cartao--capa .cartao__seta { align-self: center; }
+.gravura { display: block; width: 40px; height: 40px; fill: none; stroke-linecap: round; stroke-linejoin: round; overflow: visible; transition: transform .25s var(--curva); }
+.gravura__du { fill: var(--tema-du, var(--branco)); stroke: none; }
+.gravura__tr { stroke: var(--tema-texto); stroke-width: 1.5; }
+a.cartao:hover .gravura, .cartao-det > summary:hover .gravura { transform: rotate(-6deg) scale(1.06); }
+
+/* materiais: o mesmo cartão abre e mostra a lista (funciona sem JavaScript) */
+.cartao-det { border-radius: 22px; background: var(--branco); border: 1px solid var(--linha); box-shadow: 0 2px 0 0 var(--linha); }
+.cartao-det > summary { list-style: none; cursor: pointer; border: 0; box-shadow: none; background: transparent; border-radius: 21px; }
+.cartao-det > summary::-webkit-details-marker { display: none; }
+.cartao-det > summary .cartao__capa { border-radius: 21px 0 0 21px; }
+.cartao-det[open] > summary .cartao__capa { border-bottom-left-radius: 0; }
+.cartao-det[open] > summary { border-radius: 21px 21px 0 0; } /* o resumo corta a capa: aberto, o canto de baixo fica reto */
+.cartao-det > summary:hover { transform: none; box-shadow: none; }
+.cartao-det:has(> summary:hover) { border-color: var(--linha-forte); box-shadow: 0 3px 0 0 var(--linha-forte); }
+.cartao__seta--abre { transition: transform .22s var(--curva); }
+.cartao-det[open] .cartao__seta--abre { transform: rotate(180deg); }
+.pdfs { list-style: none; margin: 0; padding: 0 16px 8px; border-top: 1px solid var(--linha); }
+.pdfs li + li .pdf { border-top: 1px solid var(--linha); }
+.pdf { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: start; column-gap: 16px; padding: 16px 2px; text-decoration: none; color: var(--tinta); }
+/* a miniatura da capa do PDF: uma folha de papel (canto de 6 px, lábio de papel). Ao apontar, a folha levanta um pouco */
+.pdf__capa { display: block; width: 56px; height: auto; aspect-ratio: 240 / 340; object-fit: cover; border-radius: 6px; border: 1px solid var(--linha);
+  background: var(--branco); box-shadow: 0 2px 0 0 var(--linha); transition: transform .2s var(--curva), box-shadow .2s var(--curva); }
+/* sem as capas: o mesmo ícone em todos, num quadrado na cor do cartão */
+.pdf__ic { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: var(--tema-suave); color: var(--tema-texto); }
+.pdf__ic .ico { width: 24px; height: 24px; }
+.pdfs:not(:has(.pdf__capa)) .pdf { grid-template-columns: 44px minmax(0, 1fr); }
+.pdf__txt strong { display: block; font-size: 1.0625rem; line-height: 1.35; color: var(--noite); text-wrap: balance; }
+.pdf__txt > span { display: block; margin-top: 2px; font-size: .9375rem; line-height: 1.45; color: var(--suave); text-wrap: pretty; }
+.pdf__txt > .pdf__tipo { margin-top: 6px; font-size: 1rem; font-weight: 700; color: var(--azul); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+.pdf:hover .pdf__capa { transform: translateY(-2px) rotate(-2deg); box-shadow: 0 4px 0 0 var(--linha-forte); }
+.pdf:focus-visible { outline-offset: 0; border-radius: 12px; }
+
+/* ---------- Fale comigo: uma lista num cartão só, como o "Onde você quer praticar?" do portal novo ---------- */
+.fale { margin-top: 40px; container-type: inline-size; }
+.fale h2 { font-family: var(--fonte-titulo); font-weight: 600; letter-spacing: -0.01em; font-size: 1.75rem; line-height: 1.15; color: var(--noite); }
+.fale__sub { display: flex; align-items: flex-start; gap: 8px; margin-top: 6px; color: var(--suave); font-size: 1rem; line-height: 1.45; }
+.fale__sub .ico { width: 20px; height: 20px; margin-top: 2px; color: var(--f-verde); }
+.fale__sub span { text-wrap: pretty; }
+.lista { list-style: none; margin-top: 16px; padding: 0 16px; background: var(--branco); border: 1px solid var(--linha); border-radius: 22px; box-shadow: 0 2px 0 0 var(--linha); }
+.lista li + li .linha { border-top: 1px solid var(--linha); }
+.linha { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; column-gap: 14px; min-height: 80px; padding: 14px 2px; text-decoration: none; color: var(--tinta); }
+.luzinha { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--noite); color: #fff; transition: background-color .18s var(--curva); }
+.linha__txt strong { display: block; font-size: 1.125rem; line-height: 1.3; color: var(--noite); text-wrap: balance; }
+.linha__txt > span:not(.sr-only) { display: block; margin-top: 2px; font-size: 1rem; line-height: 1.4; color: var(--suave); text-wrap: pretty; }
+.linha__seta { width: 1.25rem; height: 1.25rem; color: var(--azul); transition: transform .18s var(--curva); }
+.linha:hover .luzinha { background: var(--azul); }
+.linha:hover .linha__seta { transform: translate(2px, -2px); }
+.linha:focus-visible { outline-offset: 0; border-radius: 14px; }
+
+/* ---------- rodapé ---------- */
+.rodape { max-width: 480px; margin: 48px auto 0; padding: 0 20px 40px; text-align: center; color: var(--suave); font-size: 1rem; line-height: 1.5; container-type: inline-size; }
+.rodape__faixa { width: 96px; height: 4px; margin: 0 auto 24px; }
+.selo { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--noite); margin-bottom: 12px; forced-color-adjust: none; }
+.selo svg { width: 27px; height: 36px; overflow: visible; }
+.selo .lamp-vidro { fill: none; stroke: var(--amarelo); stroke-width: 12; stroke-linejoin: round; }
+.selo .lamp-peca, .selo .lamp-miolo, .selo .lamp-base { fill: var(--amarelo); }
+.rodape p + p { margin-top: 2px; }
+/* no celular, uma informação por linha (também com a letra normal); a partir de 600 px, em linha com o " · " */
+.rodape__quem > span:not(.rodape__sep) { display: block; }
+.rodape__links { display: flex; flex-direction: column; align-items: center; }
+.rodape__sep { display: none; }
+.rodape a { display: inline-block; padding: 12px 0; }
+.rodape a { color: var(--noite); font-weight: 700; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+
+/* ---------- painel de acessibilidade (o mesmo do portal: Letra maior, Alto contraste e Pausar animações) ---------- */
+.painel { width: min(92vw, 400px); padding: 20px; border: 0; border-radius: 22px; background: var(--branco); color: var(--tinta);
+  box-shadow: 0 24px 60px rgba(15, 27, 76, .28), 0 4px 12px rgba(15, 27, 76, .12); }
+.painel::backdrop { background: rgba(15, 27, 76, .45); }
+.painel__topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.painel h2 { font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.5rem; color: var(--noite); }
+.painel__x { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--linha); background: var(--branco); color: var(--noite); cursor: pointer; }
+.chave { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 56px; padding: 8px 4px;
+  border: 0; border-top: 1px solid var(--linha); background: none; color: var(--tinta); font: 700 1.0625rem/1.3 var(--fonte-texto); text-align: left; cursor: pointer; }
+.chave__trilho { position: relative; flex: none; width: 52px; height: 30px; border-radius: 999px; background: #C9C3B5; transition: background-color .18s var(--curva); }
+.chave__trilho::after { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; transition: transform .18s var(--curva); }
+.chave[aria-checked="true"] .chave__trilho { background: var(--azul); }
+.chave[aria-checked="true"] .chave__trilho::after { transform: translateX(22px); }
+.painel__nota { margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--linha); font-size: .9375rem; color: var(--suave); }
+@media (prefers-reduced-motion: no-preference) { html:not(.a11y-sem-animacao) .painel[open] { animation: sobe .22s var(--curva); } }
+
+/* ---------- tablet: a mesma coluna, um pouco mais larga ---------- */
+@media (min-width: 600px) {
+  .bio, .rodape { max-width: 584px; }
+  .luz__cartao { height: 232px; --lw: 184px; --lt: 16px; border-radius: 32px; }
+  .a11y-bt__txt { position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: nowrap; }
+  .a11y-bt { padding: 0 16px 0 12px; }
+  .cartao--capa { grid-template-columns: 96px minmax(0, 1fr) auto; column-gap: 16px; padding-right: 20px; }
+  .gravura { width: 52px; height: 52px; }
+  .rodape__quem > span:not(.rodape__sep) { display: inline; }
+  .rodape__links { display: block; }
+  .rodape__sep { display: inline; }
+  .pdf { grid-template-columns: 64px minmax(0, 1fr); }
+  .pdf__capa { width: 64px; }
+}
+
+/* ---------- computador: duas colunas. À esquerda o título e os destinos; à direita a lâmpada e, embaixo dela, o "Fale comigo"
+   (as duas colunas ficam quase da mesma altura, sem buraco) ---------- */
+@media (min-width: 960px) {
+  .bio { max-width: 1184px; padding: 56px 32px 0; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); column-gap: 64px; align-items: start; }
+  .col-a, .col-b { display: block; }
+  .col-a { grid-column: 1; grid-row: 1; padding-top: 48px; }
+  .col-b { grid-column: 2; grid-row: 1; }
+  .txt { margin-top: 0; }
+  .txt__pre { font-size: 1.25rem; margin-bottom: 8px; }
+  .txt h1 { font-size: min(4rem, 7.5vw); }
+  .txt p { margin-top: 16px; font-size: 1.25rem; max-width: 32rem; }
+  .destinos { margin-top: 32px; gap: 16px; }
+  .cartao { min-height: 96px; }
+  .cartao--principal { min-height: 112px; padding: 20px 24px 20px 20px; }
+  .cartao--principal .cartao__ico { width: 64px; height: 64px; }
+  .cartao--principal .cartao__txt strong { font-size: 1.5rem; }
+  .cartao--capa { grid-template-columns: 112px minmax(0, 1fr) auto; padding-right: 24px; }
+  .cartao--capa .cartao__txt { padding: 20px 0; }
+  .gravura { width: 60px; height: 60px; }
+  .cartao__txt strong { font-size: 1.25rem; }
+  .luz__cartao { height: 440px; border-radius: 36px; --lw: 252px; --lt: 76px; }
+  .luz .lamp-vidro, .luz .lamp-raios line { stroke-width: 4; }
+  .luz__faixa { height: 8px; margin-top: 12px; }
+  .a11y-bt { top: 20px; right: 20px; }
+  .luz { display: block; }
+  .selo-f { position: absolute; left: -28px; top: 40px; gap: 12px; max-width: none; margin: 0; padding: 10px 18px 10px 10px; font-size: 1rem; }
+  .selo-f .luzinha--p { width: max(36px, 1.25em); height: max(36px, 1.25em); }
+  .selo-f .luzinha--p .ico { width: max(18px, .66em); height: max(18px, .66em); }
+  .fale { margin-top: 40px; }
+  .rodape { max-width: 1184px; margin-top: 72px; }
+}
+@media (min-width: 1280px) { .bio { column-gap: 96px; } }
+
+/* letra grande numa tela estreita (medida em "em": vale para a letra do aparelho e para a do painel). O texto ganha a
+   largura toda e nunca quebra palavra no meio: a capa vira uma faixa no alto do cartão (como nas caixinhas do portal),
+   o disco do Portal e as luzinhas do "Fale comigo" saem, e o rodapé fica uma informação por linha */
+@container (max-width: 15.5em) {
+  .cartao--principal { grid-template-columns: minmax(0, 1fr) auto; }
+  .cartao--principal .cartao__ico { display: none; }
+  .cartao--capa { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 0; }
+  .cartao--capa .cartao__capa { grid-column: 1 / -1; height: 56px; place-items: center start; padding-left: 16px; }
+  .cartao--capa .cartao__txt { padding: 14px 0 18px 16px; }
+  .cartao--capa .cartao__seta { margin-right: 16px; }
+  .cartao--capa .gravura { width: 36px; height: 36px; }
+  .cartao-det > summary .cartao__capa, .cartao-det[open] > summary .cartao__capa { border-radius: 21px 21px 0 0; }
+  .linha { grid-template-columns: minmax(0, 1fr) auto; }
+  .linha .luzinha { display: none; }
+  .pdf { grid-template-columns: minmax(0, 1fr); row-gap: 10px; } /* a capa fica em cima do nome: o texto ganha a largura toda */
+  .pdf__capa { width: 64px; }
+  .pdfs:not(:has(.pdf__capa)) .pdf { grid-template-columns: minmax(0, 1fr); }
+  .rodape__quem > span:not(.rodape__sep) { display: block; }
+  .rodape__links { display: flex; flex-direction: column; align-items: center; }
+  .rodape__quem .rodape__sep, .rodape__links .rodape__sep { display: none; }
+  /* a frase do WhatsApp perde a luzinha e, como o endereço do site, só quebra no meio se nem sozinha couber na linha */
+  .fale__sub .ico { display: none; }
+  .fale__sub span, .rodape__links span { min-width: 0; overflow-wrap: anywhere; }
+}
+
+/* telas estreitíssimas (zoom de 200% no celular, letra 200% numa tela de 320 px ou a letra enorme): as setas dos links
+   saem e o texto fica com a largura toda; a seta de abrir os materiais vai para a faixa de cor. A letra para de crescer
+   (em vw) só o necessário para a palavra mais longa caber inteira, e a que mesmo assim não couber quebra com hífen (nos
+   aparelhos que sabem hifenizar o português). 9.3em: vale no zoom de 200% (180 px = 9,2em) e não vale na letra 200%
+   numa tela de 360 px (9,4em), que continua com as setas */
+@media (max-width: 300px) { .bio, .rodape { padding-left: 12px; padding-right: 12px; } }
+.txt { container-type: inline-size; }
+@container (max-width: 9.3em) {
+  .txt p { font-size: min(1.125rem, 10vw); }
+  .cartao__txt strong, .linha__txt strong, .pdf__txt strong { font-size: min(1.1875rem, 10vw); }
+  .cartao--principal .cartao__txt strong { font-size: min(1.3125rem, 10vw); }
+  .cartao__txt > span:not(.sr-only), .linha__txt > span:not(.sr-only), .fale__sub, .pdf__txt > span { font-size: min(1rem, 9vw); }
+  a.cartao .cartao__seta, .linha__seta { display: none; }
+  .cartao--principal, .cartao--capa, .linha { grid-template-columns: minmax(0, 1fr); }
+  .cartao--principal { padding: 16px; }
+  .cartao--capa .cartao__txt { padding: 12px 14px 16px; }
+  .cartao-det > summary .cartao__capa { grid-row: 1; }
+  .cartao-det > summary .cartao__seta--abre { grid-row: 1; grid-column: 1; justify-self: end; align-self: center; margin-right: 14px; }
+  .lista { padding: 0 12px; }
+  .pdfs { padding-left: 10px; padding-right: 10px; }
+  .cartao__txt strong, .cartao__txt > span, .linha__txt strong, .linha__txt > span, .fale__sub span, .pdf__txt strong,
+  .pdf__txt span, .txt p { -webkit-hyphens: auto; hyphens: auto; }
+}
+
+/* ---------- alto contraste: preto, branco e amarelo, bordas de 2 px ---------- */
+html.a11y-contraste { --creme: #FFFFFF; --linha: #000000; --linha-forte: #000000; --suave: #000000; --tinta: #000000; --noite: #000000; --azul: #000000; --azul-fundo: #000000; }
+html.a11y-contraste .cartao, html.a11y-contraste .cartao-det, html.a11y-contraste .lista { border-width: 2px; box-shadow: none; }
+html.a11y-contraste .cartao-det > summary.cartao { border: 0; }
+html.a11y-contraste .cartao__capa { background: #FFFFFF; border-right: 2px solid #000; }
+@container (max-width: 15.5em) { html.a11y-contraste .cartao__capa { border-right: 0; border-bottom: 2px solid #000; } }
+html.a11y-contraste .gravura__tr { stroke: #000; stroke-width: 2; }
+html.a11y-contraste .cartao--principal .cartao__txt > span { color: #FFFFFF; }
+html.a11y-contraste .cartao--principal .cartao__ico { background: var(--amarelo); color: #000; }
+html.a11y-contraste .pdf__capa { border: 2px solid #000; box-shadow: none; }
+html.a11y-contraste .pdf__ic { background: #FFFFFF; box-shadow: inset 0 0 0 2px #000; color: #000; }
+html.a11y-contraste .selo-f { border: 2px solid #000; box-shadow: none; }
+html.a11y-contraste .onda-1, html.a11y-contraste .onda-2, html.a11y-contraste .onda-3 { fill: #000; }
+html.a11y-contraste .lamp-brilho { display: none; }
+html.a11y-contraste .txt h1 em { text-decoration: underline; text-decoration-color: var(--amarelo); text-decoration-thickness: 6px; text-underline-offset: 6px; }
+html.a11y-contraste :focus-visible { outline: 4px solid #000; box-shadow: 0 0 0 7px var(--amarelo); }
+
+/* cores forçadas do Windows: o sistema pinta; o cartão da lâmpada fica como está (forced-color-adjust: none) */
+@media (forced-colors: active) {
+  .cartao, .cartao-det, .lista, .selo-f, .pdf__capa { border: 2px solid CanvasText; }
+  .lamp-brilho { display: none; }
+  .gravura__tr { stroke: CanvasText; }
+}
+
+/* ---------- movimento: "a luz acende", uma vez só, e os cartões chegam em seguida (tudo termina antes de 2 s) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  html.js:not(.a11y-sem-animacao) .luz__ondas circle { transform-box: view-box; transform-origin: 120px 118px; animation: ondas .9s var(--curva) .1s both; }
+  html.js:not(.a11y-sem-animacao) .luz__ondas .onda-2 { animation-delay: .2s; }
+  html.js:not(.a11y-sem-animacao) .luz__ondas .onda-3 { animation-delay: .3s; }
+  html.js:not(.a11y-sem-animacao) .lamp-brilho { animation: aparece 1.2s ease-out .2s both; }
+  html.js:not(.a11y-sem-animacao) .luz .lamp-vidro { animation: vidro .5s ease-out .2s both; }
+  html.js:not(.a11y-sem-animacao) .luz .lamp-raios line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: raio .4s ease-out both; }
+  html.js:not(.a11y-sem-animacao) .luz .lamp-raios line:nth-child(4) { animation-delay: .45s; }
+  html.js:not(.a11y-sem-animacao) .luz .lamp-raios line:nth-child(3), html.js:not(.a11y-sem-animacao) .luz .lamp-raios line:nth-child(5) { animation-delay: .51s; }
+  html.js:not(.a11y-sem-animacao) .luz .lamp-raios line:nth-child(2), html.js:not(.a11y-sem-animacao) .luz .lamp-raios line:nth-child(6) { animation-delay: .57s; }
+  html.js:not(.a11y-sem-animacao) .luz .lamp-raios line:nth-child(1), html.js:not(.a11y-sem-animacao) .luz .lamp-raios line:nth-child(7) { animation-delay: .63s; }
+  html.js:not(.a11y-sem-animacao) .luz__faixa i { transform-origin: left center; animation: faixa .35s var(--curva) both; }
+  html.js:not(.a11y-sem-animacao) .luz__faixa i:nth-child(1) { animation-delay: .8s; } html.js:not(.a11y-sem-animacao) .luz__faixa i:nth-child(2) { animation-delay: .88s; }
+  html.js:not(.a11y-sem-animacao) .luz__faixa i:nth-child(3) { animation-delay: .96s; } html.js:not(.a11y-sem-animacao) .luz__faixa i:nth-child(4) { animation-delay: 1.04s; }
+  html.js:not(.a11y-sem-animacao) .luz__faixa i:nth-child(5) { animation-delay: 1.12s; }
+  html.js:not(.a11y-sem-animacao) .destinos > * { animation: sobe .5s var(--curva) both; }
+  html.js:not(.a11y-sem-animacao) .destinos > :nth-child(1) { animation-delay: .15s; } html.js:not(.a11y-sem-animacao) .destinos > :nth-child(2) { animation-delay: .22s; }
+  html.js:not(.a11y-sem-animacao) .destinos > :nth-child(3) { animation-delay: .29s; } html.js:not(.a11y-sem-animacao) .destinos > :nth-child(4) { animation-delay: .36s; }
+  html.js:not(.a11y-sem-animacao) .selo-f { animation: sobe .5s var(--curva) 1.1s both; }
+}
+@keyframes ondas { from { opacity: 0; transform: scale(.86); } to { opacity: 1; transform: none; } }
+@keyframes aparece { from { opacity: 0; } to { opacity: 1; } }
+@keyframes vidro { from { fill-opacity: 0; opacity: .25; } to { opacity: 1; } }
+@keyframes raio { to { stroke-dashoffset: 0; } }
+@keyframes faixa { from { transform: scaleX(0); } to { transform: none; } }
+@keyframes sobe { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+html.a11y-sem-animacao *, html.a11y-sem-animacao *::before, html.a11y-sem-animacao *::after { transition: none !important; animation: none !important; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* =====================================================================================================================
+   Página "Materiais para imprimir" (/links/materiais/). Os mesmos tokens, cartões e painel da bio; a lista, as abas, a
+   busca e os avisos de ajuda são montados pelo gerador (gerador/montar-links.mjs) e movidos pelo links.js.
+   Celular primeiro: barra com o selo, trilha, título, frase e busca; as abas por público; a lista. No computador, o
+   cartão da lâmpada entra à direita do título (a noite só nele).
+   ===================================================================================================================== */
+.pular { position: absolute; left: 16px; top: 12px; z-index: 30; padding: 12px 20px; border-radius: 999px; background: var(--noite);
+  color: #fff; font-weight: 700; text-decoration: none; transform: translateY(calc(-100% - 40px)); }
+.pular:focus { transform: none; }
+[tabindex="-1"]:focus { outline: none; }
+
+/* ---------- barra: o selo com o nome (volta para a bio) e o botão "Acessibilidade", discreto ---------- */
+.mbarra { background: var(--branco); border-bottom: 1px solid var(--linha); }
+.mbarra__ct { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; max-width: 1184px; min-height: 68px;
+  margin: 0 auto; padding: 8px 20px; }
+.marca { display: inline-flex; align-items: center; gap: 10px; min-width: 0; min-height: 44px; color: var(--noite); text-decoration: none; }
+.marca .selo { width: 40px; height: 40px; margin: 0; flex: none; }
+.marca .selo svg { width: 21px; height: 28px; }
+.marca__texto { display: flex; flex-direction: column; min-width: 0; line-height: 1.05; }
+.marca__pre { font-size: .875rem; color: var(--suave); }
+.marca__nome { font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.16rem; letter-spacing: -0.005em; }
+.marca:hover .marca__nome { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.a11y-bt--claro { position: static; flex: none; border-color: var(--linha); background: var(--branco); color: var(--noite); }
+.a11y-bt--claro:hover { background: #F4F0E6; border-color: var(--linha-forte); }
+.a11y-bt--claro:focus-visible { outline-color: var(--noite); outline-offset: 3px; }
+
+/* ---------- topo: trilha, título, frase e a busca ---------- */
+.mtopo { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; max-width: 1184px; margin: 0 auto; padding: 16px 20px 0; container: mtopo / inline-size; }
+.mtopo__luz { display: none; }
+.trilha { font-size: .9375rem; line-height: 1.4; color: var(--suave); }
+.trilha ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 8px; margin: 0; padding: 0; }
+.trilha li:not(:last-child)::after { content: "/"; content: "/" / ""; margin-left: 8px; color: #6F738F; }
+.trilha a { display: inline-block; padding-block: 12px; margin-block: -12px; color: var(--noite); font-weight: 700; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+.mtopo__titulo { margin-top: 12px; font-family: var(--fonte-titulo); font-weight: 600; letter-spacing: -0.01em; color: var(--noite); line-height: 1.1;
+  font-size: clamp(1.75rem, 7.8vw, 1.875rem); text-wrap: balance; }
+.mtopo__titulo em { font-style: normal; color: var(--azul); }
+.mtopo__linha { max-width: 34rem; margin-top: 8px; font-size: 1.125rem; line-height: 1.55; color: var(--suave); text-wrap: pretty; }
+.mtopo__linha strong { color: var(--noite); }
+/* "uma papelaria." fica junta (a frase nunca termina com uma palavra sozinha), menos com a letra enorme num celular estreito */
+.mtopo__junto { white-space: nowrap; }
+
+/* a busca: campo branco, pílula com contorno de tinta (o mesmo do portal novo) */
+.busca { max-width: 560px; margin-top: 20px; }
+.busca__rotulo { display: block; margin-bottom: 8px; font-size: .9375rem; font-weight: 700; color: var(--tinta); }
+.busca__campo { position: relative; }
+.busca__campo > .ico { position: absolute; left: 18px; top: 50%; margin-top: -11px; color: var(--suave); pointer-events: none; }
+.busca input { -webkit-appearance: none; appearance: none; display: block; width: 100%; min-height: 56px; margin: 0; padding: 0 56px 0 52px;
+  border: 2px solid var(--noite); border-radius: 999px; background: var(--branco); color: var(--tinta); font: 400 1.125rem/1.3 var(--fonte-texto); }
+.busca input::placeholder { color: #6B7090; opacity: 1; } /* 4,8:1 no branco */
+/* só o X da página: o X do próprio campo some também no Safari */
+.busca input::-webkit-search-cancel-button, .busca input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; display: none; }
+.busca input:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }
+.busca__limpar { position: absolute; right: 4px; top: 50%; margin-top: -24px; display: grid; place-items: center; width: 48px; height: 48px;
+  border: 0; border-radius: 50%; background: none; color: var(--tinta); cursor: pointer; }
+.busca__limpar:hover { background: rgba(15, 27, 76, .06); }
+.busca__limpar:focus-visible { outline-offset: -5px; border-radius: 50%; }
+
+/* Aviso da busca (cuidado e ajuda agora): logo abaixo do campo, antes da lista. Papel branco com a luzinha da noite
+   (o telefone quando há número; a lâmpada quando não há). Informação calma: nada de vermelho nem de amarelo forte.
+   Os números são links de ligar, em negrito e sublinhados. */
+.busca__aviso { display: grid; grid-template-columns: 40px minmax(0, 1fr); align-items: start; column-gap: 12px; margin-top: 12px; padding: 16px;
+  border: 1px solid var(--linha); border-radius: 22px; background: var(--branco); box-shadow: 0 2px 0 0 var(--linha); color: var(--tinta); scroll-margin-top: 16px; }
+.busca__aviso-ic { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--noite); color: #fff; }
+.busca__aviso-ic .ico { width: 20px; height: 20px; }
+.busca__aviso--ligar .busca__aviso-luz, .busca__aviso:not(.busca__aviso--ligar) .busca__aviso-fone { display: none; }
+/* a coluna do texto é um contêiner: o link só fica inteiro (sem quebra) quando a coluna tem largura de sobra */
+.busca__aviso-tx { min-width: 0; container-type: inline-size; }
+.busca__aviso p { font-size: 1.0625rem; line-height: 1.55; text-wrap: pretty; }
+.busca__aviso p + p, .busca__ligar + p { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--linha); }
+.busca__aviso a { display: inline; padding-block: 2px; font-weight: 700; color: var(--noite); text-decoration: underline; text-underline-offset: 3px; }
+.busca__aviso a:focus-visible { outline: 3px solid var(--noite); outline-offset: 2px; border-radius: 4px; }
+@container (min-width: 12em) { .busca__aviso p a:not(.busca__link-longo) { white-space: nowrap; } }
+@container (min-width: 26em) { .busca__aviso p a { white-space: nowrap; } }
+/* "Ligar 188": o botão da noite, logo abaixo do texto do aviso da vida */
+.busca__aviso .busca__ligar { display: flex; width: fit-content; max-width: 100%; margin: 12px 0 4px; padding-inline: 24px; color: #fff; text-decoration: none; white-space: normal; }
+.busca__aviso .busca__ligar:focus-visible { outline-color: var(--noite); border-radius: 999px; }
+
+/* botões da página (os do aviso, da busca vazia e o "Ver todos") */
+.botao { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 8px 22px; border: 0; border-radius: 999px;
+  font: 700 1rem/1.25 var(--fonte-texto); text-align: center; text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: background-color .18s var(--curva), transform .18s var(--curva); }
+.botao .ico, .botao .ic { width: 20px; height: 20px; }
+.botao--marinho { background: var(--noite); color: #fff; }
+.botao--marinho:hover { background: #0B1540; }
+.botao--secundario { background: var(--branco); color: var(--noite); box-shadow: inset 0 0 0 1.5px var(--noite); }
+.botao--secundario:hover { background: #F4F0E6; }
+.botao--secundario:active { transform: translateY(1px); }
+
+/* ---------- a lista: abas por público, os grupos e os cartões ---------- */
+.mconteudo { width: 100%; max-width: 1184px; margin: 0 auto; padding: 28px 20px 0; }
+
+/* Abas: papel branco com a capa redonda na cor do público (2 x 2 no celular, 4 numa linha quando cabem). A escolhida
+   é o papel azul com lábio de tinta, como o cartão do Portal na bio. Quantas colunas: decide a largura da lista
+   medida em letras (em), não a da tela: com a letra grande, nenhuma palavra é cortada ao meio. */
+.abas { container: abas / inline-size; scroll-margin-top: 8px; }
+.abas__lista { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; }
+.abas__lista > li { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; }
+.aba { display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 56px; padding: 8px 12px 8px 8px; border: 1px solid var(--linha);
+  border-radius: 18px; background: var(--branco); color: var(--tinta); font-size: .9375rem; line-height: 1.25; font-weight: 700; text-decoration: none;
+  box-shadow: 0 2px 0 0 var(--linha); -webkit-tap-highlight-color: transparent;
+  transition: transform .18s var(--curva), box-shadow .18s var(--curva), border-color .18s var(--curva), background-color .18s var(--curva); }
+.aba > span:last-child { min-width: 0; }
+.aba__ic { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--tema-meio); }
+.aba__ic .gravura { width: 22px; height: 22px; }
+.aba[aria-current="true"] { background: var(--azul); border-color: var(--azul); color: #fff; box-shadow: 0 4px 0 0 var(--noite); }
+.aba[aria-current="true"] .aba__ic { background: #fff; }
+.aba[aria-current="true"] .gravura__tr { stroke: var(--azul); }
+.aba[aria-current="true"] .gravura__du { fill: #fff; }
+@media (hover: hover) { .aba:not([aria-current="true"]):hover { transform: translateY(-2px); border-color: var(--linha-forte); box-shadow: 0 4px 0 0 var(--linha-forte); } }
+.aba:active { transform: translateY(1px); }
+.aba:focus-visible { outline: 3px solid var(--noite); outline-offset: 3px; border-radius: 18px; }
+/* "Professores e" tem 96 px em 15 px: de 360 a 389 px de tela, a capa de 32 px deixa o nome em 2 linhas */
+@media (max-width: 389px) { .aba { gap: 8px; padding-inline: 8px; } .aba__ic { width: 32px; height: 32px; } }
+@container abas (min-width: 40em) { .abas__lista { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@container abas (max-width: 18em) { .abas__lista { grid-template-columns: minmax(0, 1fr); } }
+/* lista estreitíssima (zoom de 200% e letra grande ao mesmo tempo): sai a capa redonda, e a letra da aba diminui só o
+   necessário para a palavra mais longa caber inteira */
+@container abas (max-width: calc(60px + 5.25rem)) {
+  .aba { padding-inline: 12px; font-size: min(.9375rem, calc((100cqi - 30px) / 5.6)); }
+  .aba__ic { display: none; }
+}
+
+.achados { margin-top: 16px; font-size: .9375rem; font-weight: 700; color: var(--tinta); }
+.achados__troca, .achados__n { display: block; }
+.achados__troca { font-weight: 400; color: var(--suave); }
+
+.paineis { margin-top: 28px; container: paineis / inline-size; }
+/* espaço só entre partes à mostra (as abas escondidas não contam) */
+.grupo:not([hidden]) ~ .grupo:not([hidden]) { margin-top: 56px; }
+.grupo { scroll-margin-top: 16px; }
+.grupo__topo { margin-bottom: 20px; }
+/* o título de cada grupo leva o fio de 40 x 4 px na cor do público, logo acima dele */
+.grupo__tit { font-family: var(--fonte-titulo); font-weight: 600; letter-spacing: -0.01em; color: var(--noite); font-size: min(1.625rem, 12.5vw);
+  line-height: 1.15; text-wrap: balance; }
+.grupo__tit::before { content: ""; display: block; width: 40px; height: 4px; margin-bottom: 12px; border-radius: 2px; background: var(--tema-forte, var(--azul)); }
+.grupo__desc { margin-top: 4px; color: var(--suave); text-wrap: pretty; }
+.sub { scroll-margin-top: 16px; }
+.sub:not([hidden]) ~ .sub:not([hidden]) { margin-top: 48px; }
+.sub__tit { margin-bottom: 16px; font-size: 1.1875rem; line-height: 1.3; font-weight: 700; color: var(--noite); }
+.vermais { margin-top: 16px; }
+
+/* atalhos do Luz Kids (Livrinhos, Colorir, Atividades): pílulas de papel com contorno de tinta */
+.atalhos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.atalho { flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; padding: 0 10px;
+  border: 1.5px solid var(--noite); border-radius: 999px; background: var(--branco); color: var(--noite); font-size: .9375rem; font-weight: 700;
+  text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color .18s var(--curva); }
+.atalho .ic { width: 16px; height: 16px; }
+.atalho:hover { background: #F4F0E6; }
+.atalho:focus-visible { border-radius: 999px; }
+@container paineis (max-width: 20em) { .atalho .ic { display: none; } }
+@container paineis (min-width: 40em) { .atalho { flex: 0 0 auto; min-width: 9.5em; padding: 0 16px; } }
+
+/* Cartão de material: a folha (a capa do PDF ou o ícone do tipo), o nome, para que serve, para quem e "Baixar PDF".
+   O cartão inteiro é o link. Papel sobre papel: borda fina e lábio, sem sombra borrada.
+   PDF de várias páginas: uma pilha de folhas atrás da capa (1 folha para 2 ou 3 páginas, 2 para 4 ou mais). */
+.mats { list-style: none; display: grid; gap: 12px; margin: 0; padding: 0; }
+.mat { position: relative; display: grid; --capa: clamp(64px, 20vw, 80px); grid-template-columns: var(--capa) minmax(0, 1fr);
+  grid-template-areas: "capa tx" "acao acao"; gap: 16px; padding: 16px; border: 1px solid var(--linha); border-radius: 22px; background: var(--branco);
+  color: var(--tinta); box-shadow: 0 2px 0 0 var(--linha); -webkit-tap-highlight-color: transparent;
+  transition: transform .18s var(--curva), box-shadow .18s var(--curva), border-color .18s var(--curva); }
+.mat__folhas, .mat__ic { grid-area: capa; align-self: start; width: var(--capa); }
+.mat__folhas { position: relative; z-index: 0; }
+.mat__folhas::before, .mat__folhas::after { content: ""; position: absolute; inset: 0; z-index: -1; border: 1px solid var(--linha); border-radius: 6px; background: var(--branco); }
+.mat__folhas::before { transform: translate(4px, 4px); }
+.mat__folhas::after { transform: translate(8px, 8px); }
+.mat__folhas[data-folhas="1"]::before, .mat__folhas[data-folhas="1"]::after, .mat__folhas[data-folhas="2"]::after { content: none; }
+.mat__capa { display: block; width: 100%; height: auto; aspect-ratio: 240 / 340; object-fit: cover; border: 1px solid var(--linha); border-radius: 6px;
+  background: var(--branco); box-shadow: 0 2px 0 0 var(--linha); transition: transform .2s var(--curva), box-shadow .2s var(--curva); }
+/* sem a capa: a folha de papel com a faixa na cor do público e o ícone do tipo (o mesmo desenho dos materiais do portal
+   novo). A folha leva o tom suave do público (o da capa dos cartões da bio), para não parecer uma folha em branco. */
+.mat__ic { position: relative; display: grid; place-items: center; aspect-ratio: 240 / 340; padding-top: 16%; overflow: hidden;
+  border: 2px solid var(--noite); border-radius: 8px; background: var(--tema-suave, var(--branco)); color: var(--noite); transition: transform .2s var(--curva); }
+.mat__ic::before { content: ""; position: absolute; inset: 0 0 auto; height: 17%; background: var(--tema-forte, var(--azul)); border-bottom: 2px solid var(--noite); }
+.mat__ic .ic { width: 44%; height: auto; stroke-width: 2; }
+.mat__tx { grid-area: tx; min-width: 0; }
+/* o nome para de crescer em 11,5vw: com a letra do aparelho enorme, "Termômetro" e "comunicação" cabem inteiras */
+.mat__tit { font-size: min(1.125rem, 11.5vw); line-height: 1.35; font-weight: 700; color: var(--noite); text-wrap: balance; }
+.mat__link { color: inherit; text-decoration: none; }
+.mat__link::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 22px; }
+.mat__link:focus-visible { outline: none; }
+.mat__link:focus-visible::after { outline: 3px solid var(--noite); outline-offset: 3px; }
+/* nenhuma palavra sozinha no fim (balance nunca aumenta o número de linhas) */
+.mat__serve { margin-top: 4px; font-size: 1rem; line-height: 1.45; color: var(--suave); text-wrap: balance; }
+.mat__adapt { margin-top: 8px; font-size: .9375rem; line-height: 1.45; color: var(--suave); text-wrap: balance; }
+.mat__adapt b { font-weight: 700; color: var(--noite); }
+.mat__para { margin-top: 8px; font-size: .875rem; line-height: 1.4; color: var(--suave); text-wrap: balance; }
+/* tocou no material sem internet: a frase fica no cartão, em vez da página de erro do navegador */
+.mat__semrede { margin-top: 8px; font-size: .9375rem; line-height: 1.45; font-weight: 700; color: var(--tinta); }
+.mat__acao { grid-area: acao; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+/* "Baixar": botão de contorno com 44 px de altura, para quem tem pouca prática ver onde tocar. É só o
+   desenho: o link é o cartão inteiro (o ::after do título), então tocar em qualquer ponto do cartão baixa, e o foco do
+   teclado contorna o cartão todo. O contorno é o mesmo do botão secundário da página (1,5 px de tinta). */
+.mat__bt { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px 0 12px;
+  border-radius: 999px; background: var(--branco); color: var(--noite); box-shadow: inset 0 0 0 1.5px var(--noite); font-size: 1rem;
+  line-height: 1.25; font-weight: 700; transition: background-color .18s var(--curva); }
+.mat__bt .ic { flex: none; width: 20px; height: 20px; }
+.mat__arq { font-size: .875rem; color: var(--suave); }
+@media (hover: hover) {
+  .mat:hover { transform: translateY(-2px); border-color: var(--linha-forte); box-shadow: 0 4px 0 0 var(--linha-forte); }
+  .mat:hover .mat__capa { transform: translateY(-2px) rotate(-2deg); box-shadow: 0 4px 0 0 var(--linha-forte); }
+  .mat:hover .mat__ic { transform: rotate(-2deg); }
+  .mat:hover .mat__bt { background: var(--amarelo); }
+}
+.mat:active { transform: translateY(1px); box-shadow: 0 1px 0 0 var(--linha-forte); }
+/* a luz acende no "Baixar" do cartão que a pessoa toca ou escolhe pelo teclado */
+.mat:active .mat__bt, .mat:has(.mat__link:focus-visible) .mat__bt { background: var(--amarelo); }
+
+/* com JavaScript: uma aba por vez (sem ele, aparece tudo, e os links das abas levam a cada parte) */
+.mat--fora { display: none !important; }
+.js .paineis:not(.buscando) .sub:not(.sub--aberto) .mat--mais { display: none; }
+.paineis.buscando .vermais, .paineis.buscando .atalhos { display: none; }
+/* logo depois de "Ver todos", os cartões novos não recebem toque por meio segundo (o 2º toque de um toque duplo
+   cairia no cartão que apareceu no lugar do botão) */
+.sub--abrindo .mat--mais { pointer-events: none; -webkit-user-select: none; user-select: none; }
+@container paineis (min-width: 40em) { .mats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } }
+@container paineis (max-width: 13em) {
+  .mat { grid-template-columns: minmax(0, 1fr); grid-template-areas: "capa" "tx" "acao"; }
+  .mat__folhas, .mat__ic { width: 96px; }
+}
+
+/* busca sem resultado: diz o que aconteceu, sugere palavras e mostra saídas (nunca um beco sem saída) */
+.vazio { margin-top: 16px; padding: 24px; border: 1px solid var(--linha); border-radius: 22px; background: var(--branco); box-shadow: 0 2px 0 0 var(--linha); }
+.vazio__tit { font-size: 1.1875rem; line-height: 1.3; font-weight: 700; color: var(--noite); }
+.vazio__dica { margin-top: 8px; color: var(--suave); }
+.vazio__sugestoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.sugestao { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--noite); border-radius: 999px;
+  background: var(--branco); color: var(--noite); font: 700 .9375rem/1.2 var(--fonte-texto); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.sugestao:hover { background: #F4F0E6; }
+.sugestao:focus-visible { border-radius: 999px; }
+.vazio__acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--linha); }
+.vazio__acoes .botao { flex: 1 1 auto; }
+
+/* "Precisa de outra coisa?": a mesma lista do "Fale comigo" da bio */
+.pontes { margin-top: 56px; }
+.pontes__lista > li[hidden] + li .linha { border-top: 0; }
+
+/* nota final com a linha de recorte: tracejado e a tesoura, como nas folhas para recortar */
+.nota { position: relative; margin-top: 48px; padding-top: 24px; border-top: 1.5px dashed var(--linha-forte); font-size: .9375rem; line-height: 1.5;
+  color: var(--suave); text-wrap: balance; }
+.nota__tesoura { position: absolute; top: -12px; left: 0; display: grid; place-items: center; width: 32px; height: 22px; padding-right: 8px;
+  background: var(--creme); color: var(--noite); }
+.nota__tesoura .ico { width: 22px; height: 22px; }
+
+/* ---------- computador: o título e a busca à esquerda; à direita, o cartão da lâmpada com as ondas ---------- */
+@media (min-width: 960px) {
+  .mbarra__ct { padding-inline: 32px; }
+  .mtopo { grid-template-columns: minmax(0, 1fr) minmax(0, 400px); column-gap: 64px; align-items: start; padding: 40px 32px 0; }
+  .mtopo__tx { grid-column: 1; grid-row: 1; padding-top: 8px; }
+  .mtopo__luz { display: block; grid-column: 2; grid-row: 1; }
+  .mtopo__luz .luz__cartao { height: 292px; border-radius: 32px; --lw: 188px; --lt: 34px; }
+  .mtopo__titulo { margin-top: 16px; font-size: 3rem; }
+  .mtopo__linha { margin-top: 12px; font-size: 1.1875rem; }
+  .busca { margin-top: 28px; }
+  .mconteudo { padding: 48px 32px 0; }
+  .abas__lista { gap: 12px; }
+  .aba { min-height: 72px; padding: 12px 16px; gap: 12px; font-size: 1rem; }
+  .aba__ic { width: 44px; height: 44px; }
+  .aba__ic .gravura { width: 26px; height: 26px; }
+  .paineis { margin-top: 48px; }
+  .grupo__topo { margin-bottom: 28px; }
+  .grupo__tit { font-size: 2rem; }
+  .mat { --capa: 104px; grid-template-areas: "capa tx" "capa acao"; column-gap: 24px; row-gap: 16px; padding: 24px; }
+  .mat__tit { font-size: 1.1875rem; }
+}
+/* com a "Letra maior" no celular, a folha fica menor e o texto ganha o espaço */
+@media (max-width: 959px) { html[class*="a11y-fonte"] .mat { --capa: 64px; } }
+@container mtopo (max-width: 8.5em) { .mtopo__junto { white-space: normal; } }
+/* letra muito grande no celular: a luzinha do aviso sobe e o texto ganha a largura toda */
+@container mtopo (max-width: 13em) { .busca__aviso { grid-template-columns: minmax(0, 1fr); row-gap: 12px; } }
+
+/* telas muito estreitas (ou zoom de 200% no celular): tudo empilha, sem rolagem para o lado */
+@media (max-width: 300px) {
+  .mbarra__ct, .mtopo, .mconteudo { padding-inline: 12px; }
+  .marca__texto { display: none; }
+  .abas__lista { grid-template-columns: minmax(0, 1fr); }
+  .mat { grid-template-columns: minmax(0, 1fr); grid-template-areas: "capa" "tx" "acao"; }
+  .mtopo__titulo, .grupo__tit, .mat__tit, .mat__serve, .aba, .atalho { -webkit-hyphens: auto; hyphens: auto; }
+  .botao, .mat__bt { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+}
+
+/* alto contraste e cores forçadas, também na página de materiais */
+html.a11y-contraste .aba, html.a11y-contraste .mat, html.a11y-contraste .vazio, html.a11y-contraste .busca__aviso { border-width: 2px; box-shadow: none; }
+html.a11y-contraste .aba__ic { background: #FFFFFF; box-shadow: inset 0 0 0 2px #000; }
+html.a11y-contraste .aba[aria-current="true"] .aba__ic { background: var(--amarelo); box-shadow: none; }
+html.a11y-contraste .aba[aria-current="true"] .gravura__tr { stroke: #000; }
+html.a11y-contraste .grupo__tit::before, html.a11y-contraste .mat__ic::before { background: #000; }
+html.a11y-contraste .mat__capa { border: 2px solid #000; box-shadow: none; }
+html.a11y-contraste .mat__bt { color: #000; box-shadow: inset 0 0 0 2px #000; }
+html.a11y-contraste .mat__ic { background: #FFFFFF; }
+html.a11y-contraste .mbarra { border-bottom: 2px solid #000; }
+html.a11y-contraste .busca input { border-color: #000; }
+html.a11y-contraste .trilha a, html.a11y-contraste .busca__aviso a { color: #000; }
+html.a11y-contraste .mtopo__titulo em { text-decoration: underline; text-decoration-color: var(--amarelo); text-decoration-thickness: 5px; text-underline-offset: 5px; }
+@media (forced-colors: active) {
+  .aba, .mat, .vazio, .busca input, .atalho, .sugestao, .busca__aviso, .mat__ic, .botao, .mat__bt { border: 2px solid CanvasText; }
+  .aba[aria-current="true"] { border: 4px solid Highlight; }
+  .busca__aviso-ic, .aba__ic, .marca .selo { border: 2px solid CanvasText; }
+  .grupo__tit::before, .mat__ic::before { background: CanvasText; }
+}
+
+/* preferências guardadas pelo portal (a mesma memória do aparelho) */
+html.a11y-espaco body { letter-spacing: .02em; word-spacing: .08em; line-height: 1.8; }
+html.a11y-links a { text-decoration: underline !important; text-underline-offset: 3px; }

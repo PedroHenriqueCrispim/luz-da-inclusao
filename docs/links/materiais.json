@@ -1,0 +1,749 @@
+{
+ "materiais": [
+  {
+   "arquivo": "/rotina-visual.pdf",
+   "titulo": "Rotina visual",
+   "serve": "Quadro, 20 cartões com figuras e cartões em branco para montar a rotina do dia.",
+   "para": "Famílias, escolas e ministério infantil",
+   "categoria": "pais",
+   "tipo": "Quadro",
+   "paginas": 3,
+   "resumo": "Quadro de rotina com 20 cartões ilustrados para recortar.",
+   "palavras": "autismo, TEA, TDAH, síndrome de Down, deficiência intelectual, agenda visual, agenda, rotina do dia, dia a dia, organização, ansiedade, birra, dormir, hora de dormir, comunicação alternativa, CAA, figuras, imagens, cartões, déficit de atenção, sono, lição de casa, dever de casa, tarefa, necessidades especiais, neurodivergente, atípico, atípica",
+   "tambem": [
+    "professores"
+   ]
+  },
+  {
+   "arquivo": "/quadro-primeiro-depois.pdf",
+   "titulo": "Quadro primeiro / depois",
+   "serve": "Mostra o que vem agora e depois, como “primeiro banho, depois brincar”.",
+   "para": "Famílias, escolas e ministério infantil",
+   "categoria": "pais",
+   "tipo": "Quadro",
+   "paginas": 2,
+   "resumo": "Quadro com \"Primeiro\" e \"Depois\" e 16 cartões com ícones para recortar: comer, banho, escola, brincar.",
+   "palavras": "autismo, TEA, TDAH, síndrome de Down, agenda visual, primeiro e depois, transição, birra, crise, espera, combinado, comunicação alternativa, figuras, cartões, deficiência intelectual, déficit de atenção, rotina, lição de casa, dever de casa, tarefa, necessidades especiais, neurodivergente, atípico, atípica",
+   "tambem": [
+    "professores"
+   ]
+  },
+  {
+   "arquivo": "/termometro-das-emocoes.pdf",
+   "titulo": "Termômetro das emoções",
+   "serve": "Escala de 1 a 5 para mostrar como está e o que ajuda.",
+   "para": "Famílias, escolas e ministério infantil",
+   "categoria": "pais",
+   "tipo": "Emoções",
+   "paginas": 1,
+   "resumo": "Escala de 1 a 5 com cores para mostrar como a pessoa está se sentindo e o que ajuda em cada nível.",
+   "palavras": "emoções, sentimentos, autismo, TEA, TDAH, ansiedade, raiva, birra, crise, nervoso, agitado, calma, acalmar, autorregulação, déficit de atenção, regulação emocional, meltdown, necessidades especiais, neurodivergente, atípico, atípica, agressivo, agressiva, agressividade, agressão, bater, bate, morder, morde",
+   "tambem": [
+    "professores"
+   ]
+  },
+  {
+   "arquivo": "/prancha-comunicacao.pdf",
+   "titulo": "Prancha de comunicação",
+   "serve": "24 figuras para apontar o que quer dizer: sim, não, água, dor.",
+   "para": "Famílias, escolas e igrejas",
+   "categoria": "pais",
+   "tipo": "Comunicação",
+   "paginas": 1,
+   "resumo": "Prancha com 24 símbolos para pedidos e sentimentos: quero, água, banheiro, ajuda, parar.",
+   "palavras": "não fala, não verbal, comunicação alternativa, CAA, PECS, apontar, pedir, figuras, símbolos, autismo, TEA, síndrome de Down, deficiência intelectual, atraso na fala, necessidades especiais, neurodivergente, atípico, atípica",
+   "tambem": [
+    "professores",
+    "igreja"
+   ]
+  },
+  {
+   "arquivo": "/cartao-como-me-ajudar.pdf",
+   "titulo": "Cartão de bolso “Como me ajudar”",
+   "serve": "Mostra o que é difícil e como ajudar, sem precisar explicar tudo.",
+   "para": "Pessoas autistas ou com deficiência que não aparece, e suas famílias",
+   "categoria": "pais",
+   "tipo": "Cartão",
+   "paginas": 1,
+   "resumo": "Cartão para preencher e levar na carteira, explicando a dificuldade e como ajudar, sem precisar falar.",
+   "palavras": "autismo, TEA, deficiência oculta, cordão de girassol, crise, sobrecarga, não fala, comunicação, ajuda, sensorial, meltdown, não verbal"
+  },
+  {
+   "arquivo": "/conheca-o-aluno.pdf",
+   "titulo": "Conheça o aluno",
+   "serve": "A família preenche para o professor: como o aluno se comunica, aprende e se acalma.",
+   "para": "Famílias e professores",
+   "categoria": "pais",
+   "tipo": "Ficha",
+   "paginas": 1,
+   "resumo": "Perfil de uma página: como o aluno se comunica, como aprende melhor, o que atrapalha e o que acalma.",
+   "palavras": "escola, professor, professora, sala de aula, autismo, TEA, TDAH, síndrome de Down, deficiência intelectual, perfil do aluno, PEI, plano educacional, inclusão escolar, como acalmar, déficit de atenção, AEE, adaptação curricular, educação especial, necessidades especiais, neurodivergente, atípico, atípica",
+   "tambem": [
+    "professores"
+   ]
+  },
+  {
+   "arquivo": "/ficha-de-acolhimento.pdf",
+   "titulo": "Ficha de acolhimento",
+   "serve": "A família preenche: do que a criança gosta, o que incomoda e o que acalma.",
+   "para": "Famílias, igrejas e escolas",
+   "categoria": "pais",
+   "tipo": "Ficha",
+   "paginas": 1,
+   "resumo": "Do que a criança gosta, o que incomoda, como se comunica e o que ajuda a acalmar.",
+   "palavras": "autismo, TEA, TDAH, síndrome de Down, primeiro dia, matrícula, acolher, acolhimento, ministério infantil, escola, igreja, cadastro, o que acalma, deficiência intelectual, deficiência física, déficit de atenção, necessidades especiais, neurodivergente, atípico, atípica",
+   "tambem": [
+    "professores",
+    "igreja"
+   ]
+  },
+  {
+   "arquivo": "/guia-voluntarios-ministerio-infantil.pdf",
+   "titulo": "Guia rápido para voluntários",
+   "serve": "O que fazer na aula, o que evitar e como agir numa crise.",
+   "para": "Voluntários e líderes do ministério infantil",
+   "categoria": "professores",
+   "tipo": "Guia",
+   "paginas": 2,
+   "resumo": "O essencial para acolher crianças com deficiência e neurodivergentes: antes da aula, durante, numa sobrecarga e depois do culto.",
+   "palavras": "ministério infantil, EBD, escola dominical, domingo, tia, tio, voluntária, autismo, TEA, TDAH, crise, sobrecarga, birra, acolher, inclusão, culto infantil, síndrome de Down, deficiência intelectual, déficit de atenção, sensorial, meltdown, convulsão, necessidades especiais, atípico, atípica, primeiro dia",
+   "tambem": [
+    "igreja"
+   ]
+  },
+  {
+   "arquivo": "/checklist-sala-inclusiva.pdf",
+   "titulo": "Minha sala é inclusiva?",
+   "serve": "Marque o que já faz na sala e escolha os próximos passos.",
+   "para": "Professores e escolas",
+   "categoria": "professores",
+   "tipo": "Checklist",
+   "paginas": 2,
+   "resumo": "25 perguntas sobre ambiente, rotina, comunicação, atividades, avaliação, convivência e família.",
+   "palavras": "escola, professor, professora, sala de aula, inclusão escolar, educação inclusiva, autismo, TEA, TDAH, síndrome de Down, deficiência, adaptação, avaliação, deficiência intelectual, deficiência física, déficit de atenção, PEI, AEE, adaptação curricular, educação especial, necessidades especiais, neurodivergente, atípico, atípica"
+  },
+  {
+   "arquivo": "/kids/plano-aula-um-lugar-a-mesa.pdf",
+   "titulo": "Plano de aula: um lugar à mesa",
+   "serve": "Aula de 45 minutos sobre Mefibosete, com adaptações para incluir toda a turma.",
+   "para": "Professores do ministério infantil (5 a 12 anos)",
+   "categoria": "professores",
+   "tipo": "Plano de aula",
+   "paginas": 2,
+   "resumo": "Aula de 45 minutos sobre Mefibosete e a bondade do rei Davi. 2 Samuel 9.",
+   "palavras": "EBD, escola dominical, domingo, aula bíblica, história bíblica, atividade bíblica, atividade adaptada, adaptada, adaptado, inclusão, deficiência, deficiência física, Mefibosete, rei Davi, ministério infantil, lição, lição bíblica, lição da EBD",
+   "tambem": [
+    "igreja"
+   ]
+  },
+  {
+   "arquivo": "/kids/trilha-4-semanas-inclusao.pdf",
+   "titulo": "Trilha de 4 semanas: inclusão na sala infantil",
+   "serve": "Quatro aulas, uma por semana, com histórias da Bíblia, dinâmicas e adaptações.",
+   "para": "Professores do ministério infantil (5 a 12 anos)",
+   "categoria": "professores",
+   "tipo": "Plano de aula",
+   "paginas": 5,
+   "resumo": "Quatro aulas em sequência, com histórias da Bíblia, dinâmicas e adaptações.",
+   "palavras": "EBD, escola dominical, domingo, aulas, aula bíblica, história bíblica, atividade bíblica, atividade adaptada, adaptada, adaptado, inclusão, ministério infantil, um mês, lição, lição bíblica, lição da EBD",
+   "tambem": [
+    "igreja"
+   ]
+  },
+  {
+   "arquivo": "/checklist-igreja-inclusiva.pdf",
+   "titulo": "Minha igreja é acolhedora?",
+   "serve": "Marque o que a igreja já faz, da recepção à liderança.",
+   "para": "Pastores, líderes e voluntários",
+   "categoria": "igreja",
+   "tipo": "Checklist",
+   "paginas": 2,
+   "resumo": "Perguntas práticas sobre acolhimento, espaço, comunicação, ministério infantil e liderança.",
+   "palavras": "igreja acolhedora, acessibilidade, inclusão, pastor, liderança, recepção, ministério de inclusão, culto, deficiência, autismo, TEA, acessível, família atípica, deficiência física, deficiência auditiva, deficiência visual, Libras, surdo, surda, rampa, cadeirante, baixa visão, sensorial"
+  },
+  {
+   "arquivo": "/roteiro-visual-do-culto.pdf",
+   "titulo": "Roteiro visual do culto",
+   "serve": "Mostra em figuras, na ordem da sua igreja, o que vem depois no culto.",
+   "para": "Igrejas, famílias e ministério infantil",
+   "categoria": "igreja",
+   "tipo": "Roteiro",
+   "paginas": 2,
+   "resumo": "Mostra com ícones, passo a passo, o que vai acontecer no culto. Tem uma página para montar o da sua igreja.",
+   "palavras": "agenda visual, culto, igreja, domingo, ordem do culto, o que vem depois, autismo, TEA, ansiedade, figuras, antecipação, rotina, TDAH, déficit de atenção, síndrome de Down, deficiência intelectual, culto adaptado",
+   "tambem": [
+    "pais"
+   ]
+  },
+  {
+   "arquivo": "/cartoes-comunicacao-culto.pdf",
+   "titulo": "Cartões de comunicação para o culto",
+   "serve": "12 cartões para avisar sem precisar falar: banheiro, água, pausa.",
+   "para": "Igrejas e famílias",
+   "categoria": "igreja",
+   "tipo": "Cartões",
+   "paginas": 1,
+   "resumo": "12 cartões para avisar sem falar: banheiro, água, preciso de pausa, muito barulho, quero ajuda.",
+   "palavras": "culto, igreja, domingo, não fala, comunicação alternativa, CAA, PECS, pausa, barulho, banheiro, sobrecarga, autismo, TEA, figuras, não verbal, sensorial, TDAH, déficit de atenção, síndrome de Down, deficiência intelectual, culto adaptado",
+   "tambem": [
+    "pais"
+   ]
+  },
+  {
+   "arquivo": "/placas-inclusao.pdf",
+   "titulo": "Placas para imprimir",
+   "serve": "Três placas para pendurar: espaço calmo, boas-vindas e abafadores de ruído.",
+   "para": "Igrejas, escolas e eventos",
+   "categoria": "igreja",
+   "tipo": "Placas",
+   "paginas": 3,
+   "resumo": "Três placas: Espaço calmo, Aqui todas as pessoas são bem-vindas e Abafadores de ruído disponíveis.",
+   "palavras": "espaço calmo, sala calma, abafador, abafadores de ruído, fone, barulho, boas-vindas, sinalização, autismo, TEA, sobrecarga, igreja, escola, evento, sensorial",
+   "tambem": [
+    "professores"
+   ]
+  },
+  {
+   "arquivo": "/cartaz-como-falar.pdf",
+   "titulo": "Como falar com respeito",
+   "serve": "Palavras para usar e evitar: “pessoa com deficiência”, e não “portador”.",
+   "para": "Igrejas, escolas e empresas",
+   "categoria": "igreja",
+   "tipo": "Cartaz",
+   "paginas": 1,
+   "resumo": "Termos respeitosos para usar e expressões para evitar, como pessoa com deficiência em vez de portador.",
+   "palavras": "termos, palavras, linguagem, capacitismo, portador, pessoa com deficiência, respeito, autismo, autista, síndrome de Down, como chamar, TEA, deficiência intelectual, deficiência física, deficiência auditiva, deficiência visual, neurodivergente, necessidades especiais, surdo, surda, cego, cega, baixa visão, cadeira de rodas, cadeirante",
+   "tambem": [
+    "professores"
+   ]
+  },
+  {
+   "arquivo": "/kids/colorir-arca-de-noe.pdf",
+   "titulo": "Colorir: a arca de Noé",
+   "serve": "Pinte a arca de Noé e depois conte a história em casa.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "Desenho para imprimir e pintar.",
+   "palavras": "Noé, arca, animais, arco-íris, dilúvio, promessa",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/livrinho-b01.pdf",
+   "titulo": "Noé e a grande arca",
+   "serve": "Para ler junto. Ensina: Deus cuida de quem confia nele e cumpre as suas promessas.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Um barco enorme, animais chegando de todo lado e uma promessa pintada no céu. Gênesis 6 a 9",
+   "palavras": "Noé, arca, animais, arco-íris, dilúvio, promessa, confiar",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/labirinto-ovelha-perdida.pdf",
+   "titulo": "Labirinto: ajude a ovelha a voltar",
+   "serve": "Ache o caminho entre a ovelhinha e o pastor, que foi atrás dela até encontrá-la.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 2,
+   "resumo": "Encontre o caminho até o pastor. Com resposta para o adulto.",
+   "palavras": "ovelha, pastor, Jesus, parábola, labirinto, jogo",
+   "adaptado": "dá para fazer sem saber ler; tem a resposta para o adulto."
+  },
+  {
+   "arquivo": "/kids/caca-palavras-historias-da-biblia.pdf",
+   "titulo": "Caça-palavras da Bíblia",
+   "serve": "Ache 12 palavras das histórias, como Noé e Jonas. Com respostas.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 2,
+   "resumo": "Doze palavras das histórias. Com resposta para o adulto.",
+   "palavras": "caça-palavras, jogo, palavras, Noé, Davi, Jonas, Zaqueu, Jesus, leitura",
+   "adaptado": "palavras sem acento no quadro; tem as respostas."
+  },
+  {
+   "arquivo": "/kids/livrinho-b02.pdf",
+   "titulo": "Davi e o gigante",
+   "serve": "Para ler junto. Ensina: ninguém é pequeno demais para Deus.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "O menor de todos encara o maior de todos, sem armadura e com muita fé. 1 Samuel 17",
+   "palavras": "Davi, Golias, gigante, coragem, medo, fé",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b03.pdf",
+   "titulo": "Jonas e o grande peixe",
+   "serve": "Para ler junto. Ensina: Deus dá segunda chance.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Fugir de Deus? Não deu muito certo. Mas a segunda chance deu! Jonas 1 a 3",
+   "palavras": "Jonas, peixe, baleia, segunda chance, perdão, obediência",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b04.pdf",
+   "titulo": "Mefibosete na mesa do rei",
+   "serve": "Para ler junto. Ensina: incluir é dar um lugar à mesa, não no canto.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "O rei procurou alguém para fazer o bem e encontrou um lugar vazio na mesa. 1 Samuel 20; 2 Samuel 4:4 e 9",
+   "palavras": "Mefibosete, rei Davi, mesa, lugar à mesa, inclusão, deficiência, deficiência física, bondade",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b05.pdf",
+   "titulo": "Os amigos que abriram o telhado",
+   "serve": "Para ler junto. Ensina: amigos levam amigos até Jesus, que perdoa e cuida.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Quatro amigos, uma maca e uma ideia maluca: abrir o telhado! Marcos 2:1-12",
+   "palavras": "amigos, amizade, paralítico, deficiência, deficiência física, cura, perdão, Jesus, telhado",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b06.pdf",
+   "titulo": "Bartimeu, o homem que não se calou",
+   "serve": "Para ler junto. Ensina: Jesus para, escuta e pergunta.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Mandaram ele ficar quieto. Ele chamou ainda mais alto. E Jesus parou. Marcos 10:46-52",
+   "palavras": "Bartimeu, cego, deficiência visual, deficiência, Jesus, escutar, voz",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b07.pdf",
+   "titulo": "Zaqueu sobe na árvore",
+   "serve": "Para ler junto. Ensina: Jesus veio buscar e salvar quem estava perdido.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "De pequena estatura, malvisto pelo povo e em cima de um galho. Mas Jesus chamou pelo nome. Lucas 19:1-10",
+   "palavras": "Zaqueu, árvore, Jesus, perdido, deixado de fora, mudança",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b08.pdf",
+   "titulo": "A ovelha perdida",
+   "serve": "Para ler junto. Ensina: para Deus, cada um importa.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Noventa e nove não bastavam. O pastor queria todas. Lucas 15:3-7",
+   "palavras": "ovelha, pastor, parábola, perdido, cada um importa, Jesus",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b09.pdf",
+   "titulo": "Cinco pães e dois peixes",
+   "serve": "Para ler junto. Ensina: Jesus pode fazer muito com pouco e cuida dos famintos.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Cinco pães, dois peixes e milhares de pessoas com fome. João 6:1-14",
+   "palavras": "pão, pães, peixe, peixes, multiplicação, lanche, fome, partilhar, Jesus, milagre",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b10.pdf",
+   "titulo": "O bom samaritano",
+   "serve": "Para ler junto. Ensina: meu próximo é quem precisa de mim.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Dois passaram reto. Um parou. Quem é o meu próximo? Lucas 10:25-37",
+   "palavras": "bom samaritano, próximo, ajudar, cuidar, amor ao próximo, parábola",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b11.pdf",
+   "titulo": "Jesus recebe as crianças",
+   "serve": "Para ler junto. Ensina: Jesus ama todas as crianças, de todos os jeitos.",
+   "para": "Crianças de 2 a 6 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Os discípulos disseram não. Jesus disse: deixem vir! Marcos 10:13-16",
+   "palavras": "crianças, Jesus, deixem vir, acolher, pequenos, todos os jeitos",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b12.pdf",
+   "titulo": "José e a túnica colorida",
+   "serve": "Para ler junto. Ensina: perdoar é mais forte do que se vingar.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Inveja, um poço, uma prisão, um palácio e um perdão enorme. Gênesis 37 a 50",
+   "palavras": "José, túnica, irmãos, perdão, perdoar, inveja, Egito, sonhos",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b13.pdf",
+   "titulo": "Rute, a amiga que ficou",
+   "serve": "Para ler junto. Ensina: ficar ao lado de quem está sozinho é amar.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Uma estrangeira, uma sogra sozinha e uma lealdade que mudou a história. Rute 1 a 4",
+   "palavras": "Rute, Noemi, amiga, amizade, lealdade, sozinho, cuidar, Boaz",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b14.pdf",
+   "titulo": "Daniel na cova dos leões",
+   "serve": "Para ler junto. Ensina: ser fiel a Deus vale a pena, mesmo quando é difícil.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Uma lei injusta, uma janela aberta e leões de boca fechada. Daniel 6",
+   "palavras": "Daniel, leões, cova, coragem, fidelidade, oração, medo",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b15.pdf",
+   "titulo": "Jesus acalma a tempestade",
+   "serve": "Para ler junto. Ensina: quando eu tenho medo, posso chamar Jesus.",
+   "para": "Crianças de 2 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Vento forte, ondas enormes e Jesus dormindo no barco. Marcos 4:35-41",
+   "palavras": "tempestade, barco, medo, ansiedade, calma, acalmar, Jesus, mar",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b16.pdf",
+   "titulo": "O nascimento de Jesus",
+   "serve": "Para ler junto. Ensina: Jesus veio para todos.",
+   "para": "Crianças de 2 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Sem lugar na hospedaria, mas com lugar no coração de Deus. Lucas 1:26-38; 2:1-20 e Mateus 2:1-12",
+   "palavras": "Natal, nascimento, Jesus, Belém, manjedoura, Maria, José, pastores, magos, sábios, estrela, presépio, Reis Magos",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b17.pdf",
+   "titulo": "Moisés no cesto",
+   "serve": "Para ler junto. Ensina: Deus cuida de cada criança.",
+   "para": "Crianças de 2 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Um bebê escondido, uma irmã corajosa e um rio que guardou um segredo. Êxodo 2:1-10",
+   "palavras": "Moisés, bebê, cesto, rio, irmã, cuidado",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b18.pdf",
+   "titulo": "Samuel ouve a voz de Deus",
+   "serve": "Para ler junto. Ensina: Deus chama crianças também, e hoje fala conosco pela Bíblia.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Um menino, uma noite silenciosa e alguém chamando o seu nome. 1 Samuel 3",
+   "palavras": "Samuel, voz de Deus, ouvir, chamado, oração, Eli, noite",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b19.pdf",
+   "titulo": "Gideão, o menor de todos",
+   "serve": "Para ler junto. Ensina: Deus usa quem se acha pequeno.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Ele se achava fraco demais. Mesmo assim, Deus o escolheu. Juízes 6 e 7",
+   "palavras": "Gideão, pequeno, fraco, coragem, escolhido",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b20.pdf",
+   "titulo": "Ester, a rainha corajosa",
+   "serve": "Para ler junto. Ensina: ter coragem é usar a sua voz para defender quem precisa.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Ela podia ficar calada. Escolheu falar, mesmo arriscando a vida, para salvar o seu povo. Ester 2 a 8",
+   "palavras": "Ester, rainha, coragem, voz, defender",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b21.pdf",
+   "titulo": "Elias e a viúva de Sarepta",
+   "serve": "Para ler junto. Ensina: Deus cumpre o que promete e cuida de quem confia nele.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Um pouco de farinha, um pouco de azeite e um milagre que não acabava. 1 Reis 17:8-16",
+   "palavras": "Elias, viúva, Sarepta, farinha, azeite, milagre, promessa, fome",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b22.pdf",
+   "titulo": "O filho que voltou para casa",
+   "serve": "Para ler junto. Ensina: o amor de Deus espera por nós de braços abertos.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Ele foi embora, gastou tudo e achou que não tinha volta. O pai pensava diferente. Lucas 15:11-32",
+   "palavras": "filho pródigo, pai, perdão, voltar para casa, amor de Deus, parábola",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b23.pdf",
+   "titulo": "A oferta da viúva",
+   "serve": "Para ler junto. Ensina: Deus olha o coração, não o tamanho da oferta.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Duas moedinhas que valiam mais do que todo o ouro dos ricos. Marcos 12:41-44",
+   "palavras": "oferta, viúva, moedas, generosidade, coração",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b24.pdf",
+   "titulo": "Jesus e o amigo Lázaro",
+   "serve": "Para ler junto. Ensina: Jesus entende a nossa tristeza e nos dá esperança.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Jesus também chorou. E depois mostrou que a morte não tem a última palavra. João 11:1-44",
+   "palavras": "Lázaro, luto, morte, tristeza, chorar, esperança, Marta, Maria, ressurreição",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/livrinho-b25.pdf",
+   "titulo": "Pentecostes: cada um na sua língua",
+   "serve": "Para ler junto. Ensina: Deus quer que todos entendam o seu amor.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Livrinho",
+   "paginas": 7,
+   "resumo": "Vento, fogo e uma mensagem que todo mundo entendeu, cada um na sua língua. Atos 2",
+   "palavras": "Pentecostes, Espírito Santo, línguas, fogo, vento, todos entendem",
+   "adaptado": "em 5 partes curtas, com pausas para conversar."
+  },
+  {
+   "arquivo": "/kids/colorir-ovelha-perdida.pdf",
+   "titulo": "Colorir: a ovelha perdida",
+   "serve": "Pinte a ovelha que o pastor encontrou: para Deus, cada um importa.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "O pastor encontrou a ovelhinha.",
+   "palavras": "ovelha, pastor, parábola",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/colorir-paes-e-peixes.pdf",
+   "titulo": "Colorir: cinco pães e dois peixes",
+   "serve": "Pinte os pães e peixes que Jesus usou para alimentar uma multidão.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "O lanche que Jesus usou para alimentar uma multidão.",
+   "palavras": "pão, pães, peixe, multiplicação, lanche",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/colorir-luz-do-mundo.pdf",
+   "titulo": "Colorir: vocês são a luz do mundo",
+   "serve": "Pinte a lâmpada e pense: como você pode iluminar o dia de alguém?",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "A lâmpada do projeto para pintar.",
+   "palavras": "luz do mundo, lâmpada, luz, brilhar",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/colorir-tunica-de-jose.pdf",
+   "titulo": "Colorir: a túnica de José",
+   "serve": "Pinte com muitas cores a túnica que Jacó deu a José.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "Pinte a túnica com todas as cores que quiser.",
+   "palavras": "José, túnica colorida, cores",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/colorir-rute-no-campo.pdf",
+   "titulo": "Colorir: Rute no campo de trigo",
+   "serve": "Pinte o campo onde Rute recolhia espigas para cuidar de Noemi.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "O campo de Boaz na época da colheita.",
+   "palavras": "Rute, Noemi, Boaz, trigo, colheita, campo",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/colorir-daniel-e-os-leoes.pdf",
+   "titulo": "Colorir: Daniel e os leões",
+   "serve": "Pinte e lembre: Deus fechou a boca dos leões e cuidou de Daniel.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "Os leões de boca fechada.",
+   "palavras": "Daniel, leões, cova",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/colorir-barco-no-lago.pdf",
+   "titulo": "Colorir: Jesus acalma a tempestade",
+   "serve": "Pinte o barco no lago calminho, depois que Jesus acalmou a tempestade.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "O barco no lago, depois que o vento parou.",
+   "palavras": "tempestade, barco, lago, mar, calma",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/colorir-estrela-de-belem.pdf",
+   "titulo": "Colorir: a estrela de Belém",
+   "serve": "Pinte a estrela que mostrou o caminho até Jesus.",
+   "para": "Crianças de 2 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Colorir",
+   "paginas": 1,
+   "resumo": "A manjedoura e a estrela que guiou os sábios.",
+   "palavras": "Natal, estrela, Belém, manjedoura, magos, sábios, presépio, Reis Magos",
+   "adaptado": "dá para fazer sem saber ler."
+  },
+  {
+   "arquivo": "/kids/ordene-a-historia-de-noe.pdf",
+   "titulo": "Recorte e ordene: a história de Noé",
+   "serve": "Recorte 4 cartas, cole na ordem certa e desenhe cada parte.",
+   "para": "Crianças de 5 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 1,
+   "resumo": "Recorte as cartas, cole na ordem e desenhe.",
+   "palavras": "Noé, arca, sequência, ordem, recortar, colar",
+   "adaptado": "só 4 cartas; um adulto pode ler para quem ainda não lê."
+  },
+  {
+   "arquivo": "/kids/quem-e-meu-proximo.pdf",
+   "titulo": "Quem é o meu próximo?",
+   "serve": "Depois do bom samaritano, a criança desenha e escreve como vai ajudar alguém.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 1,
+   "resumo": "Desenhe e escreva como você pode ajudar alguém esta semana.",
+   "palavras": "bom samaritano, próximo, ajudar, desenhar, escrever, amor ao próximo",
+   "adaptado": "tem espaço para desenhar, além de escrever."
+  },
+  {
+   "arquivo": "/kids/ligue-os-pontos-estrela.pdf",
+   "titulo": "Ligue os pontos: a estrela de Belém",
+   "serve": "Ligue os pontos de 1 a 10 e descubra o desenho.",
+   "para": "Crianças de 4 a 7 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 1,
+   "resumo": "Ligue os números e descubra o desenho.",
+   "palavras": "ligar os pontos, números, contar, Natal, estrela, Belém, jogo",
+   "adaptado": "números só de 1 a 10."
+  },
+  {
+   "arquivo": "/kids/labirinto-rute-e-noemi.pdf",
+   "titulo": "Labirinto: Rute volta para Belém",
+   "serve": "Leve Rute e Noemi até Belém. Tem resposta para o adulto conferir.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 2,
+   "resumo": "Ajude Rute e Noemi a chegar em Belém. Com resposta.",
+   "palavras": "Rute, Noemi, Belém, labirinto, jogo, caminho",
+   "adaptado": "dá para fazer sem saber ler; tem a resposta para o adulto."
+  },
+  {
+   "arquivo": "/kids/caca-palavras-daniel-e-jose.pdf",
+   "titulo": "Caça-palavras: Daniel e José",
+   "serve": "Ache 12 palavras das histórias, como leões e perdão. Com respostas.",
+   "para": "Crianças de 7 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 2,
+   "resumo": "Palavras das histórias de Daniel e José. Com resposta.",
+   "palavras": "caça-palavras, jogo, Daniel, José, leões, perdão, leitura",
+   "adaptado": "palavras sem acento no quadro; tem as respostas."
+  },
+  {
+   "arquivo": "/kids/termometro-da-calma.pdf",
+   "titulo": "Meu termômetro da calma",
+   "serve": "A criança pinta como se sente e mostra o que a acalma.",
+   "para": "Crianças de 5 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 1,
+   "resumo": "Para desenhar o que ajuda você a se acalmar, como Jesus acalmou a tempestade.",
+   "palavras": "calma, acalmar, emoções, sentimentos, ansiedade, birra, crise, raiva, nervoso, agitado, autorregulação, autismo, TEA, TDAH, tempestade, déficit de atenção, regulação emocional, meltdown, necessidades especiais, neurodivergente, atípico, atípica, agressivo, agressiva, agressividade, agressão, bater, bate, morder, morde",
+   "adaptado": "3 níveis, do calmo ao muito agitado, para pintar."
+  },
+  {
+   "arquivo": "/kids/rotina-visual-kids.pdf",
+   "titulo": "Minha rotina em figuras",
+   "serve": "16 cartões com figuras para a criança montar a ordem do seu dia.",
+   "para": "Crianças de 2 a 12 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 3,
+   "resumo": "Cartões com figuras para recortar e montar a rotina do dia.",
+   "palavras": "rotina, agenda visual, agenda, rotina do dia, figuras, cartões, dormir, hora de dormir, escola, autismo, TEA, TDAH, síndrome de Down, organização, deficiência intelectual, déficit de atenção, sono, lição de casa, dever de casa, necessidades especiais, neurodivergente, atípico, atípica",
+   "adaptado": "cartões com figuras: dá para usar sem saber ler."
+  },
+  {
+   "arquivo": "/kids/massinha-ovelhinha.pdf",
+   "titulo": "Ovelhinha de massinha",
+   "serve": "Em 5 passos, faça a ovelha da história que Jesus contou.",
+   "para": "Crianças de 5 a 9 anos",
+   "categoria": "kids",
+   "tipo": "Atividade",
+   "paginas": 1,
+   "resumo": "Faça a ovelha da história que Jesus contou.",
+   "palavras": "massinha, modelar, artesanato, ovelha, parábola, sensorial",
+   "adaptado": "5 passos curtos, um de cada vez."
+  }
+ ]
+}

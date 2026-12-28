@@ -1,0 +1,423 @@
+/* Páginas de links e de materiais: pessoas no lugar dos ícones de linha.
+   Carrega depois do bio.css: fontes, cores, painel, rodapé, faixa e a lâmpada continuam lá. Os
+   componentes novos têm nome novo (.palco, .dest, .fale2), para as regras antigas dos cartões não se misturarem com estas. */
+
+/* luz atrás das pessoas: 3 círculos sólidos, do mais claro (no meio) para o tom da capa */
+[data-tema="azul"] { --onda-1: #4169D6; --onda-2: #375ECC; --onda-3: #2D53C1; }
+[data-tema="verde"] { --onda-1: #E9F6EF; --onda-2: #DAF0E4; --onda-3: #CBE9D9; }
+[data-tema="vermelho"] { --onda-1: #FCEDEC; --onda-2: #F9DFDE; --onda-3: #F6D1D1; }
+[data-tema="violeta"] { --onda-1: #F3EEFC; --onda-2: #E9E1FA; --onda-3: #DFD3F7; }
+
+/* ---------- a página (celular primeiro): a cena, o título, os destinos e o "Fale comigo" ---------- */
+.bio2 { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "palco" "txt" "dest" "fale";
+  width: 100%; max-width: 480px; margin: 0 auto; padding: 16px 20px 0; }
+.bio2 > .palco { grid-area: palco; }
+.bio2 > .txt { grid-area: txt; margin-top: 22px; }
+.bio2 > .destinos2 { grid-area: dest; }
+.bio2 > .fale2 { grid-area: fale; }
+/* o layout de computador só liga com a tela larga também em letras (36em: com a letra 200%, a partir de ~1224 px; com a
+   "Letra maior", já em 960 px). Letra muito grande num computador estreito fica com a coluna do tablet, sem palavra partida */
+body:has(> main.bio2) { container: pagina / inline-size; }
+
+/* ---------- a cena: a noite com a lâmpada acesa; a luz chega ao chão e as pessoas pisam nela ---------- */
+.palco__cartao { position: relative; height: 216px; border-radius: 28px; overflow: hidden; background: var(--noite);
+  --lw: 124px; --lt: 14px; --pe: 20px; --chao-h: 60px; --sombra-h: 10px; --gente-h: 62%; --gente-x: 12%;
+  forced-color-adjust: none; isolation: isolate; }
+/* o chão de luz: o tom do círculo mais claro do halo, numa elipse sólida (sem desfoque), centrada sob a lâmpada */
+.palco__cartao::after { content: ""; position: absolute; z-index: 0; left: 10%; right: 10%; height: var(--chao-h);
+  bottom: calc(var(--pe) - var(--chao-h) / 2); border-radius: 50%; background: #22378A; }
+.palco .luz__ondas, .palco .luz__lamp { z-index: 0; }
+/* as pessoas: 12% da largura para dentro, de frente para a lâmpada, com os pés no chão de luz */
+.palco__pessoa { position: absolute; z-index: 1; bottom: var(--pe); height: var(--gente-h); pointer-events: none; }
+.palco__pessoa--esq { left: var(--gente-x); }
+.palco__pessoa--dir { right: var(--gente-x); }
+.palco__fig { position: relative; z-index: 1; display: block; width: auto; height: 100%; }
+/* a sombra sob os pés: uma elipse sólida no marinho apertado */
+.palco__pessoa::after { content: ""; position: absolute; z-index: 0; left: 50%; width: 76%; height: var(--sombra-h);
+  bottom: calc(var(--sombra-h) / -2); transform: translateX(-50%); border-radius: 50%; background: #0B1540; }
+.palco .a11y-bt { z-index: 3; }
+/* letra muito grande (a cena fica estreita em letras, só perto de 200%): o botão volta a ser só o ícone, como no celular,
+   para o nome não cobrir a lâmpada; o nome continua para o leitor de tela */
+.palco__cartao { container: cena / inline-size; }
+@container cena (max-width: 16.5em) {
+  .palco .a11y-bt { padding: 0 11px; }
+  .palco .a11y-bt__txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+
+/* ---------- título e frase (o texto que está no ar), um pouco maiores ---------- */
+.bio2 > .txt { position: relative; }
+.bio2 .txt h1 { font-size: min(clamp(2.25rem, 11.6vw, 2.875rem), 15vw); line-height: 1.04; }
+.bio2 .txt p { margin-top: 14px; font-size: 1.125rem; line-height: 1.55; }
+
+/* selo da fé: na linha do "Projeto", à direita (40 px de altura), em todas as telas; se não couber (letra grande ou tela
+   estreitíssima), desce para baixo da frase. A frase já diz "com a fé cristã como base": o selo não ocupa uma linha só dele */
+.bio2 .txt__pre { display: flex; align-items: center; min-height: 40px; }
+.bio2 > .txt > .selo2 { position: absolute; top: 0; right: 0; z-index: 1; min-height: 40px; margin: 0; }
+.selo2 { display: inline-flex; align-items: center; gap: 10px; margin: 0; padding: 4px 14px 4px 4px; border-radius: 999px;
+  background: var(--branco); border: 1px solid var(--linha); box-shadow: 0 2px 0 0 var(--linha-forte); color: var(--tinta);
+  font-weight: 700; font-size: .9375rem; line-height: 1.25; }
+.bio2 .txt p.selo2 { font-size: .9375rem; line-height: 1.25; }
+.selo2__cruz { flex: none; display: grid; place-items: center; width: max(30px, 1.9em); height: max(30px, 1.9em); border-radius: 50%; background: var(--noite); }
+.selo2__cruz .ico { width: 16px; height: 16px; color: #FFFFFF; stroke-width: 2.8; }
+html.a11y-contraste .selo2 { border: 2px solid #000; box-shadow: none; }
+/* "Projeto" + o selo precisam de ~17 letras de largura (medido em "em": vale para a letra do aparelho e para a do painel) */
+@container (max-width: 17.5em) {
+  .bio2 .txt__pre { display: block; min-height: 0; }
+  .bio2 > .txt > .selo2 { position: static; margin-top: 16px; }
+}
+
+/* ---------- os destinos ---------- */
+.destinos2 { display: grid; gap: 44px; margin-top: 40px; container: destinos / inline-size; }
+.destinos2__grade { display: grid; gap: 44px; }
+.dest { --capa-w: 124px; --sobe: 26px; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--capa-w);
+  min-height: 152px; border-radius: 22px; background: var(--branco); border: 1px solid var(--linha);
+  box-shadow: 0 3px 0 0 var(--linha-forte); color: var(--tinta); text-decoration: none; cursor: pointer;
+  -webkit-tap-highlight-color: transparent; transition: transform .18s var(--curva), box-shadow .18s var(--curva); }
+.dest__txt { grid-column: 1; grid-row: 1; align-self: center; min-width: 0; padding: 20px 12px 20px 20px; }
+.dest__topo { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.dest__tit { display: block; min-width: 0; font-size: 1.1875rem; line-height: 1.28; color: var(--noite); text-wrap: balance; }
+.dest__seta { width: 22px; height: 22px; margin-top: 2px; color: var(--tema-texto); transition: transform .18s var(--curva); }
+.dest__sub { display: block; margin-top: 6px; font-size: 1rem; line-height: 1.45; color: var(--suave); text-wrap: pretty; }
+.dest__capa { grid-column: 2; grid-row: 1; position: relative; overflow: hidden; border-radius: 0 21px 21px 0; background: var(--tema-meio); }
+.dest__ondas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dest__ondas .o1 { fill: var(--onda-1); } .dest__ondas .o2 { fill: var(--onda-2); } .dest__ondas .o3 { fill: var(--onda-3); }
+.dest__fig { position: absolute; z-index: 1; right: 0; bottom: 0; width: var(--capa-w); height: calc(100% + var(--sobe));
+  object-fit: contain; object-position: 50% 100%; pointer-events: none; transition: transform .25s var(--curva); }
+a.dest:hover, .dest-det > summary.dest:hover { transform: translateY(-2px); box-shadow: 0 5px 0 0 var(--linha-forte); }
+a.dest:hover .dest__fig, .dest-det > summary.dest:hover .dest__fig { transform: translateY(-4px); }
+a.dest:hover .dest__seta { transform: translateX(3px); }
+a.dest:active { transform: translateY(2px); box-shadow: 0 1px 0 0 var(--linha-forte); }
+
+/* os 2 principais, o Portal e o Luz Kids, com o mesmo peso: o mesmo cartão de papel colorido com lábio de tinta (azul no
+   Portal, verde no Kids), a capa no alto com as ondas no tom do papel e a pessoa grande saindo pelo alto, como nos cartões
+   de baixo, só que maior. Lado a lado no computador; no celular, um embaixo do outro */
+.dest--principal { --capa-h: 116px; --sobe: 32px; grid-template-columns: minmax(0, 1fr); align-content: start; min-height: 0;
+  background: var(--papel); border-color: var(--noite); box-shadow: 0 4px 0 0 var(--noite); }
+.dest--principal[data-tema="azul"] { --papel: var(--azul); --papel-sub: #E6ECFB; }
+/* o verde do Kids é o mais escuro do tema: a letra branca fica com 5,8:1 e a frase com 5:1; as ondas clareiam no mesmo
+   passo das do azul */
+.dest--principal[data-tema="verde"] { --papel: #1D7350; --papel-sub: #E2F3EB; --onda-1: #3A946E; --onda-2: #308964; --onda-3: #267E59; }
+.dest--principal .dest__capa { grid-column: 1; grid-row: 1; height: var(--capa-h); border-radius: 21px 21px 0 0; background: transparent; }
+.dest--principal .dest__txt { grid-column: 1; grid-row: 2; align-self: start; padding: 12px 20px 20px; }
+.dest--principal .dest__fig { left: 0; right: 0; top: calc(-1 * var(--sobe)); bottom: auto; width: 100%; height: calc(var(--capa-h) + var(--sobe)); }
+.dest--principal .dest__tit { color: #FFFFFF; font-size: 1.25rem; }
+.dest--principal .dest__sub { color: var(--papel-sub); }
+.dest--principal .dest__seta { color: #FFFFFF; }
+a.dest--principal:hover { box-shadow: 0 6px 0 0 var(--noite); }
+a.dest--principal:active { box-shadow: 0 2px 0 0 var(--noite); }
+.dest--principal:focus-visible { outline-offset: 5px; }
+/* nome que não parte: inteiro na linha quando cabe; se não couber, quebra só nos espaços, nunca no meio da palavra */
+.nome { display: inline-block; -webkit-hyphens: manual; hyphens: manual; }
+
+/* Materiais e Pergunte: a capa de cor no alto, com a largura do cartão, e a pessoa grande saindo pelo alto
+   (o mesmo estilo dos cartões do portal e da página Na escola). A figura tem altura fixa (a capa + 28 px), no pé e no
+   centro da capa */
+.dest--capa { --capa-h: 136px; --sobe: 28px; grid-template-columns: minmax(0, 1fr); min-height: 0; }
+.dest--capa .dest__capa { grid-column: 1; grid-row: 1; height: var(--capa-h); border-radius: 21px 21px 0 0; }
+.dest--capa .dest__txt { grid-column: 1; grid-row: 2; align-self: start; padding: 16px 20px 20px; }
+.dest--capa .dest__fig { left: 0; right: 0; top: calc(-1 * var(--sobe)); bottom: auto; width: 100%; height: calc(var(--capa-h) + var(--sobe)); }
+
+/* materiais: o mesmo cartão abre e mostra a lista (funciona sem JavaScript) */
+.dest-det > summary { list-style: none; animation-delay: inherit; }
+.dest-det > summary::-webkit-details-marker { display: none; }
+.dest__seta--abre { transition: transform .2s var(--curva); }
+.dest-det[open] > summary.dest { border-radius: 22px 22px 0 0; box-shadow: none; transform: none; }
+.dest-det[open] > summary .dest__capa { border-radius: 0 21px 0 0; }
+.dest-det[open] > summary.dest--capa .dest__capa { border-radius: 21px 21px 0 0; }
+.dest-det[open] .dest__seta--abre { transform: rotate(180deg); }
+.dest-det .pdfs { list-style: none; margin: 0; padding: 4px 16px 12px; background: var(--branco); border: 1px solid var(--linha);
+  border-top: 0; border-radius: 0 0 22px 22px; box-shadow: 0 3px 0 0 var(--linha-forte); }
+.dest-det .pdf { --bloco: 72px; display: grid; grid-template-columns: var(--bloco) minmax(0, 1fr); column-gap: 14px; align-items: start; padding: 16px 2px;
+  border-top: 1px solid var(--linha); color: var(--tinta); text-decoration: none; }
+.dest-det .pdfs li:first-child .pdf { border-top: 0; }
+/* a capa real sobre o bloco de cor do cartão (o violeta dos materiais), inclinada; ao apontar ou tocar, endireita e sobe */
+.pdf__bloco { display: block; width: var(--bloco, 72px); padding: 12px; border-radius: 16px; background: var(--tema-meio); }
+.dest-det .pdf__capa { display: block; width: 100%; height: auto; aspect-ratio: 240 / 340; border-radius: 5px; background: #FFFFFF;
+  border: 1px solid var(--linha-forte); box-shadow: 0 2px 0 0 rgba(15, 27, 76, .14); transform: rotate(-3deg); }
+.dest-det .pdf__txt strong { display: block; font-size: 1.0625rem; line-height: 1.3; color: var(--noite); text-wrap: balance; }
+.dest-det .pdf__txt > span { display: block; margin-top: 3px; font-size: .9375rem; line-height: 1.45; color: var(--suave); text-wrap: pretty; }
+.dest-det .pdf__txt > .pdf__tipo { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; margin-top: 6px; font-weight: 700;
+  font-size: .9375rem; color: var(--azul); }
+.pdf__tipo .ico, .pdf__seta { width: 18px; height: 18px; }
+.pdf--todos .pdf__txt strong { color: var(--azul); }
+/* "Ver todos": as 3 capas em leque, no mesmo bloco de cor */
+.pdf__leque { position: relative; display: block; width: var(--bloco, 72px); height: 96px; border-radius: 16px; background: var(--tema-meio); }
+.pdf__leque img { position: absolute; top: 22px; left: calc(50% - 18px); width: 36px; height: auto; aspect-ratio: 240 / 340; border-radius: 4px;
+  background: #FFFFFF; border: 1px solid var(--linha-forte); }
+.pdf__leque img:nth-child(1) { transform: translateX(-11px) rotate(-12deg); }
+.pdf__leque img:nth-child(2) { transform: translateX(11px) rotate(9deg); }
+.pdf__leque img:nth-child(3) { z-index: 1; transform: rotate(-2deg); box-shadow: 0 2px 0 0 rgba(15, 27, 76, .14); }
+
+/* ---------- Fale comigo: a noite outra vez, com o rosto de quem responde (exceção registrada no design system) ---------- */
+.fale2 { margin-top: 56px; padding: 28px 20px 20px; border-radius: 28px; background: var(--noite); color: #FFFFFF;
+  container: fale / inline-size; forced-color-adjust: none; }
+.fale2__quem { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 16px; }
+.fale2__foto { display: block; width: 76px; height: 76px; border-radius: 50%; object-fit: cover; background: #FFFFFF;
+  box-shadow: 0 0 0 3px #FFFFFF, 0 0 0 7px #1B2A6B; }
+.fale2 h2 { font-family: var(--fonte-titulo); font-weight: 600; letter-spacing: -0.01em; font-size: 1.875rem; line-height: 1.1; color: var(--creme); }
+.fale2__cab p { margin-top: 6px; font-size: 1rem; line-height: 1.45; color: #CDD3EC; text-wrap: pretty; }
+.fale2__lista { list-style: none; display: grid; gap: 10px; margin: 24px 0 0; padding: 0; }
+.fale2__op { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 12px; min-height: 76px;
+  padding: 14px 16px 14px 18px; border-radius: 18px; background: #FFFFFF; color: var(--tinta); text-decoration: none;
+  box-shadow: 0 3px 0 0 #070E2E; transition: transform .18s var(--curva), box-shadow .18s var(--curva); -webkit-tap-highlight-color: transparent; }
+.fale2__txt { min-width: 0; }
+.fale2__txt strong { display: block; font-size: 1.0625rem; line-height: 1.3; color: var(--noite); text-wrap: balance; }
+.fale2__txt > span:not(.sr-only) { display: block; margin-top: 2px; font-size: .9375rem; line-height: 1.4; color: var(--suave); text-wrap: pretty; }
+.fale2__seta { width: 22px; height: 22px; color: var(--azul); transition: transform .18s var(--curva); }
+.fale2__op:hover { transform: translateY(-2px); box-shadow: 0 5px 0 0 #070E2E; }
+.fale2__op:hover .fale2__seta { transform: translate(2px, -2px); }
+.fale2__op:active { transform: translateY(2px); box-shadow: 0 1px 0 0 #070E2E; }
+.fale2 :focus-visible { outline-color: #FFFFFF; }
+
+.rodape__cred { margin-top: 16px; font-size: .875rem; line-height: 1.5; color: var(--suave); text-wrap: balance; }
+.rodape__cred a { display: inline; padding: 0; font-weight: 400; }
+
+/* ---------- tablet: a mesma coluna, um pouco mais larga ---------- */
+@media (min-width: 600px) {
+  .bio2 { max-width: 584px; }
+  .palco__cartao { height: 300px; --lw: 160px; --lt: 18px; --pe: 26px; --chao-h: 80px; --sombra-h: 12px; border-radius: 32px; }
+  .dest { --capa-w: 168px; --sobe: 30px; min-height: 168px; }
+  .dest--capa { --capa-h: 176px; --sobe: 32px; }
+  .dest--principal { --capa-h: 192px; --sobe: 32px; }
+  .dest__txt { padding: 24px 16px 24px 24px; }
+  .dest--capa .dest__txt, .dest--principal .dest__txt { padding: 18px 24px 24px; }
+  .dest-det .pdf { --bloco: 84px; }
+}
+
+/* ---------- computador: em cima, 2 colunas iguais (título e frase à esquerda; a cena à direita); no meio, o Portal e o
+   Luz Kids lado a lado, nas mesmas colunas; embaixo, Materiais e Pergunte, também em 2 colunas; o "Fale comigo" numa faixa
+   larga no fim. O <nav> fica inteiro (os 4 destinos juntos para o leitor de tela) e usa as colunas da página (subgrid).
+   Só liga com a tela larga também em letras (o contêiner "pagina", no alto) ---------- */
+@media (min-width: 960px) {
+@container pagina (min-width: 36em) {
+  .bio2 { max-width: 1184px; padding: 56px 32px 0; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 64px;
+    grid-template-rows: auto auto auto auto; grid-template-areas: none; align-items: start; }
+  .bio2 > .txt { grid-column: 1; grid-row: 1; align-self: center; margin-top: 0; }
+  .bio2 > .palco { grid-column: 2; grid-row: 1; align-self: stretch; display: flex; flex-direction: column; }
+  .bio2 > .palco > .palco__cartao { flex: 1 1 auto; height: auto; min-height: 420px; }
+  .bio2 > .destinos2 { grid-column: 1 / -1; grid-row: 2 / 4; display: grid; grid-template-columns: subgrid; grid-template-rows: subgrid;
+    gap: 0; column-gap: 64px; margin-top: 0; container-type: normal; pointer-events: none; }
+  .bio2 > .destinos2 > * { pointer-events: auto; }
+  .destinos2 > .dest--principal { grid-row: 1; margin-top: 80px; }
+  .destinos2__grade { grid-column: 1 / -1; grid-row: 2; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 64px; align-items: start; margin-top: 76px; }
+  .bio2 > .fale2 { grid-column: 1 / -1; grid-row: 4; }
+  .palco__cartao { --lw: 232px; --lt: 40px; --pe: 34px; --chao-h: 112px; --sombra-h: 16px; --gente-h: min(52%, 290px); max-height: 760px; border-radius: 36px; }
+  .palco .lamp-vidro, .palco .lamp-raios line { stroke-width: 4; }
+  .palco .a11y-bt { top: 20px; right: 20px; }
+  .bio2 .txt h1 { font-size: min(4rem, 7.5vw); }
+  .bio2 .txt__pre { font-size: 1.25rem; margin-bottom: 8px; }
+  .bio2 .txt p { margin-top: 18px; font-size: 1.25rem; max-width: 30rem; }
+  .dest { --capa-w: 208px; --sobe: 36px; min-height: 188px; }
+  .dest__txt { padding: 28px 16px 28px 28px; }
+  .dest--capa { --capa-h: 184px; --sobe: 36px; }
+  .dest--principal { --capa-h: 232px; --sobe: 40px; }
+  .dest--capa .dest__txt { padding: 20px 24px 24px; }
+  .dest--principal .dest__txt { padding: 20px 28px 28px; }
+  /* os 2 cartões de baixo, fechados, ficam da mesma altura (a frase do Pergunte tem 1 linha); aberto, só o de materiais cresce */
+  .destinos2__grade .dest__txt { min-height: 8rem; }
+  .dest__tit { font-size: 1.375rem; }
+  .dest--principal .dest__tit { font-size: 1.5rem; }
+  .dest__sub { font-size: 1.0625rem; }
+  .fale2 { margin-top: 88px; padding: 44px 44px 44px 48px; display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.6fr);
+    column-gap: 48px; align-items: center; border-radius: 36px; }
+  .fale2__quem { grid-template-columns: minmax(0, 1fr); row-gap: 22px; }
+  .fale2__foto { width: 116px; height: 116px; }
+  .fale2 h2 { font-size: 2.75rem; }
+  .fale2__cab p { font-size: 1.125rem; margin-top: 10px; }
+  .fale2__lista { margin-top: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .fale2__op { min-height: 104px; padding: 20px 20px 20px 24px; }
+  .fale2__txt strong { font-size: 1.1875rem; }
+  .fale2__txt > span:not(.sr-only) { font-size: 1rem; }
+}
+}
+@media (min-width: 1280px) { @container pagina (min-width: 36em) { .bio2 { column-gap: 88px; } .bio2 > .destinos2, .destinos2__grade { column-gap: 88px; } } }
+
+/* ---------- letra grande (medida em "em": vale para a letra do aparelho e para a do painel) ---------- */
+/* cartão estreito em letras: na lista aberta, a capa do material fica em cima do nome */
+@container destinos (max-width: 18.5em) {
+  .dest-det .pdf { grid-template-columns: minmax(0, 1fr); row-gap: 10px; }
+}
+@container fale (max-width: 17em) {
+  .fale2__quem { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
+}
+/* letra perto de 200% num celular estreito: a seta sai e o nome da opção segura o tamanho, para "Treinamento" caber inteiro */
+@container fale (max-width: 8.6em) {
+  .fale2__op { grid-template-columns: minmax(0, 1fr); }
+  .fale2__seta { display: none; }
+  .fale2__txt strong { font-size: min(1.0625rem, 9vw); }
+}
+@container destinos (max-width: 9.3em) {
+  .dest__seta { display: none; }
+  .dest__tit { font-size: min(1.1875rem, 10vw); } .dest__sub { font-size: min(1rem, 9vw); }
+  .dest__tit, .dest__sub { -webkit-hyphens: auto; hyphens: auto; }
+}
+@media (max-width: 300px) { .bio2 { padding-left: 12px; padding-right: 12px; } .fale2 { padding: 20px 12px 12px; } }
+
+/* ---------- alto contraste: preto, branco e amarelo, bordas de 2 px ---------- */
+html.a11y-contraste .dest, html.a11y-contraste .dest-det .pdfs { border: 2px solid #000; box-shadow: none; }
+html.a11y-contraste .dest-det[open] > summary.dest { border-bottom: 0; }
+html.a11y-contraste .dest__capa { background: #FFFFFF; border-left: 2px solid #000; }
+html.a11y-contraste .dest--capa .dest__capa, html.a11y-contraste .dest--principal .dest__capa { border-left: 0; border-bottom: 2px solid #000; }
+html.a11y-contraste .dest__ondas, html.a11y-contraste .palco__cartao::after, html.a11y-contraste .palco__pessoa::after { display: none; }
+/* as 2 pessoas da cena ganham contorno branco de 2 px: o andador e o cabelo escuros não somem no fundo preto */
+html.a11y-contraste .palco__fig { filter: drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff); }
+html.a11y-contraste .dest--principal { background: #000; }
+html.a11y-contraste .dest--principal .dest__capa { background: #FFFFFF; }
+html.a11y-contraste .dest--principal .dest__sub { color: #FFFFFF; }
+html.a11y-contraste .pdf__bloco, html.a11y-contraste .pdf__leque { background: #FFFFFF; box-shadow: inset 0 0 0 2px #000; }
+html.a11y-contraste .dest-det .pdf__capa { border: 2px solid #000; box-shadow: none; }
+html.a11y-contraste .fale2 { background: #000; border: 2px solid #000; }
+html.a11y-contraste .fale2__op { border: 2px solid #FFFFFF; box-shadow: none; }
+html.a11y-contraste .fale2__cab p { color: #FFFFFF; }
+html.a11y-contraste .fale2 :focus-visible { outline: 4px solid #FFFFFF; box-shadow: 0 0 0 7px var(--amarelo); }
+@media (forced-colors: active) {
+  .dest, .dest-det .pdfs, .fale2__op, .pdf__bloco, .pdf__leque { border: 2px solid CanvasText; }
+  .dest__ondas { display: none; }
+  .fale2 { forced-color-adjust: auto; }
+}
+
+/* ---------- movimento: a luz acende e, junto, as pessoas chegam ao chão de luz (uma vez só; a cena acaba antes de 1 s).
+   Parado (reduzir movimento ou "Pausar animações"), tudo já aparece no lugar ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  html.js:not(.a11y-sem-animacao) .palco__pessoa { animation: pisa .4s var(--curva) .5s backwards; }
+  html.js:not(.a11y-sem-animacao) .palco__pessoa--dir { animation-delay: .56s; }
+  html.js:not(.a11y-sem-animacao) .destinos2 > .dest, html.js:not(.a11y-sem-animacao) .destinos2__grade > * { animation: sobe .5s var(--curva) backwards; }
+  html.js:not(.a11y-sem-animacao) .destinos2 > .dest { animation-delay: .2s; }
+  html.js:not(.a11y-sem-animacao) .destinos2 > .dest + .dest { animation-delay: .26s; }
+  html.js:not(.a11y-sem-animacao) .destinos2__grade > :nth-child(1) { animation-delay: .32s; }
+  html.js:not(.a11y-sem-animacao) .destinos2__grade > :nth-child(2) { animation-delay: .4s; }
+  html.js:not(.a11y-sem-animacao) .dest__fig { animation: chega .55s var(--curva) backwards; animation-delay: inherit; }
+  /* a folha da lista endireita e sobe 4 px ao apontar ou tocar */
+  html:not(.a11y-sem-animacao) .dest-det .pdf__capa { transition: transform .18s var(--curva); }
+  html:not(.a11y-sem-animacao) .dest-det .pdf:active .pdf__capa, html:not(.a11y-sem-animacao) .dest-det .pdf:focus-visible .pdf__capa { transform: translateY(-4px); }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  html:not(.a11y-sem-animacao) .dest-det .pdf:hover .pdf__capa { transform: translateY(-4px); }
+}
+@keyframes pisa { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes chega { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+/* =====================================================================================================================
+   Página "Materiais para imprimir": a capa de verdade de cada PDF sobre o bloco de cor do público, abas só com texto,
+   a luz da marca na 1ª tela do celular (a cena do computador em miniatura) e, no computador, a lâmpada com as capas em leque.
+   ===================================================================================================================== */
+
+/* abas: só o texto, centrado; a escolhida ganha um fio de 24 x 4 px na cor do público, como o fio do título do grupo */
+.aba { position: relative; justify-content: center; text-align: center; padding: 6px 12px; }
+.aba[aria-current="true"]::before { content: ""; position: absolute; left: 50%; bottom: -5px; width: 24px; height: 4px; margin-left: -12px;
+  border-radius: 2px; background: var(--tema-meio); }
+html.a11y-contraste .aba[aria-current="true"]::before { bottom: 4px; background: var(--amarelo); }
+@media (max-width: 959px) { .aba { min-height: 50px; } }
+@media (forced-colors: active) { .aba[aria-current="true"]::before { background: CanvasText; } }
+
+/* topo do celular: o título quebra em "Materiais para / imprimir" e a miniatura da cena fica à direita dele */
+.mluz { display: none; }
+@media (max-width: 959px) {
+  .mtopo__tx { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; align-items: center; }
+  .mtopo__tx > * { grid-column: 1 / -1; }
+  .mtopo__tx > .mtopo__titulo { grid-column: 1; grid-row: 2; }
+  .mtopo__tx > .mluz { display: block; grid-column: 2; grid-row: 2; margin-top: 8px; }
+  /* quebra gulosa: "Materiais para / imprimir" (o equilíbrio de linhas escolheria "Materiais / para imprimir") */
+  .mtopo__tx > .mtopo__titulo { margin-top: 8px; text-wrap: wrap; }
+  .mtopo__linha { margin-top: 6px; }
+  .busca__rotulo { margin-bottom: 6px; }
+}
+.mluz__cartao { position: relative; width: var(--mluz, 112px); aspect-ratio: 1; border-radius: 24px; overflow: hidden; background: var(--noite);
+  --lw: 56px; --lt: 8px; isolation: isolate; forced-color-adjust: none; }
+.mluz .luz__ondas, .mluz .luz__lamp { left: 29%; }
+.mluz .lamp-vidro, .mluz .lamp-raios line { stroke-width: 10; }
+.mluz .lamp-raios { opacity: 1; }
+.mluz__leque { position: absolute; z-index: 1; left: 66%; top: 60%; width: 0; height: 0; }
+.mluz__capa { position: absolute; width: 37px; height: auto; aspect-ratio: 240 / 340; border-radius: 4px; background: #FFFFFF;
+  box-shadow: 0 2px 0 0 #070E2E; }
+.mluz__capa--1 { left: -33px; top: -21px; transform: rotate(-11deg); }
+.mluz__capa--2 { left: -18px; top: -30px; transform: rotate(-2deg); z-index: 1; }
+.mluz__capa--3 { left: -2px; top: -23px; transform: rotate(9deg); }
+@media (max-width: 374px) { .mluz__cartao { --mluz: 104px; --lw: 52px; } .mluz__capa { width: 34px; } }
+/* letra grande: o título ganha a largura toda e a miniatura sai (nenhuma palavra partida) */
+@container mtopo (max-width: 15.5em) {
+  .mtopo__tx > .mluz { display: none; }
+  .mtopo__tx > .mtopo__titulo { grid-column: 1 / -1; }
+}
+html.a11y-contraste .mluz__cartao, html.a11y-contraste .mcena__cartao { border: 2px solid #000; }
+
+/* título de cada grupo: no celular, só o fio de cor, o título e a frase sobre o creme (a aba logo acima já diz o nome);
+   no computador, a faixa na cor do público */
+.grupo__topo { margin-bottom: 12px; }
+.grupo__tit { font-size: min(1.375rem, 12.5vw); }
+.grupo__tit::before { margin-bottom: 8px; }
+.paineis { margin-top: 20px; }
+@media (max-width: 959px) { .mconteudo { padding-top: 20px; } .busca { margin-top: 16px; } }
+.grupo__desc { margin-top: 2px; font-size: 1rem; line-height: 1.45; }
+
+/* cartão de material: a capa de verdade sobre o bloco sólido na cor do meio do público (12 px de respiro, canto de 16 px),
+   inclinada a -3 graus; ao apontar ou tocar, a folha endireita e sobe 4 px. O "Baixar" acende em azul */
+.mat { --capa: clamp(88px, 25vw, 100px); }
+.mat__bloco { grid-area: capa; align-self: start; display: block; width: var(--capa); padding: 12px; border-radius: 16px; background: var(--tema-meio); }
+.mat__bloco .mat__folhas { display: block; width: 100%; transform: rotate(-3deg); }
+.mat__capa { background: #FFFFFF; border-color: var(--linha-forte); box-shadow: 0 2px 0 0 rgba(15, 27, 76, .14); }
+.mat__folhas::before, .mat__folhas::after { border-color: var(--linha-forte); }
+/* a 2ª folha de trás 1 px mais perto: girada, com 8 px ela passava 0,35 px do canto do bloco no computador */
+.mat__bloco .mat__folhas::after { transform: translate(7px, 7px); }
+/* a pilha centrada no bloco: com 2 folhas atrás, a capa sobe e vai para a esquerda metade do deslocamento; com 1, 2 px */
+.mat__bloco .mat__folhas[data-folhas="3"] { translate: -3.5px -3.5px; }
+.mat__bloco .mat__folhas[data-folhas="2"] { translate: -2px -2px; }
+@media (hover: hover) {
+  .mat:hover .mat__capa { transform: none; box-shadow: 0 2px 0 0 rgba(15, 27, 76, .14); }
+  .mat:hover .mat__bt { background: var(--azul); color: #FFFFFF; box-shadow: inset 0 0 0 1.5px var(--azul); }
+}
+.mat:active .mat__bt, .mat:has(.mat__link:focus-visible) .mat__bt { background: var(--azul); color: #FFFFFF; box-shadow: inset 0 0 0 1.5px var(--azul); }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.a11y-sem-animacao) .mat__bloco .mat__folhas { transition: transform .18s var(--curva); }
+  html:not(.a11y-sem-animacao) .mat:active .mat__folhas,
+  html:not(.a11y-sem-animacao) .mat:has(.mat__link:focus-visible) .mat__folhas { transform: translateY(-4px); }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  html:not(.a11y-sem-animacao) .mat:hover .mat__folhas { transform: translateY(-4px); }
+}
+/* com a "Letra maior" no celular, o bloco fica menor e o texto ganha o espaço */
+@media (max-width: 959px) { html[class*="a11y-fonte"] .mat { --capa: 76px; } }
+@container paineis (max-width: 13em) { .mat__bloco { width: 112px; } }
+@media (max-width: 300px) { .mat__bloco { width: 104px; } }
+
+/* "Precisa de outra coisa?": no tamanho do título dos grupos; a conversa ao lado, saindo por trás da lista; linhas sem ícone */
+.pontes .pontes__tit { font-size: min(1.375rem, 12.5vw); line-height: 1.15; }
+.pontes__cab { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.pontes__cab .pontes__tit { align-self: center; min-width: 0; }
+.pontes__fig { position: relative; z-index: 0; flex: none; display: block; width: auto; height: 104px; margin-bottom: -16px; margin-right: 8px;
+  pointer-events: none; }
+.pontes__lista { position: relative; z-index: 1; }
+.linha--sem { grid-template-columns: minmax(0, 1fr) auto; padding-left: 6px; }
+
+/* a cena do topo (só no computador): a lâmpada à esquerda e as capas em leque à direita */
+.mcena__cartao { isolation: isolate; }
+.mcena .luz__lamp, .mcena .luz__ondas { left: 30%; }
+.mcena__leque { position: absolute; z-index: 1; left: 70%; top: 54%; width: 0; height: 0; }
+.mcena__capa { position: absolute; width: 112px; height: auto; aspect-ratio: 240 / 340; border-radius: 6px; background: #FFFFFF;
+  box-shadow: 0 4px 0 0 #070E2E; }
+.mcena__capa--1 { left: -104px; top: -66px; transform: rotate(-11deg); }
+.mcena__capa--2 { left: -56px; top: -92px; transform: rotate(-2deg); z-index: 1; }
+.mcena__capa--3 { left: -4px; top: -74px; transform: rotate(9deg); }
+
+@media (min-width: 960px) {
+  .mtopo { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); }
+  .mtopo__luz .luz__cartao.mcena__cartao { height: 330px; --lw: 120px; --lt: 26px; }
+  .grupo__topo { margin-bottom: 24px; padding: 26px 32px 28px; border-radius: 28px; background: var(--tema-suave); }
+  .paineis { margin-top: 28px; }
+  .grupo__tit, .pontes .pontes__tit { font-size: 2rem; }
+  .grupo__desc { font-size: 1.125rem; }
+  .mat { --capa: 128px; }
+  .pontes__fig { height: 150px; margin-right: 24px; }
+  html.a11y-contraste .grupo__topo { background: #FFFFFF; box-shadow: inset 0 0 0 2px #000; }
+}
+@media (min-width: 960px) and (forced-colors: active) { .grupo__topo { border: 2px solid CanvasText; } }
+@media (max-width: 340px) { .pontes__fig { height: 84px; } }
+
+html.a11y-contraste .mat__bloco { background: #FFFFFF; box-shadow: inset 0 0 0 2px #000; }
+html.a11y-contraste .grupo__tit::before { background: #000; }
+@media (forced-colors: active) { .mat__bloco { border: 2px solid CanvasText; } }
+
+/* a faixa de 5 cores: cada cor cobre 1 px da anterior, para não abrir uma fresta clara entre duas cores em larguras quebradas */
+.faixa i + i { margin-left: -1px; }
+/* no alto contraste do Windows a faixa ficaria da cor do fundo: é só enfeite (sem texto) e fica com as 5 cores, como a cena */
+.faixa { forced-color-adjust: none; }
