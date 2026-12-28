@@ -1,0 +1,19 @@
+# Só a folha neutra e as capas conferidas por uma pessoa vão para o repositório (e para o site).
+# O gerador deixa aqui a miniatura de todo PDF; a que não estiver liberada abaixo fica só no computador.
+# Para liberar uma capa nova: confira a imagem, ponha o nome e o md5 em CAPAS_CONFERIDAS
+# (gerador/montar-links.mjs) e acrescente o nome aqui.
+*
+!.gitignore
+!_folha.svg
+!cartao-como-me-ajudar.webp
+!cartaz-como-falar.webp
+!cartoes-comunicacao-culto.webp
+!checklist-sala-inclusiva.webp
+!conheca-o-aluno.webp
+!ficha-de-acolhimento.webp
+!guia-voluntarios-ministerio-infantil.webp
+!placas-inclusao.webp
+!prancha-comunicacao.webp
+!quadro-primeiro-depois.webp
+!rotina-visual.webp
+!termometro-das-emocoes.webp

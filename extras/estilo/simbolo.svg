@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -10 256 272">
+<!-- Símbolo do Projeto Luz da Inclusão: a lâmpada acesa, com a peça do portal que estava no ar até 09/12/2026 (a peça é definitiva). Partes: lamp-raios, lamp-vidro, lamp-miolo (o que fica dentro do vidro) e lamp-base. Traço fino (4), raios curtos (de 88 a 106), base que se apaga (1, 0,8 e 0,6). O brilho do ar fica no CSS da página (o arquivo não pode ter url). -->
+<g class="lamp-raios" fill="none" stroke="#FFC83D" stroke-width="4" stroke-linecap="round" opacity=".8">
+<line class="lamp-raio r3" x1="32" y1="118" x2="14" y2="118" pathLength="1"/>
+<line class="lamp-raio r2" x1="43.79" y1="74" x2="28.2" y2="65" pathLength="1"/>
+<line class="lamp-raio r1" x1="76" y1="41.79" x2="67" y2="26.2" pathLength="1"/>
+<line class="lamp-raio r0" x1="120" y1="30" x2="120" y2="12" pathLength="1"/>
+<line class="lamp-raio r1" x1="164" y1="41.79" x2="173" y2="26.2" pathLength="1"/>
+<line class="lamp-raio r2" x1="196.21" y1="74" x2="211.8" y2="65" pathLength="1"/>
+<line class="lamp-raio r3" x1="208" y1="118" x2="226" y2="118" pathLength="1"/>
+</g>
+<path class="lamp-vidro" d="M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z" fill="#FAF5EA" fill-opacity=".05" stroke="#FFC83D" stroke-width="4" stroke-linejoin="round"/>
+<g class="lamp-miolo" fill="#FFC83D">
+<path transform="translate(84.34 98.86) scale(1.1)" d="M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z"/>
+</g>
+<g class="lamp-base" fill="#FFC83D">
+<rect x="84" y="212" width="72" height="12" rx="6"/>
+<rect x="90" y="230" width="60" height="12" rx="6" opacity=".8"/>
+<rect x="104" y="248" width="32" height="10" rx="5" opacity=".6"/>
+</g>
+</svg>
