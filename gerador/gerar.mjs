@@ -167,6 +167,9 @@ function dadosEstruturados(rota, portal, titulo, descricao) {
 }
 
 function pagina(portal, versao, { titulo, descricao, topo = '', main = '', rodape = '' }, rota = 'inicio') {
+  // os pontos de quebra dos títulos grandes (&shy;) não entram no título da aba nem no Google
+  titulo = String(titulo || '').replace(/\u00AD/g, '');
+  descricao = String(descricao || '').replace(/\u00AD/g, '');
   const c = portal.config;
   const nome = c.NOME_PROJETO || 'Projeto Luz da Inclusão';
   const tituloFinal = titulo && titulo !== nome && titulo !== c.HERO_TITULO ? `${titulo} · ${nome}` : nome;
@@ -190,7 +193,7 @@ function pagina(portal, versao, { titulo, descricao, topo = '', main = '', rodap
     ld ? `<script type="application/ld+json">${jsonJs(ld)}</script>` : ''
   ].filter(Boolean).join('\n');
   return `<!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-rota="${esc(rota)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -334,6 +337,7 @@ function montarComChrome(url) {
     const p = spawn(CHROME, args, { stdio: ['ignore', 'pipe', 'ignore'] });
     let saida = '';
     const limite = setTimeout(() => { p.kill('SIGKILL'); rejeitar(new Error('tempo esgotado')); }, 60000);
+    p.stdout.setEncoding('utf8'); // junta os pedaços sem partir uma letra acentuada ao meio (antes saía "Definiç��o")
     p.stdout.on('data', (b) => { saida += b; });
     p.on('error', (e) => { clearTimeout(limite); rejeitar(e); });
     p.on('close', () => {
@@ -387,10 +391,10 @@ async function gerarImagemCompartilhamento(portal) {
 p{font-size:30px;line-height:1.35;color:#D9DEF0}.f{position:absolute;left:0;right:0;bottom:0;height:14px;display:flex}.f span{flex:1}</style></head><body>
 <div class="c c1"></div><div class="c c2"></div><div class="l">${lampada}</div>
 <div class="t"><p class="pre">${esc(c.NOME_PROJETO || 'Projeto Luz da Inclusão')}</p><h1>Inclusão é enxergar a pessoa antes do diagnóstico.</h1><p>Informação, acolhimento e fé a serviço da inclusão.</p></div>
-<div class="f"><span style="background:#2448B8"></span><span style="background:#FFC83D"></span><span style="background:#E04A3F"></span><span style="background:#2E9A6B"></span><span style="background:#F28A2E"></span></div></body></html>`;
+<div class="f"><span style="background:#2448B8"></span><span style="background:#FFC83D"></span><span style="background:#E04A3F"></span><span style="background:#2E9A6B"></span><span style="background:#8A5CD6"></span></div></body></html>`;
   await gravar('assets/og-card.html', html);
   await new Promise((resolver) => {
-    const p = spawn(CHROME, ['--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars', '--window-size=1200,630',
+    const p = spawn(CHROME, ['--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars', '--disable-lcd-text', '--window-size=1200,630',
       '--virtual-time-budget=8000', '--screenshot=' + join(SAIDA, 'assets', 'og.png'), 'file://' + join(SAIDA, 'assets', 'og-card.html')], { stdio: 'ignore' });
     const limite = setTimeout(() => p.kill('SIGKILL'), 60000);
     p.on('close', () => { clearTimeout(limite); resolver(); });
@@ -417,7 +421,7 @@ async function gerarArquivosGoogle(rotas, portal, versao, geradoEm) {
   const inicio = await readFile(join(SAIDA, 'index.html'), 'utf8');
   const topo = (inicio.match(/<header class="topo escuro" id="topo">([\s\S]*?)<\/header>/) || [])[1] || '';
   const rodape = (inicio.match(/<footer class="rodape escuro" id="rodape">([\s\S]*?)<\/footer>/) || [])[1] || '';
-  const html = pagina(portal, versao, { titulo: 'Página não encontrada', descricao: '', topo, rodape, main: naoEncontrada }, 'inicio')
+  const html = pagina(portal, versao, { titulo: 'Página não encontrada', descricao: '', topo, rodape, main: '<div class="legado">' + naoEncontrada + '</div>' }, 'inicio')
     .replace(/<link rel="canonical"[^>]*>\n?/, '')
     .replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex">')
     .replace(/<script src="[^"]*app\.js[^"]*"><\/script>\n?/, '');
