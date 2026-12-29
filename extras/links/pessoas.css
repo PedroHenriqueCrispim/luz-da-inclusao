@@ -169,6 +169,9 @@ a.dest--principal:active { box-shadow: 0 2px 0 0 var(--noite); }
 .fale2__op:active { transform: translateY(2px); box-shadow: 0 1px 0 0 #070E2E; }
 .fale2 :focus-visible { outline-color: #FFFFFF; }
 
+.rodape__cred { margin-top: 16px; font-size: .875rem; line-height: 1.5; color: var(--suave); text-wrap: balance; }
+.rodape__cred a { display: inline; padding: 0; font-weight: 400; }
+
 /* ---------- tablet: a mesma coluna, um pouco mais larga ---------- */
 @media (min-width: 600px) {
   .bio2 { max-width: 584px; }
@@ -228,17 +231,6 @@ a.dest--principal:active { box-shadow: 0 2px 0 0 var(--noite); }
 }
 }
 @media (min-width: 1280px) { @container pagina (min-width: 36em) { .bio2 { column-gap: 88px; } .bio2 > .destinos2, .destinos2__grade { column-gap: 88px; } } }
-/* notebook de tela baixa (até 880 px de altura, como o 1366 x 768): o mesmo layout um pouco mais compacto (respiro de
-   cima, palco, distância e capa dos 2 cartões), para os títulos do Portal e do Luz Kids caberem na 1ª tela. A pessoa
-   de cada cartão fica a 24 px do palco (eram 40). Com mais de 880 px de altura, nada muda */
-@media (min-width: 960px) and (max-height: 880px) {
-@container pagina (min-width: 36em) {
-  .bio2 { padding-top: 32px; }
-  .bio2 > .palco > .palco__cartao { min-height: 384px; }
-  .destinos2 > .dest--principal { margin-top: 64px; }
-  .dest--principal { --capa-h: 192px; }
-}
-}
 
 /* ---------- letra grande (medida em "em": vale para a letra do aparelho e para a do painel) ---------- */
 /* cartão estreito em letras: na lista aberta, a capa do material fica em cima do nome */
@@ -282,8 +274,6 @@ html.a11y-contraste .fale2 :focus-visible { outline: 4px solid #FFFFFF; box-shad
   .dest, .dest-det .pdfs, .fale2__op, .pdf__bloco, .pdf__leque { border: 2px solid CanvasText; }
   .dest__ondas { display: none; }
   .fale2 { forced-color-adjust: auto; }
-  /* a seta dos 2 cartões principais e a cruz do selo são brancas fixas: sem isto, somem no tema claro do sistema */
-  .dest--principal .dest__seta, .selo2__cruz .ico { color: CanvasText; }
 }
 
 /* ---------- movimento: a luz acende e, junto, as pessoas chegam ao chão de luz (uma vez só; a cena acaba antes de 1 s).
