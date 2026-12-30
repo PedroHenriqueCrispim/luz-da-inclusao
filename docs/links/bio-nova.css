@@ -1,0 +1,241 @@
+/* Bio do Instagram, proposta "A luz acende" (29/12). Carrega depois do bio.css (fontes, tokens, painel e lista de PDFs).
+   Ideia: a página inteira é o azul do projeto; a lâmpada acende no alto e as ondas de luz se espalham; cada destino é uma
+   porta clara e grande. O Portal parece uma janela de site (barra com o endereço) e o menino sai dela acenando; os
+   Materiais mostram as capas de verdade em leque. Celular primeiro: o Portal inteiro cabe na 1ª tela (390 x 664). */
+
+html, body { background: #1E3C9E; }
+body { color: #FFFFFF; overflow-x: clip; }
+.b3 { position: relative; width: 100%; max-width: 520px; margin: 0 auto; padding: 12px 16px 0; }
+.b3 :focus-visible { outline-color: #FFFFFF; }
+.porta-det .pdfs :focus-visible { outline-color: var(--azul); }
+
+/* ---------- topo: selo, acessibilidade, título e a lâmpada à direita ---------- */
+.b3-topo, .b3-topo.luz { position: relative; display: block; container: topo / inline-size; }
+.b3-topo__barra { position: relative; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+.b3-fe { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 6px; border-radius: 999px;
+  background: #2A4FBF; color: #FFFFFF; font-weight: 700; font-size: .9375rem; line-height: 1.2; }
+.b3-fe__cruz { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--amarelo); color: var(--noite); }
+.b3-fe__cruz .ico { width: 16px; height: 16px; stroke-width: 2.8; }
+.b3 .a11y-bt { position: static; flex: none; border-color: rgba(255, 255, 255, .45); background: #2A4FBF; }
+
+/* a lâmpada: as ondas (mais claras que o fundo, a luz clareia o azul) e o brilho; tudo enfeite, atrás do texto */
+.b3-topo__luz { position: absolute; z-index: 0; top: 52px; right: -6px; width: 138px; aspect-ratio: 240 / 270; pointer-events: none; forced-color-adjust: none; }
+.b3-topo__luz .luz__ondas, .b3-topo__luz .luz__lamp { position: absolute; left: 0; top: 0; width: 100%; height: auto; transform: none; overflow: visible; }
+.b3 .onda-1 { fill: #3159CB; } .b3 .onda-2 { fill: #2A50BE; } .b3 .onda-3 { fill: #2447B0; }
+.b3 .lamp-stop1 { stop-opacity: .5; }
+
+.b3-tit { position: relative; z-index: 2; margin-top: 22px; max-width: calc(100% - 136px); font-family: var(--fonte-titulo); font-weight: 650;
+  font-size: clamp(2.375rem, 11.6vw, 3.25rem); line-height: .98; letter-spacing: -.02em; color: #FFFFFF; }
+.b3-tit__pre { display: block; margin-bottom: 8px; font-family: var(--fonte-texto); font-size: 1.0625rem; font-weight: 700; letter-spacing: .02em; line-height: 1.2; color: #C9D6FF; }
+.b3-tit em { font-style: normal; color: var(--amarelo); }
+.b3-frase { position: relative; z-index: 2; margin-top: 14px; max-width: 30rem; font-size: 1.125rem; line-height: 1.5; color: #E6ECFB; text-wrap: pretty; }
+/* letra grande ou tela estreita: o título ganha a largura toda e a lâmpada sai (é só enfeite) */
+/* (em do contêiner = 17 px na letra normal: 360 px dá 19,3 em; 320 px, 16,9 em; "Letra maior" no 360, 17,2 em ou menos) */
+@container topo (max-width: 17em) {
+  .b3-tit { max-width: none; }
+  .b3-topo__luz { display: none; }
+}
+
+/* ---------- as portas ---------- */
+.b3-portas { position: relative; z-index: 2; display: grid; gap: 16px; margin-top: 22px; }
+.porta { position: relative; display: block; border-radius: 24px; background: #FFFFFF; color: var(--tinta); text-decoration: none;
+  box-shadow: 0 6px 0 0 #142B78; -webkit-tap-highlight-color: transparent; transition: transform .18s var(--curva), box-shadow .18s var(--curva); }
+a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0 3px 0 0 #142B78; }
+@media (hover: hover) { a.porta:hover { transform: translateY(-2px); box-shadow: 0 8px 0 0 #142B78; } }
+.porta__tit { display: block; font-family: var(--fonte-titulo); font-weight: 650; letter-spacing: -.01em; color: var(--noite); text-wrap: balance; }
+.porta__sub { display: block; margin-top: 4px; font-size: 1rem; line-height: 1.45; color: var(--suave); text-wrap: pretty; }
+.porta__ondas { position: absolute; overflow: visible; }
+
+/* Portal: uma janela de site, com a barra do endereço; o menino sai da janela acenando */
+.porta--portal { container: portal / inline-size; }
+.janela { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 12px 0 16px; border-radius: 24px 24px 0 0; background: #E8EDFB; }
+.janela__bolas { display: flex; gap: 6px; flex: none; }
+.janela__bolas i { width: 10px; height: 10px; border-radius: 50%; background: var(--f-vermelho); }
+.janela__bolas i:nth-child(2) { background: var(--amarelo); } .janela__bolas i:nth-child(3) { background: var(--f-verde); }
+.janela__url { display: flex; align-items: center; gap: 6px; min-width: 0; height: 28px; padding: 0 12px 0 10px; border-radius: 999px;
+  background: #FFFFFF; color: #3E4366; font-size: 14px; font-weight: 700; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* (o endereço é enfeite, escondido do leitor de tela: fica com 14 px também na letra grande, para caber inteiro) */
+.janela__url .ico { width: 14px; height: 14px; stroke-width: 2.4; color: var(--f-verde); }
+.porta--portal .porta__corpo { display: block; padding: 18px 20px 20px; }
+.porta--portal .porta__txt { display: block; min-height: 152px; padding-right: 124px; }
+.porta--portal .porta__sub { margin-top: 10px; font-size: 1.0625rem; color: #3E4366; }
+/* as 3 partes do portal, uma por linha (nomes inteiros) */
+.porta__partes > span:not(.porta__sep):not(.sr-only) { display: block; white-space: nowrap; }
+.porta__sep { display: none; } /* uma parte por linha, sem ponto sobrando no fim; o .sr-only lê com vírgula */
+.porta--portal .porta__tit { font-size: 2.375rem; line-height: .95; letter-spacing: -.025em; }
+.porta--portal .porta__tit .nome { display: block; margin-top: 6px; font-size: 1.375rem; line-height: 1.1; letter-spacing: -.01em; color: var(--azul); white-space: nowrap; }
+@container portal (max-width: 20em) { .porta--portal .porta__tit .nome { font-size: 1.25rem; } }
+.porta__secoes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.porta__secoes span { padding: 5px 11px; border-radius: 999px; background: #E8EDFB; color: #1E3C9E; font-weight: 700; font-size: .9375rem; line-height: 1.25; }
+.porta__bt { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; min-height: 56px; padding: 0 18px 0 20px;
+  border-radius: 16px; background: var(--azul); color: #FFFFFF; font-weight: 700; font-size: 1.125rem; line-height: 1.2; }
+.porta__bt .ico { width: 24px; height: 24px; stroke-width: 2.4; transition: transform .18s var(--curva); }
+@media (hover: hover) { a.porta:hover .porta__bt .ico { transform: translateX(3px); } }
+.porta__palco { position: absolute; z-index: 1; top: 30px; right: -8px; width: 140px; height: 186px; pointer-events: none; }
+.porta__palco .porta__ondas { left: 6px; top: 40px; width: 132px; height: 132px; }
+.porta--portal .o1 { fill: #C6D3F6; } .porta--portal .o2 { fill: #D9E2FA; } .porta--portal .o3 { fill: #E8EDFB; }
+.porta__menino { position: absolute; right: 0; bottom: 0; width: 140px; height: auto; }
+
+/* Materiais: as capas de verdade em leque, saindo pelo alto do cartão, com o selo "Grátis" */
+.porta-det { border-radius: 24px; background: #FFFFFF; box-shadow: 0 6px 0 0 #142B78; }
+.porta-det > .porta { box-shadow: none; background: transparent; }
+.porta-det > summary.porta:active { transform: none; }
+.porta--materiais { display: grid; grid-template-columns: minmax(0, 1fr); padding: 20px; cursor: pointer; list-style: none; }
+.porta--materiais::-webkit-details-marker { display: none; }
+.porta--materiais .porta__txt { display: block; padding-right: 132px; min-height: 120px; }
+.porta--materiais .porta__tit { font-size: 1.75rem; line-height: 1.05; }
+.porta--materiais .porta__sub { margin-top: 8px; }
+.leque { position: absolute; top: -26px; right: 6px; width: 150px; height: 170px; pointer-events: none; }
+.leque .porta__ondas { left: 10px; top: 30px; width: 136px; height: 136px; }
+.porta--materiais .o1 { fill: #D7C8F4; } .porta--materiais .o2 { fill: #E5DAF8; } .porta--materiais .o3 { fill: #F1EBFC; }
+.leque img { position: absolute; width: 74px; height: auto; aspect-ratio: 240 / 340; border-radius: 5px; background: #FFFFFF;
+  box-shadow: 0 0 0 1px rgba(15, 27, 76, .12), 0 3px 0 0 rgba(15, 27, 76, .14); }
+.leque img:nth-child(2) { left: 6px; top: 46px; transform: rotate(-12deg); }
+.leque img:nth-child(3) { left: 40px; top: 22px; transform: rotate(-2deg); z-index: 1; }
+.leque img:nth-child(4) { left: 74px; top: 40px; transform: rotate(10deg); z-index: 2; }
+.leque__selo { position: absolute; z-index: 3; left: 2px; top: 30px; display: grid; place-items: center; width: 3.875em; height: 3.875em; border-radius: 50%;
+  background: #C7362D; color: #FFFFFF; font-family: var(--fonte-titulo); font-weight: 700; font-size: 1rem; transform: rotate(-12deg);
+  box-shadow: 0 0 0 3px #FFFFFF; }
+.porta__bt--abre { background: #EFE8FB; color: #4E2A92; }
+.porta__abre { transition: transform .2s var(--curva); }
+.porta__bt-aberto { display: none; }
+.porta-det[open] .porta__bt-fechado { display: none; }
+.porta-det[open] .porta__bt-aberto { display: inline; }
+.porta-det[open] .porta__abre { transform: rotate(180deg); }
+.porta-det .pdfs { margin: 0 20px; padding: 0 0 8px; border-top: 1px solid var(--linha); }
+
+/* Pergunte à Luz: cartão de cor, a arte à esquerda */
+.porta--cor { display: grid; grid-template-columns: 96px minmax(0, 1fr) 24px; align-items: center; column-gap: 16px; padding: 14px 16px 14px 14px; color: #FFFFFF; }
+.porta--cor .porta__tit { font-size: 1.5rem; line-height: 1.1; color: #FFFFFF; }
+.porta--cor .porta__seta { width: 24px; height: 24px; stroke-width: 2.4; color: #FFFFFF; }
+.porta__arte { position: relative; display: block; width: 96px; height: 96px; border-radius: 18px; overflow: hidden; }
+.porta__arte .porta__ondas { left: 50%; top: 50%; width: 132px; height: 132px; transform: translate(-50%, -50%); }
+.porta--pergunte { background: #C7362D; }
+.porta--pergunte .porta__sub { color: #FFF4F3; }
+.pergunte-arte { background: #E04A3F; }
+.porta--pergunte .o1 { fill: #EF7065; } .porta--pergunte .o2 { fill: #EA6157; } .porta--pergunte .o3 { fill: #E5554A; }
+.pergunte-arte__baloes { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pergunte-arte__q { font-family: var(--fonte-titulo); font-weight: 800; font-size: 34px; fill: #C7362D; }
+
+/* ---------- Fale comigo: a noite, com o rosto de quem responde ---------- */
+.b3 .fale2 { margin-top: 32px; padding: 24px 20px 20px; border-radius: 28px; background: var(--noite); color: #FFFFFF; container: fale / inline-size; forced-color-adjust: none; }
+.fale2__quem { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 16px; }
+.fale2__foto { display: block; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; background: #FFFFFF; box-shadow: 0 0 0 3px #FFFFFF, 0 0 0 7px #2448B8; }
+.fale2 h2 { font-family: var(--fonte-titulo); font-weight: 650; letter-spacing: -.01em; font-size: 1.875rem; line-height: 1.1; color: #FFFFFF; }
+.fale2__cab p { margin-top: 4px; font-size: 1rem; line-height: 1.45; color: #CDD3EC; text-wrap: pretty; }
+.fale2__lista { list-style: none; display: grid; gap: 10px; margin: 20px 0 0; padding: 0; }
+.fale2__op { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 12px; min-height: 72px; padding: 12px 16px 12px 18px;
+  border-radius: 18px; background: #FFFFFF; color: var(--tinta); text-decoration: none; box-shadow: 0 3px 0 0 #070E2E;
+  transition: transform .18s var(--curva), box-shadow .18s var(--curva); -webkit-tap-highlight-color: transparent; }
+.fale2__txt { min-width: 0; }
+.fale2__txt strong { display: block; font-size: 1.0625rem; line-height: 1.3; color: var(--noite); text-wrap: balance; }
+.fale2__txt > span:not(.sr-only) { display: block; margin-top: 2px; font-size: .9375rem; line-height: 1.4; color: var(--suave); text-wrap: pretty; }
+.fale2__seta { width: 22px; height: 22px; color: var(--azul); }
+.fale2__op:active { transform: translateY(2px); box-shadow: 0 1px 0 0 #070E2E; }
+
+/* ---------- rodapé, no azul ---------- */
+.b3-rodape { color: #DCE4FA; margin-top: 40px; }
+.b3-rodape .rodape__faixa { display: none; }
+.b3-rodape .selo { background: var(--noite); box-shadow: 0 0 0 3px #2A4FBF; }
+.b3-rodape a { color: #FFFFFF; }
+.b3-rodape .rodape__cred { margin-top: 14px; font-size: .9375rem; color: #C9D6FF; }
+
+/* ---------- entrada: a luz acende (o bio.css anima a lâmpada) e as portas sobem; o menino chega rodando ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  html.js:not(.a11y-sem-animacao) .b3-portas > * { animation: sobe .5s var(--curva) both; }
+  html.js:not(.a11y-sem-animacao) .b3-portas > :nth-child(1) { animation-delay: .15s; }
+  html.js:not(.a11y-sem-animacao) .b3-portas > :nth-child(2) { animation-delay: .24s; }
+  html.js:not(.a11y-sem-animacao) .b3-portas > :nth-child(3) { animation-delay: .32s; }
+  html.js:not(.a11y-sem-animacao) .b3-portas > :nth-child(4) { animation-delay: .4s; }
+  html.js:not(.a11y-sem-animacao) .porta__menino { animation: chega .6s var(--curva) .55s both; }
+  html.js:not(.a11y-sem-animacao) .leque img { animation: leque .5s var(--curva) .6s both; }
+}
+@keyframes chega { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
+@keyframes leque { from { opacity: 0; translate: 0 10px; } to { opacity: 1; translate: 0 0; } }
+
+/* ---------- letra grande: o texto ganha espaço, a figura e o leque descem ou saem ---------- */
+@container portal (max-width: 18.5em) {
+  .porta--portal .porta__txt { padding-right: 0; min-height: 0; }
+  .porta__palco { display: none; }
+}
+@media (max-width: 340px) {
+  .porta--materiais .porta__txt { padding-right: 0; padding-top: 140px; }
+  .leque { left: 20px; right: auto; }
+}
+html.a11y-fonte-2 .porta--materiais .porta__txt, html.a11y-fonte-3 .porta--materiais .porta__txt { padding-right: 0; padding-top: 140px; min-height: 0; }
+html.a11y-fonte-2 .leque, html.a11y-fonte-3 .leque { left: 20px; right: auto; }
+html.a11y-fonte-3 .porta--cor { grid-template-columns: minmax(0, 1fr) 24px; }
+html.a11y-fonte-3 .porta--cor .porta__arte { display: none; }
+
+/* ---------- alto contraste: fundo branco, texto preto, bordas pretas ---------- */
+html.a11y-contraste, html.a11y-contraste body { background: #FFFFFF; color: #000000; }
+html.a11y-contraste .b3-topo__luz, html.a11y-contraste .porta__ondas { display: none; }
+html.a11y-contraste .b3-tit, html.a11y-contraste .b3-tit__pre, html.a11y-contraste .b3-frase { color: #000000; }
+html.a11y-contraste .b3-tit em { color: #000000; }
+html.a11y-contraste .b3-fe, html.a11y-contraste .b3 .a11y-bt { background: #FFFFFF; color: #000000; border: 2px solid #000000; }
+html.a11y-contraste .porta, html.a11y-contraste .porta-det { box-shadow: none; border: 3px solid #000000; background: #FFFFFF; color: #000000; }
+html.a11y-contraste .porta-det > .porta { border: 0; }
+html.a11y-contraste .porta--cor .porta__tit, html.a11y-contraste .porta--cor .porta__sub, html.a11y-contraste .porta--cor .porta__seta { color: #000000; }
+html.a11y-contraste .porta__sub, html.a11y-contraste .porta__tit, html.a11y-contraste .porta__tit .nome { color: #000000; }
+html.a11y-contraste .porta__bt { background: #000000; color: #FFFFFF; }
+html.a11y-contraste .janela, html.a11y-contraste .porta__secoes span { background: #FFFFFF; color: #000000; box-shadow: inset 0 0 0 2px #000000; }
+html.a11y-contraste .b3-rodape, html.a11y-contraste .b3-rodape a, html.a11y-contraste .b3-rodape .rodape__cred { color: #000000; }
+html.a11y-contraste .b3 :focus-visible { outline-color: #000000; }
+@media (forced-colors: active) {
+  .porta, .porta-det { border: 2px solid CanvasText; }
+  .porta__bt { border: 2px solid ButtonText; }
+}
+
+/* ---------- computador: a mesma coluna, maior e centrada no azul ---------- */
+@media (min-width: 600px) {
+  .b3 { padding-top: 32px; }
+  .b3-tit { margin-top: 28px; font-size: 4rem; max-width: calc(100% - 184px); }
+  .b3-topo__luz { width: 168px; top: 64px; right: 0; }
+  .b3-frase { font-size: 1.25rem; }
+  .b3-portas { margin-top: 32px; gap: 20px; }
+}
+
+/* ---------- lista de PDFs aberta: as regras da bio no ar, dentro do cartão novo ---------- */
+.porta-det { --tema-meio: #E5DAF8; }
+.porta-det .pdfs { list-style: none; margin: 0 20px; padding: 4px 0 12px; border-top: 1px solid var(--linha); }
+.porta-det .pdf { --bloco: 72px; display: grid; grid-template-columns: var(--bloco) minmax(0, 1fr); column-gap: 14px; align-items: start; padding: 16px 0;
+  border-top: 1px solid var(--linha); color: var(--tinta); text-decoration: none; }
+.porta-det .pdfs li:first-child .pdf { border-top: 0; }
+.porta-det .pdf__bloco { display: block; width: var(--bloco); padding: 12px; border-radius: 16px; background: var(--tema-meio); }
+.porta-det .pdf__capa { display: block; width: 100%; height: auto; aspect-ratio: 240 / 340; border-radius: 5px; background: #FFFFFF;
+  border: 1px solid var(--linha-forte); box-shadow: 0 2px 0 0 rgba(15, 27, 76, .14); transform: rotate(-3deg); }
+.porta-det .pdf__txt strong { display: block; font-size: 1.0625rem; line-height: 1.3; color: var(--noite); text-wrap: balance; }
+.porta-det .pdf__txt > span { display: block; margin-top: 3px; font-size: .9375rem; line-height: 1.45; color: var(--suave); text-wrap: pretty; }
+.porta-det .pdf__txt > .pdf__tipo { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; margin-top: 6px; font-weight: 700; font-size: .9375rem; color: var(--azul); }
+.porta-det .pdf__tipo .ico, .porta-det .pdf__seta { width: 18px; height: 18px; }
+.porta-det .pdf--todos .pdf__txt strong { color: var(--azul); }
+.porta-det .pdf__leque { position: relative; display: block; width: var(--bloco); height: 96px; border-radius: 16px; background: var(--tema-meio); }
+.porta-det .pdf__leque img { position: absolute; top: 22px; left: calc(50% - 18px); width: 36px; height: auto; aspect-ratio: 240 / 340; border-radius: 4px; background: #FFFFFF; border: 1px solid var(--linha-forte); }
+.porta-det .pdf__leque img:nth-child(1) { transform: translateX(-11px) rotate(-12deg); }
+.porta-det .pdf__leque img:nth-child(2) { transform: translateX(11px) rotate(9deg); }
+.porta-det .pdf__leque img:nth-child(3) { z-index: 1; transform: rotate(-2deg); box-shadow: 0 2px 0 0 rgba(15, 27, 76, .14); }
+@media (hover: hover) { .porta-det .pdf:hover .pdf__capa { transform: translateY(-4px) rotate(0); } }
+html.a11y-contraste .porta-det .pdf__bloco, html.a11y-contraste .porta-det .pdf__leque { background: #FFFFFF; box-shadow: inset 0 0 0 2px #000; }
+
+/* tela estreita (até 375 px): a lâmpada um pouco menor, para a base não encostar na frase */
+@media (max-width: 375px) { .b3-topo__luz { width: 124px; top: 50px; } .b3-tit { max-width: calc(100% - 122px); } }
+
+/* ---------- Luz Kids em destaque: cartão grande, logo depois do Portal ---------- */
+.porta--kidsg { background: #1D7350; color: #FFFFFF; container: kidsg / inline-size; }
+.porta--kidsg .porta__corpo { display: block; padding: 22px 20px 20px; }
+.porta--kidsg .porta__txt { display: block; min-height: 156px; padding-right: 140px; }
+.porta--kidsg .porta__tit { font-size: 2.375rem; line-height: .95; letter-spacing: -.025em; color: #FFFFFF; }
+.porta--kidsg .porta__sub { margin-top: 10px; font-size: 1.0625rem; color: #E2F3EB; }
+.porta__bt--kids { background: #FFFFFF; color: #1D7350; }
+.kidsg-arte { position: absolute; z-index: 1; top: 14px; right: 8px; width: 150px; height: 170px; pointer-events: none; forced-color-adjust: none; }
+.kidsg-arte svg { display: block; width: 100%; height: 100%; overflow: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  html.js:not(.a11y-sem-animacao) .kidsg-arte { animation: chega .6s var(--curva) .6s both; }
+}
+@container kidsg (max-width: 18.5em) {
+  .porta--kidsg .porta__txt { padding-right: 0; min-height: 0; }
+  .kidsg-arte { display: none; }
+}
+html.a11y-contraste .porta--kidsg .porta__tit, html.a11y-contraste .porta--kidsg .porta__sub { color: #000000; }
+html.a11y-contraste .kidsg-arte { display: none; }
+html.a11y-contraste .porta--kidsg .porta__txt { padding-right: 0; min-height: 0; }
