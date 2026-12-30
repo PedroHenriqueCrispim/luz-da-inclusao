@@ -416,7 +416,7 @@ async function gerarArquivosGoogle(rotas, portal, versao, geradoEm) {
     ? `User-agent: *\nAllow: /\n${ORIGEM ? `Sitemap: ${ORIGEM}${BASE}sitemap.xml\n` : ''}`
     : 'User-agent: *\nDisallow: /\n');
   const naoEncontrada = `<section class="pagina-topo escuro"><div class="container"><h1 class="pagina-topo__titulo">Página não encontrada</h1><p class="pagina-topo__resumo">O endereço pode ter mudado ou foi digitado errado.</p></div></section>
-<section class="estado"><div class="estado__luz" aria-hidden="true"></div><h2 class="estado__titulo">Vamos te levar de volta para a luz. 💡</h2><p class="estado__texto">Use o menu acima ou volte para a página inicial.</p><a class="botao botao--escuro" href="${BASE}">Ir para o início</a></section>`;
+<section class="estado"><div class="estado__luz" aria-hidden="true"></div><h2 class="estado__titulo">Vamos te levar de volta para a luz.</h2><p class="estado__texto">Use o menu acima ou volte para a página inicial.</p><a class="botao botao--escuro" href="${BASE}">Ir para o início</a></section>`;
   // Reaproveita o topo e o rodapé já montados da página inicial.
   const inicio = await readFile(join(SAIDA, 'index.html'), 'utf8');
   const topo = (inicio.match(/<header class="topo escuro" id="topo">([\s\S]*?)<\/header>/) || [])[1] || '';
