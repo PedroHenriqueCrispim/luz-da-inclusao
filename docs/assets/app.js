@@ -1,3 +1,1037 @@
+/* MoldesTextos */
+
+ 
+window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpath d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/\u003e","olho":"\u003cpath d=\"M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0\"/\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\"/\u003e","coracao":"\u003cpath d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"/\u003e","pessoas":"\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\"/\u003e\u003cpath d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/\u003e\u003cpath d=\"M16 3.13a4 4 0 0 1 0 7.75\"/\u003e","peca":"\u003cpath d=\"M15.39 4.39a1 1 0 0 0 1.68-.47 2.5 2.5 0 1 1 3.01 3.01 1 1 0 0 0-.47 1.68l1.68 1.68a2.41 2.41 0 0 1 0 3.42l-1.68 1.68a1 1 0 0 1-1.68-.47 2.5 2.5 0 1 0-3.01 3.01 1 1 0 0 1 .47 1.68l-1.68 1.68a2.41 2.41 0 0 1-3.42 0l-1.68-1.68a1 1 0 0 0-1.68.47 2.5 2.5 0 1 1-3.01-3.01 1 1 0 0 0 .47-1.68l-1.68-1.68a2.41 2.41 0 0 1 0-3.42l1.68-1.68a1 1 0 0 1 1.68.47 2.5 2.5 0 1 0 3.01-3.01 1 1 0 0 1-.47-1.68l1.68-1.68a2.41 2.41 0 0 1 3.42 0z\"/\u003e","cruz":"\u003cpath d=\"M12 3v18\"/\u003e\u003cpath d=\"M7 8.5h10\"/\u003e","microfone":"\u003cpath d=\"M12 19v3\"/\u003e\u003cpath d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/\u003e\u003crect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/\u003e","lupa":"\u003ccircle cx=\"11\" cy=\"11\" r=\"8\"/\u003e\u003cpath d=\"m21 21-4.3-4.3\"/\u003e","luz":"\u003cpath d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\"/\u003e\u003cpath d=\"M9 18h6\"/\u003e\u003cpath d=\"M10 22h4\"/\u003e","instagram":"\u003crect width=\"20\" height=\"20\" x=\"2\" y=\"2\" rx=\"5\"/\u003e\u003cpath d=\"M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z\"/\u003e\u003cpath d=\"M17.5 6.5h.01\"/\u003e","email":"\u003crect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/\u003e\u003cpath d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/\u003e","menu":"\u003cpath d=\"M4 6h16\"/\u003e\u003cpath d=\"M4 12h16\"/\u003e\u003cpath d=\"M4 18h16\"/\u003e","fechar":"\u003cpath d=\"M18 6 6 18\"/\u003e\u003cpath d=\"m6 6 12 12\"/\u003e","info":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"M12 16v-4\"/\u003e\u003cpath d=\"M12 8h.01\"/\u003e","casa":"\u003cpath d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/\u003e","maleta":"\u003cpath d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/\u003e\u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/\u003e","igreja":"\u003cpath d=\"M10 9h4\"/\u003e\u003cpath d=\"M12 7v5\"/\u003e\u003cpath d=\"M14 22v-4a2 2 0 0 0-4 0v4\"/\u003e\u003cpath d=\"M18 22V5.62a1 1 0 0 0-.55-.9l-4.56-2.27a2 2 0 0 0-1.78 0L6.55 4.72a1 1 0 0 0-.55.9V22\"/\u003e\u003cpath d=\"m18 7 3.45 1.72a1 1 0 0 1 .55.9V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9.38a1 1 0 0 1 .55-.9L6 7\"/\u003e","escola":"\u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/\u003e\u003cpath d=\"M18 5v16\"/\u003e\u003cpath d=\"m4 6 7.1-3.79a2 2 0 0 1 1.8 0L20 6\"/\u003e\u003cpath d=\"m6 11-3.52 2.15a1 1 0 0 0-.48.85V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.85L18 11\"/\u003e\u003cpath d=\"M6 5v16\"/\u003e\u003ccircle cx=\"12\" cy=\"9\" r=\"2\"/\u003e","familia":"\u003cpath d=\"M8.62 13.8A2.25 2.25 0 1 1 12 10.84a2.25 2.25 0 1 1 3.38 2.96l-2.63 2.86a1 1 0 0 1-1.5 0z\"/\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/\u003e","impressora":"\u003cpath d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"/\u003e\u003cpath d=\"M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6\"/\u003e\u003crect x=\"6\" y=\"14\" width=\"12\" height=\"8\" rx=\"1\"/\u003e","formas":"\u003cpath d=\"M8.3 10a.7.7 0 0 1-.63-1.08L11.4 3a.7.7 0 0 1 1.2-.04L16.3 8.9a.7.7 0 0 1-.57 1.1Z\"/\u003e\u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/\u003e\u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\"/\u003e","pergunta":"\u003cpath d=\"M2.99 16.34a2 2 0 0 1 .1 1.17l-1.07 3.29a1 1 0 0 0 1.24 1.17l3.41-1a2 2 0 0 1 1.1.09 10 10 0 1 0-4.78-4.72\"/\u003e\u003cpath d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"/\u003e\u003cpath d=\"M12 17h.01\"/\u003e","a11y":"\u003ccircle cx=\"12\" cy=\"5\" r=\"1\"/\u003e\u003cpath d=\"m9 20 3-6 3 6\"/\u003e\u003cpath d=\"m6 8 6 2 6-2\"/\u003e\u003cpath d=\"M12 10v4\"/\u003e","cerebro":"\u003cpath d=\"M12 18V5\"/\u003e\u003cpath d=\"M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4\"/\u003e\u003cpath d=\"M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294\"/\u003e\u003cpath d=\"M17.996 5.125a4 4 0 0 1 2.526 5.77\"/\u003e\u003cpath d=\"M18 18a4 4 0 0 0 2-7.465\"/\u003e\u003cpath d=\"M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517\"/\u003e\u003cpath d=\"M6 18a4 4 0 0 1-2-7.465\"/\u003e\u003cpath d=\"M6.004 5.125a4 4 0 0 0-2.526 5.77\"/\u003e","conversa":"\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/\u003e","balanca":"\u003cpath d=\"M12 3v18\"/\u003e\u003cpath d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\"/\u003e\u003cpath d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\"/\u003e\u003cpath d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\"/\u003e\u003cpath d=\"M7 21h10\"/\u003e","cuidado":"\u003cpath d=\"M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\"/\u003e\u003cpath d=\"m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95\"/\u003e\u003cpath d=\"m2 15 6 6\"/\u003e\u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91\"/\u003e","cadeado":"\u003crect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\"/\u003e\u003cpath d=\"M7 11V7a5 5 0 0 1 10 0v4\"/\u003e","certo":"\u003cpath d=\"M20 6 9 17l-5-5\"/\u003e","nao":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"m4.9 4.9 14.2 14.2\"/\u003e","seta":"\u003cpath d=\"M5 12h14\"/\u003e\u003cpath d=\"m12 5 7 7-7 7\"/\u003e","seta-dir":"\u003cpath d=\"m9 18 6-6-6-6\"/\u003e","seta-fora":"\u003cpath d=\"M7 7h10v10\"/\u003e\u003cpath d=\"M7 17 17 7\"/\u003e","relogio":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"M12 6v6l4 2\"/\u003e","infinito":"\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\"/\u003e","raio":"\u003cpath d=\"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z\"/\u003e","ouvido":"\u003cpath d=\"M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0\"/\u003e\u003cpath d=\"M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4\"/\u003e","letras":"\u003cpath d=\"m15 16 2.54-7.33a1.02 1.02 0 0 1 1.92 0L22 16\"/\u003e\u003cpath d=\"M15.7 14h5.6\"/\u003e\u003cpath d=\"m2 16 4.04-9.69a.5.5 0 0 1 .92 0L11 16\"/\u003e\u003cpath d=\"M3.3 13h6.4\"/\u003e","estrela":"\u003cpath d=\"M11.53 2.3a.53.53 0 0 1 .95 0l2.31 4.68a2.12 2.12 0 0 0 1.6 1.16l5.16.76a.53.53 0 0 1 .3.9l-3.74 3.64a2.12 2.12 0 0 0-.61 1.88l.88 5.14a.53.53 0 0 1-.77.56l-4.62-2.43a2.12 2.12 0 0 0-1.97 0L6.4 21.01a.53.53 0 0 1-.77-.56l.88-5.14a2.12 2.12 0 0 0-.61-1.88L2.16 9.8a.53.53 0 0 1 .3-.9l5.16-.76a2.12 2.12 0 0 0 1.6-1.16z\"/\u003e","acessivel":"\u003ccircle cx=\"16\" cy=\"4\" r=\"1\"/\u003e\u003cpath d=\"m18 19 1-7-6 1\"/\u003e\u003cpath d=\"m5 8 3-3 5.5 3-2.36 3.5\"/\u003e\u003cpath d=\"M4.24 14.5a5 5 0 0 0 6.88 6\"/\u003e\u003cpath d=\"M13.76 17.5a5 5 0 0 0-6.88-6\"/\u003e","aspas":"\u003cpath d=\"M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/\u003e\u003cpath d=\"M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/\u003e","baixar":"\u003cpath d=\"M12 15V3\"/\u003e\u003cpath d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/\u003e\u003cpath d=\"m7 10 5 5 5-5\"/\u003e","l-apple":"\u003cpath d=\"M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z\" /\u003e\u003cpath d=\"M10 2c1 .5 2 2 2 5\" /\u003e","l-arrow-left":"\u003cpath d=\"m12 19-7-7 7-7\" /\u003e\u003cpath d=\"M19 12H5\" /\u003e","l-baby":"\u003cpath d=\"M9 12h.01\" /\u003e\u003cpath d=\"M15 12h.01\" /\u003e\u003cpath d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\" /\u003e\u003cpath d=\"M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\" /\u003e","l-book-open":"\u003cpath d=\"M12 7v14\" /\u003e\u003cpath d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\" /\u003e","l-calendar-days":"\u003cpath d=\"M8 2v4\" /\u003e\u003cpath d=\"M16 2v4\" /\u003e\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\" /\u003e\u003cpath d=\"M3 10h18\" /\u003e\u003cpath d=\"M8 14h.01\" /\u003e\u003cpath d=\"M12 14h.01\" /\u003e\u003cpath d=\"M16 14h.01\" /\u003e\u003cpath d=\"M8 18h.01\" /\u003e\u003cpath d=\"M12 18h.01\" /\u003e\u003cpath d=\"M16 18h.01\" /\u003e","l-check":"\u003cpath d=\"M20 6 9 17l-5-5\" /\u003e","l-chevron-down":"\u003cpath d=\"m6 9 6 6 6-6\" /\u003e","l-chevron-right":"\u003cpath d=\"m9 18 6-6-6-6\" /\u003e","l-circle-check":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\" /\u003e\u003cpath d=\"m9 12 2 2 4-4\" /\u003e","l-circle-help":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\" /\u003e\u003cpath d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\" /\u003e\u003cpath d=\"M12 17h.01\" /\u003e","l-clipboard-check":"\u003crect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\" /\u003e\u003cpath d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\" /\u003e\u003cpath d=\"m9 14 2 2 4-4\" /\u003e","l-door-open":"\u003cpath d=\"M13 4h3a2 2 0 0 1 2 2v14\" /\u003e\u003cpath d=\"M2 20h3\" /\u003e\u003cpath d=\"M13 20h9\" /\u003e\u003cpath d=\"M10 12v.01\" /\u003e\u003cpath d=\"M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z\" /\u003e","l-external-link":"\u003cpath d=\"M15 3h6v6\" /\u003e\u003cpath d=\"M10 14 21 3\" /\u003e\u003cpath d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\" /\u003e","l-eye":"\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e","l-file-text":"\u003cpath d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\" /\u003e\u003cpath d=\"M14 2v4a2 2 0 0 0 2 2h4\" /\u003e\u003cpath d=\"M10 9H8\" /\u003e\u003cpath d=\"M16 13H8\" /\u003e\u003cpath d=\"M16 17H8\" /\u003e","l-flag":"\u003cpath d=\"M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z\" /\u003e\u003cline x1=\"4\" x2=\"4\" y1=\"22\" y2=\"15\" /\u003e","l-footprints":"\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /\u003e\u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /\u003e\u003cpath d=\"M16 17h4\" /\u003e\u003cpath d=\"M4 13h4\" /\u003e","l-hand-heart":"\u003cpath d=\"M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\" /\u003e\u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9\" /\u003e\u003cpath d=\"m2 15 6 6\" /\u003e\u003cpath d=\"M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z\" /\u003e","l-heart-handshake":"\u003cpath d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\" /\u003e\u003cpath d=\"M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66\" /\u003e\u003cpath d=\"m18 15-2-2\" /\u003e\u003cpath d=\"m15 18-2-2\" /\u003e","l-house":"\u003cpath d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /\u003e","l-image":"\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\" /\u003e\u003ccircle cx=\"9\" cy=\"9\" r=\"2\" /\u003e\u003cpath d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\" /\u003e","l-leaf":"\u003cpath d=\"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z\" /\u003e\u003cpath d=\"M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12\" /\u003e","l-lightbulb":"\u003cpath d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\" /\u003e\u003cpath d=\"M9 18h6\" /\u003e\u003cpath d=\"M10 22h4\" /\u003e","l-list":"\u003cpath d=\"M3 12h.01\" /\u003e\u003cpath d=\"M3 18h.01\" /\u003e\u003cpath d=\"M3 6h.01\" /\u003e\u003cpath d=\"M8 12h13\" /\u003e\u003cpath d=\"M8 18h13\" /\u003e\u003cpath d=\"M8 6h13\" /\u003e","l-map-pin":"\u003cpath d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /\u003e\u003ccircle cx=\"12\" cy=\"10\" r=\"3\" /\u003e","l-megaphone":"\u003cpath d=\"m3 11 18-5v12L3 14v-3z\" /\u003e\u003cpath d=\"M11.6 16.8a3 3 0 1 1-5.8-1.6\" /\u003e","l-mountain":"\u003cpath d=\"m8 3 4 8 5-5 5 15H2L8 3z\" /\u003e","l-rotate-ccw":"\u003cpath d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /\u003e\u003cpath d=\"M3 3v5h5\" /\u003e","l-route":"\u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003cpath d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /\u003e\u003ccircle cx=\"18\" cy=\"5\" r=\"3\" /\u003e","l-share-2":"\u003ccircle cx=\"18\" cy=\"5\" r=\"3\" /\u003e\u003ccircle cx=\"6\" cy=\"12\" r=\"3\" /\u003e\u003ccircle cx=\"18\" cy=\"19\" r=\"3\" /\u003e\u003cline x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\" /\u003e\u003cline x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\" /\u003e","l-shield":"\u003cpath d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /\u003e","l-signpost":"\u003cpath d=\"M12 13v8\" /\u003e\u003cpath d=\"M12 3v3\" /\u003e\u003cpath d=\"M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z\" /\u003e","l-sparkles":"\u003cpath d=\"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z\" /\u003e\u003cpath d=\"M20 3v4\" /\u003e\u003cpath d=\"M22 5h-4\" /\u003e\u003cpath d=\"M4 17v2\" /\u003e\u003cpath d=\"M5 18H3\" /\u003e","l-sprout":"\u003cpath d=\"M7 20h10\" /\u003e\u003cpath d=\"M10 20c5.5-2.5.8-6.4 3-10\" /\u003e\u003cpath d=\"M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z\" /\u003e\u003cpath d=\"M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z\" /\u003e","l-stethoscope":"\u003cpath d=\"M11 2v2\" /\u003e\u003cpath d=\"M5 2v2\" /\u003e\u003cpath d=\"M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1\" /\u003e\u003cpath d=\"M8 15a6 6 0 0 0 12 0v-3\" /\u003e\u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e","l-thumbs-down":"\u003cpath d=\"M17 14V2\" /\u003e\u003cpath d=\"M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z\" /\u003e","l-thumbs-up":"\u003cpath d=\"M7 10v12\" /\u003e\u003cpath d=\"M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z\" /\u003e","l-volume-2":"\u003cpath d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /\u003e\u003cpath d=\"M16 9a5 5 0 0 1 0 6\" /\u003e\u003cpath d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" /\u003e","l-x":"\u003cpath d=\"M18 6 6 18\" /\u003e\u003cpath d=\"m6 6 12 12\" /\u003e","b-luz":"\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e","b-lupa":"\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"/\u003e\u003cpath d=\"M20 20l-4-4\"/\u003e","b-a11y":"\u003ccircle cx=\"12\" cy=\"4.5\" r=\"1.6\"/\u003e\u003cpath d=\"M5 8.5l7 1.8 7-1.8M12 10.3V15M9 21l3-6 3 6\"/\u003e","b-menu":"\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e","b-seta":"\u003cpath d=\"M5 12h14M13 6l6 6-6 6\"/\u003e","whats":"\u003cpath d=\"M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z\"/\u003e\u003cpath d=\"M9 9.5c0 3 2.5 5.5 5.5 5.5\"/\u003e","l-mountain-snow":"\u003cpath d=\"m8 3 4 8 5-5 5 15H2L8 3z\" /\u003e \u003cpath d=\"M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19\" /\u003e","l-play":"\u003cpolygon points=\"6 3 20 12 6 21 6 3\"/\u003e","l-pointer":"\u003cpath d=\"M22 14a8 8 0 0 1-8 8\" /\u003e\u003cpath d=\"M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2\" /\u003e\u003cpath d=\"M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1\" /\u003e\u003cpath d=\"M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10\" /\u003e\u003cpath d=\"M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\" /\u003e","l-thermometer":"\u003cpath d=\"M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z\" /\u003e","l-columns-2":"\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" /\u003e\u003cpath d=\"M12 3v18\" /\u003e","l-id-card":"\u003cpath d=\"M16 10h2\" /\u003e\u003cpath d=\"M16 14h2\" /\u003e\u003cpath d=\"M6.17 15a3 3 0 0 1 5.66 0\" /\u003e\u003ccircle cx=\"9\" cy=\"11\" r=\"2\" /\u003e\u003crect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\" /\u003e","l-backpack":"\u003cpath d=\"M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\" /\u003e\u003cpath d=\"M8 10h8\" /\u003e\u003cpath d=\"M8 18h8\" /\u003e\u003cpath d=\"M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6\" /\u003e\u003cpath d=\"M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2\" /\u003e","l-scissors":"\u003ccircle cx=\"6\" cy=\"6\" r=\"3\" /\u003e\u003cpath d=\"M8.12 8.12 12 12\" /\u003e\u003cpath d=\"M20 4 8.12 15.88\" /\u003e\u003ccircle cx=\"6\" cy=\"18\" r=\"3\" /\u003e\u003cpath d=\"M14.8 14.8 20 20\" /\u003e","l-gamepad-2":"\u003cline x1=\"6\" x2=\"10\" y1=\"11\" y2=\"11\" /\u003e\u003cline x1=\"8\" x2=\"8\" y1=\"9\" y2=\"13\" /\u003e\u003cline x1=\"15\" x2=\"15.01\" y1=\"12\" y2=\"12\" /\u003e\u003cline x1=\"18\" x2=\"18.01\" y1=\"10\" y2=\"10\" /\u003e\u003cpath d=\"M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z\" /\u003e"},"ar":{"entenda":{"resumo":"Neurodiversidade, Síndrome de Down, deficiências e inclusão explicadas de forma simples e responsável.","principio":"Inclusão é enxergar a pessoa antes do diagnóstico.","mosaicoTitulo":"Temas","mosaico":[{"href":"/entenda/tea/","arte":"\u003cpath d=\"M10 32C10 20 24 20 32 32C40 44 54 44 54 32C54 20 40 20 32 32C24 44 10 44 10 32Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\"/\u003e","nome":"Autismo (TEA)","tempo":"5 min"},{"href":"/entenda/sindrome-de-down/","arte":"\u003cg fill=\"currentColor\"\u003e\u003crect x=\"10\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 14.5 32)\"/\u003e\u003crect x=\"10\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 14.5 32)\"/\u003e\u003crect x=\"27.5\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 32 32)\"/\u003e\u003crect x=\"27.5\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 32 32)\"/\u003e\u003crect x=\"45\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 49.5 32)\"/\u003e\u003crect x=\"45\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 49.5 32)\"/\u003e\u003c/g\u003e","nome":"Síndrome de Down","tempo":"3 min"},{"href":"/entenda/tdah/","arte":"\u003cpath d=\"M36 8L16 36h14l-4 20 22-30H34z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/\u003e","nome":"TDAH","tempo":"3 min"},{"href":"/entenda/neurodiversidade/","arte":"\u003ccircle cx=\"22\" cy=\"24\" r=\"9\" class=\"m-1\"/\u003e\u003ccircle cx=\"42\" cy=\"22\" r=\"7\" class=\"m-2\"/\u003e\u003ccircle cx=\"30\" cy=\"42\" r=\"10\" class=\"m-3\"/\u003e\u003ccircle cx=\"48\" cy=\"40\" r=\"6\" class=\"m-4\"/\u003e","nome":"Neurodiversidade","tempo":"1 min"},{"href":"/entenda/tpac/","arte":"\u003cpath d=\"M38 22c0-7-5-12-12-12s-12 5-12 12c0 6 4 8 6 12s-1 9 4 12c4 2 8-1 8-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"round\"/\u003e\u003cpath d=\"M44 20c3 4 3 12 0 16M50 14c6 7 6 21 0 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/\u003e","nome":"TPAC","tempo":"1 min"},{"href":"/entenda/dislexia/","arte":"\u003ctext x=\"32\" y=\"44\" text-anchor=\"middle\" class=\"m-letra\" font-weight=\"700\" font-size=\"30\" fill=\"currentColor\"\u003eb d\u003c/text\u003e","nome":"Dislexia","tempo":"1 min"},{"href":"/entenda/altas-habilidades/","arte":"\u003cpath d=\"M32 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/\u003e","nome":"Altas habilidades","tempo":"1 min"},{"href":"/entenda/paralisia-cerebral/","arte":"\u003ccircle cx=\"34\" cy=\"12\" r=\"5\" fill=\"currentColor\"/\u003e\u003cg fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M33 20L31 37H44L48 51\"/\u003e\u003cpath d=\"M31 27H42\"/\u003e\u003cpath d=\"M23 31A13 13 0 1 0 44 45\"/\u003e\u003c/g\u003e","nome":"Paralisia cerebral","tempo":"1 min"},{"href":"#cat-deficiencias","arte":"\u003cpath d=\"M8 32s9-14 24-14 24 14 24 14-9 14-24 14S8 32 8 32z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\"/\u003e\u003ccircle cx=\"32\" cy=\"32\" r=\"6\" fill=\"currentColor\"/\u003e","nome":"Deficiências","tempo":""}],"comece":{"titulo":"Comece por aqui","texto":"Nunca leu sobre o assunto? Siga estes 3 passos.","passos":[{"href":"/entenda/inclusao-e-acessibilidade/","num":"01","titulo":"O que é inclusão","texto":"O ponto de partida: inclusão e acessibilidade."},{"href":"/entenda/neurodiversidade/","num":"02","titulo":"Neurodiversidade","texto":"Por que cada cérebro funciona de um jeito."},{"href":"/na-pratica/inclusao-no-cotidiano/","num":"03","titulo":"Na prática","texto":"Pequenas atitudes para começar hoje."}]},"todosTitulo":"Todos os temas","exploreTitulo":"Explore também","explore":[{"href":"/simbolos/","titulo":"Símbolos e cores","texto":"O que significam o girassol, o infinito, o laço azul e amarelo e outros."},{"href":"/calendario/","titulo":"Calendário da inclusão","texto":"As datas importantes do ano, com explicação de cada uma."},{"href":"/historia/","titulo":"História da inclusão","texto":"Da exclusão à inclusão: os marcos que mudaram tudo."},{"href":"/materiais/","titulo":"Materiais para baixar","texto":"Rotina visual, prancha de comunicação, checklist e mais."}],"pontes":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"},{"titulo":"Entendeu? Agora é hora de agir.","texto":"Veja atitudes simples para acolher pessoas e famílias na igreja, na escola e no dia a dia.","href":"/na-pratica/","botao":"Ver inclusão na prática"}]},"pergunte":{"nome":"Luz","ponto":"Assistente do Projeto Luz da Inclusão","titulo":"Olá! Eu sou a Luz.","texto":"Sobre o que você quer conversar hoje? Escreva do seu jeito ou comece por um tema.","temas":[{"nome":"Entender","perguntas":["O que é TEA?","O que é neurodiversidade?"]},{"nome":"Na igreja","perguntas":["Como acolher uma criança autista no culto?","Como deixar o ministério infantil mais inclusivo?"]},{"nome":"Família e escola","perguntas":["O que é sobrecarga sensorial?","Como apoiar uma criança com TDAH?"]},{"nome":"Fé e inclusão","perguntas":["O que a Bíblia fala sobre inclusão?","Deficiência é castigo de Deus?"]}],"credito":["Os versículos das respostas vêm de uma tradução da Bíblia, a ONBV.","Versículos (ONBV): Biblica® Open Nova Bíblia Viva™ © 2007, 2010 Biblica, Inc. · Licença CC BY-SA 4.0 · Original grátis em www.biblica.com e open.bible"],"rotulo":"Sua pergunta para a Luz","placeholder":"Escreva sua pergunta…","maximo":500,"enviar":"Enviar pergunta","dicas":["Sem dados pessoais","Precisa conversar? CVV 188"],"comoTitulo":"Como a Luz funciona","como":[{"titulo":"Com base no portal","html":"quando o assunto está no portal, a Luz responde com base nele e mostra onde ler mais."},{"titulo":"Resposta geral","html":"quando não está, mas é dos temas do projeto, ela dá uma resposta geral, sempre marcada."},{"titulo":"Privacidade","html":"não escreva nomes, telefones, e-mails, documentos ou detalhes de saúde de alguém. As perguntas são processadas pelo Google Gemini e não ficam guardadas no portal. \u003ca href=\"/privacidade/\"\u003eSaiba mais\u003c/a\u003e."},{"titulo":"Conversa","html":"até 10 perguntas por visita (\"oi\" e \"obrigado\" não contam). Tudo some ao recarregar ou clicar em \"Nova conversa\"."},{"titulo":"Limites","html":"a Luz pode errar e não substitui profissionais. Só profissionais de saúde avaliam e diagnosticam."},{"titulo":"Precisa conversar agora?","html":"O CVV atende de graça, 24 horas: ligue \u003ca href=\"tel:188\"\u003e188\u003c/a\u003e."}],"creditosTitulo":"Créditos completos","creditos":[{"lang":"","html":"Biblica® Open Nova Bíblia Viva™"},{"lang":"","html":"Copyright © 2007, 2010 by Biblica, Inc."},{"lang":"","html":"“Biblica” é uma marca registrada na Oficina de Patentes e Marcas dos Estados Unidos por Biblica, Inc. Usado com permissão."},{"lang":"en","html":"“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission."},{"lang":"","html":"Licença Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0): \u003ca href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\"\u003ecreativecommons.org/licenses/by-sa/4.0\u003c/a\u003e"},{"lang":"","html":"O original, dos detentores dos direitos, está disponível de graça em \u003ca href=\"https://www.biblica.com\" target=\"_blank\" rel=\"noopener noreferrer\"\u003ewww.biblica.com\u003c/a\u003e e \u003ca href=\"https://open.bible\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eopen.bible\u003c/a\u003e. Versículos citados sem alteração."}]},"verbete":{"rotulos":["Em palavras simples","Definição técnica","Exemplo prático"],"posicao":"Termo {n} de {total} no glossário","compartilhar":"Este termo pode ajudar alguém?","subtitulos":["Termos relacionados","Conteúdos que falam sobre isso"],"anterior":"Termo anterior","proximo":"Próximo termo","todos":"Ver todos os termos","ler":"Ler conteúdo"}},"ministracoes":{"itens":[{"titulo":"Pode ou não pode?","frase":"Nem tudo o que podemos fazer convém para quem decidiu seguir Jesus.","refs":"Lucas 9:23; João 13:35; Gálatas 2:20; 1 Coríntios 6:12; Romanos 12:2","temas":["Identidade cristã","Discipulado","Amor","Domínio próprio","Santidade","Escolhas","Viver para Cristo"]},{"titulo":"Pare de viver na beira do precipício","frase":"Não devemos descobrir até onde podemos chegar perto do pecado; devemos nos afastar dele e nos aproximar de Deus.","refs":"Gênesis 13:12; Gênesis 19; Juízes 16; Provérbios 4:14-15; Gênesis 39:12; Tiago 4:8; Hebreus 12:1-2; João 15:5","temas":["Pecado","Tentação","Santidade","Limites","Ló","Sansão","José","Permanecer em Cristo"]},{"titulo":"Relacionamento com Deus: permanecer, confiar e voltar","frase":"Relacionamento com Deus não é apenas um momento; envolve permanecer nele, confiar mesmo quando não entendemos e voltar quando nos afastamos.","refs":"","temas":["Relacionamento com Deus","Permanência","Confiança","Arrependimento","Fé","Intimidade"]},{"titulo":"O pecado dos outros","frase":"Uma palavra sobre parar de viver julgando os erros dos outros e olhar primeiro para a nossa própria vida diante de Deus.","refs":"","temas":["Julgamento","Hipocrisia","Graça","Arrependimento","Autoavaliação","Amor ao próximo"]},{"titulo":"Jesus preparou um lugar para mim","frase":"Jesus nos chama a confiar nele e promete um lugar preparado junto do Pai. Ele é o caminho, a verdade e a vida.","refs":"João 14:1-6","temas":["Futuro","Confiança","Esperança","Jesus","Caminho","Vida eterna"]},{"titulo":"Com Jesus, eu enfrento o medo","frase":"Elias enfrentou medo, cansaço e desânimo mesmo depois de grandes experiências com Deus. Deus cuidou dele e mostrou que ele não estava sozinho.","refs":"1 Reis 17–19, especialmente 1 Reis 19","temas":["Medo","Coragem","Cansaço","Desânimo","Cuidado de Deus","Confiança","Não estar sozinho"]},{"titulo":"Um encontro com Jesus","frase":"Um encontro com Jesus é mais do que uma emoção forte; é o início de uma transformação. Paulo e Zaqueu mostram diferentes formas de encontro com Cristo.","refs":"Atos 9; Lucas 19; João 15:4","temas":["Encontro com Jesus","Transformação","Paulo","Zaqueu","Relacionamento","Permanecer em Cristo"]},{"titulo":"O fruto mostra o que está acontecendo","frase":"O que acontece dentro de nós começa a aparecer na nossa vida. O fruto revela aquilo que está acontecendo no relacionamento com Jesus.","refs":"Mateus 7:16; Romanos 8:29","temas":["Fruto","Transformação","Caráter","Santificação","Evidências da fé","Vida com Jesus"]}],"bio":["Criador e responsável pelo Projeto Luz da Inclusão.","Há cerca de três anos, a causa da inclusão de crianças neurodivergentes e de pessoas com deficiência começou a crescer fortemente em seu coração. Hoje leva informação, conscientização e acolhimento por meio de conteúdos, palestras e pregações para crianças, adolescentes e jovens."]},"niveis":[{"ate":24,"titulo":"Começando a caminhada","texto":"Todo caminho começa com um passo. Escolha um dos próximos passos abaixo e comece por ele: pequenas atitudes já fazem muita diferença."},{"ate":49,"titulo":"Primeiros passos dados","texto":"A sua igreja já começou a abrir portas. Os próximos passos abaixo ajudam a transformar boa vontade em prática."},{"ate":74,"titulo":"No caminho da inclusão","texto":"Muita coisa já faz parte da rotina da sua igreja. Agora é hora de cuidar dos pontos que ainda ficaram em branco."},{"ate":99,"titulo":"Caminhando bem","texto":"A sua igreja já acolhe de muitas formas. Os detalhes que faltam podem fazer toda a diferença para alguém."},{"ate":100,"titulo":"Igreja que acolhe","texto":"Que alegria! Continue ouvindo as famílias e refaça este checklist pelo menos uma vez por ano."}],"avisoLuz":["Não escreva nome, idade, escola nem dados de saúde da criança (nem de ninguém).","Sua pergunta vai para o Google Gemini e pode ser lida por pessoas do Google. A Luz é para adultos (18 anos ou mais)."],"privacidade":{"titulo":"Privacidade","blocos":[{"titulo":"Subtítulo do topo","resto":"","itens":[{"li":false,"t":"\"O que o portal registra (pouca coisa), para que serve e o que ele nunca faz.\""}]},{"titulo":"Em resumo","resto":"(muda: volta a linha da Luz que a v45 tinha)","itens":[{"li":true,"t":"Não usamos cookies, anúncios nem rastreamento."},{"li":true,"t":"Se você usar a Luz, o seu navegador guarda um número sorteado, só para contar as perguntas."},{"li":true,"t":"Não pedimos cadastro. Só sabemos quem você é se mandar um pedido de palestra ou pregação."},{"li":true,"t":"Nunca vendemos dados. Só os serviços da lista abaixo recebem o necessário para o portal funcionar."}]},{"titulo":"Quem cuida dos seus dados","resto":"","itens":[{"li":false,"t":"O Projeto Luz da Inclusão é um projeto social, sem fins lucrativos e sem empresa por trás. O responsável pelos dados (o controlador, como diz a LGPD) é Pedro Henrique Crispim, criador do projeto. Contato de privacidade: [e-mail de contato]. Respondemos em até 15 dias."}]},{"titulo":"O que registramos","resto":"(muda)","itens":[{"li":true,"t":"**Visitas:** só quantas vezes cada página foi aberta por dia, sem identificar ninguém."},{"li":true,"t":"**Buscas sem resultado:** quando uma busca do portal não acha nada, guardamos só o texto pesquisado, para saber quais conteúdos faltam. Ele fica na planilha por 90 dias e depois é apagado. As buscas mais feitas de cada mês também vão no resumo mensal que o responsável recebe por e-mail. Buscas com e-mail, telefone ou número de documento não são guardadas, nem as que o site reconhece como sendo sobre suicídio, automutilação, violência ou o cansaço de quem cuida. Não pesquise nomes de pessoas."},{"li":true,"t":"**Avaliações e \"Este conteúdo foi útil?\":** são anônimas, sem nome e sem saber quem avaliou. Guardamos a página, a resposta ou a nota e o comentário, se você escrever um. O comentário não é apagado sozinho: fica guardado até você pedir para apagar. Não escreva nome, contato nem dados de saúde de ninguém."},{"li":true,"t":"**Pedidos de palestra ou pregação:** nome, contato, instituição, cidade, data, tema e mensagem, usados só para responder ao seu pedido. Ficam numa planilha privada e também chegam por e-mail ao responsável. Se o pedido já estiver encerrado (palestra feita ou pedido arquivado), o nome e o contato são apagados da planilha 12 meses depois do envio. O resto do pedido, as anotações do atendimento e o e-mail ficam guardados até você pedir para apagar. Se a resposta seguir por e-mail ou WhatsApp, a conversa também fica nesses aplicativos até você pedir para apagar. Você pode retirar a sua autorização quando quiser: escreva para [e-mail de contato], e nós apagamos tudo do nosso lado, inclusive o e-mail e a conversa. Nas cópias de segurança, isso some em até 3 meses."},{"li":true,"t":"**Cópias de segurança:** toda semana, a planilha inteira é copiada para uma pasta privada no Google Drive do responsável. Cada cópia é apagada sozinha em até 3 meses. Por isso, o que sai da planilha ainda pode ficar nas cópias por esse tempo."}]},{"titulo":"Assistente \"Pergunte à Luz\"","resto":"(muda)","itens":[{"li":true,"t":"Sua pergunta vai para o Google Gemini (inteligência artificial) para gerar a resposta, junto com as 2 últimas perguntas e respostas da conversa, para a Luz entender o assunto. No plano que usamos, o Google pode usar perguntas e respostas para melhorar os serviços dele, e pessoas da equipe do Google podem lê-las."},{"li":true,"t":"Por isso, não escreva nome, idade, escola, telefone, documento nem detalhes de saúde de ninguém, principalmente de crianças. Perguntas com e-mail, telefone ou CPF são recusadas antes de sair do portal."},{"li":true,"t":"Não guardamos as perguntas. O portal conta só quantas foram feitas, sem saber de quem são."},{"li":true,"t":"Para limitar as perguntas, o seu navegador guarda um número sorteado, que não diz quem você é, e o envia junto com cada pergunta. Ele vale por 24 horas e é apagado na sua primeira visita depois disso. O servidor guarda só quantas perguntas esse número fez e apaga essa contagem em até 6 horas depois da última pergunta. Para apagar o número antes, limpe os dados de navegação."},{"li":true,"t":"Perguntas que o site reconhece como suicídio, automutilação ou violência não vão para a inteligência artificial: o site mostra na hora onde pedir ajuda."},{"li":true,"t":"A Luz é para adultos (18 anos ou mais)."},{"li":true,"t":"As respostas podem conter erros e não substituem profissionais."}]},{"titulo":"No seu aparelho","resto":"(muda)","itens":[{"li":false,"t":"As preferências de acessibilidade, o checklist, as imagens para stories e a lembrança de que você já avaliou (para não perguntar de novo) ficam só no seu navegador e nunca são enviados. O número sorteado da Luz também fica no navegador, mas vai junto com cada pergunta (veja acima)."}]},{"titulo":"Crianças","resto":"","itens":[{"li":false,"t":"O portal é para adultos: pais, professores e líderes. O Luz Kids, a área das crianças, não tem cadastro e não pede nenhum dado da criança. O progresso fica só no aparelho. Para abrir um link para fora do Kids, é preciso um adulto. A Luz não existe no Kids."}]},{"titulo":"Serviços usados","resto":"(muda)","itens":[{"li":true,"t":"**GitHub:** hospeda o site."},{"li":true,"t":"**Google:** o Apps Script e as Planilhas guardam os pedidos e as contagens, o Drive guarda as cópias de segurança, o Gmail recebe o aviso de cada pedido e os e-mails de contato, e o Gemini responde a Luz."},{"li":true,"t":"**VLibras, do Governo Federal:** o tradutor de Libras, que só carrega quando você o liga."},{"li":true,"t":"**YouTube, no modo de privacidade:** os vídeos do Luz Kids."},{"li":true,"t":"**WhatsApp:** só se você pedir a resposta do seu pedido por lá."},{"li":false,"t":"Esses serviços podem registrar dados técnicos de acesso, como o endereço IP. O Google, o GitHub e o WhatsApp podem guardar e processar dados em outros países, como os Estados Unidos."}]},{"titulo":"Seus direitos","resto":"","itens":[{"li":false,"t":"Pela LGPD, você pode pedir para saber se temos dados seus e quais são, corrigir, apagar, deixar anônimos ou bloquear, receber uma cópia do que enviou, saber com quem compartilhamos, saber o que acontece se não autorizar e retirar a sua autorização. Escreva para [e-mail de contato]. Como as avaliações são anônimas, para apagar um comentário diga a página, o dia e o texto. Se não respondermos em 15 dias, ou se você não ficar satisfeito com a resposta, pode reclamar na ANPD, a agência do governo que fiscaliza a LGPD (gov.br/anpd)."}]},{"titulo":"Se algo der errado","resto":"","itens":[{"li":false,"t":"Se houver um vazamento de dados que possa prejudicar alguém, avisamos as pessoas afetadas e a ANPD."}]},{"titulo":"Data","resto":"\"Última atualização: 25 de dezembro de 2026.\"","itens":[]}]},"historia":{"titulo":"História da inclusão","resumo":"Da exclusão à inclusão: os marcos que mudaram a forma como enxergamos as pessoas com deficiência.","T1":"Quatro formas de enxergar a deficiência","NOTA":"Nos desenhos, os pontos cinza são pessoas sem deficiência e os coloridos, pessoas com deficiência.","T2":"Linha do tempo","ROT":"Filtrar marcos","TODOS":"Todos","semDef":"pessoas sem deficiência","comDef":"pessoas com deficiência"},"projeto":{"titulo":"Projeto","resumo":"Quem somos, por que existimos e as ações que levam o projeto para além do digital.","T":["Quem somos","Quem está à frente","Nossa identidade","Projeto em ação"],"introId":"O que cada elemento da nossa marca quer dizer.","introAcao":"O Projeto Luz da Inclusão não existe apenas no digital. Aqui você acompanha ações, iniciativas e histórias de quem está sendo alcançado.","lema":"Inclusão é enxergar a pessoa antes do diagnóstico.","fotoAlt":"Pedro Henrique Crispim sorrindo","nome":"Pedro Henrique Crispim","bio":["Criador e responsável pelo Projeto Luz da Inclusão.","Há cerca de três anos, a causa da inclusão de crianças neurodivergentes e de pessoas com deficiência começou a crescer fortemente em seu coração. Hoje leva informação, conscientização e acolhimento por meio de conteúdos, palestras e pregações para crianças, adolescentes e jovens."],"insta":"https://www.instagram.com/pedro_crispiim","instaTexto":"Instagram de Pedro","pecaD":"M 3.67 7.43 L 7.77 7.43 C 8.21 7.43 8.51 7.14 8.36 6.55 A 2.2 2.2 0 1 1 10.7 6.55 C 10.56 7.14 10.85 7.43 11.29 7.43 L 15.39 7.43 A 1.17 1.17 0 0 1 16.56 8.6 L 16.56 12.7 C 16.56 13.14 16.86 13.44 17.44 13.29 A 2.2 2.2 0 1 1 17.44 15.63 C 16.86 15.49 16.56 15.78 16.56 16.22 L 16.56 20.32 A 1.17 1.17 0 0 1 15.39 21.49 L 11.29 21.49 C 10.85 21.49 10.56 21.2 10.7 20.61 A 2.2 2.2 0 1 0 8.36 20.61 C 8.51 21.2 8.21 21.49 7.77 21.49 L 3.67 21.49 A 1.17 1.17 0 0 1 2.5 20.32 L 2.5 16.22 C 2.5 15.78 2.79 15.49 3.38 15.63 A 2.2 2.2 0 1 0 3.38 13.29 C 2.79 13.44 2.5 13.14 2.5 12.7 L 2.5 8.6 A 1.17 1.17 0 0 1 3.67 7.43Z","rotFiltro":"Filtrar ações por categoria","botoes":[["","Todas"],["Evangelismo","Evangelismo"],["Ação social","Ação social"]]},"pratica":{"titulo":"Inclusão na prática","resumo":"Na igreja, na família, na escola e no trabalho: como transformar informação em atitude.","princ":"Conhecer um conceito não basta. Inclusão acontece quando a informação vira atitude.","tPortas":"Onde você quer praticar?","tTodos":"Todos os conteúdos","tExp":"Explore também","explore":[{"href":"/simbolos/","titulo":"Símbolos e cores","texto":"O que significam o girassol, o infinito, o laço azul e amarelo e outros."},{"href":"/calendario/","titulo":"Calendário da inclusão","texto":"As datas importantes do ano, com explicação de cada uma."},{"href":"/historia/","titulo":"História da inclusão","texto":"Da exclusão à inclusão: os marcos que mudaram tudo."},{"href":"/materiais/","titulo":"Materiais para baixar","texto":"Rotina visual, prancha de comunicação, checklist e mais."}],"pontes":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"},{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}]},"ambientes":{"tOutros":"Outros ambientes","tGeral":"Vale em qualquer lugar","pontes":{"na-igreja":[],"na-familia":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"}],"na-escola":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}],"no-trabalho":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"},{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}]},"outros":{"na-igreja":"Outros ambientes","na-familia":"Outros ambientes","na-escola":"Outros ambientes","no-trabalho":"Outros ambientes"},"titulos":{"na-igreja":"Inclusão na igreja","na-familia":"Inclusão na família","na-escola":"Inclusão na escola","no-trabalho":"Inclusão no trabalho"},"ck":{"titulo":"Sua igreja está no caminho da inclusão?","texto":"Faça o checklist interativo em poucos minutos e descubra os próximos passos. Nada do que você marcar é guardado.","href":"/checklist/","botao":"Fazer o checklist"}},"glossario":{"titulo":"Glossário","resumo":"Termos técnicos explicados de forma simples, com exemplos práticos.","rotBusca":"Buscar no glossário","dica":"Digite um termo...","rotFiltro":"Filtrar por categoria","todosT":"Todos","palavra":"termos","vazioT":"Nenhum termo encontrado.","vazioX":"Tente outra palavra ou limpe a busca para ver todos os termos.","limpar":"Limpar busca"},"materiais":{"titulo":"Materiais para baixar","resumo":"Recursos gratuitos para imprimir e usar em casa, na igreja e na escola.","princ":"Recursos gratuitos para imprimir e usar. Pode compartilhar à vontade.","nota":"Os materiais abrem em uma nova aba. Para imprimir, use a opção de impressão do navegador ou do leitor de PDF.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rot":["Para que serve","Como usar"],"dts":["Para quem","Formato"],"baixar":"Baixar PDF","cats":[{"id":"pais","nome":"Pais e cuidadores","icone":"casa"},{"id":"professores","nome":"Professores e voluntários","icone":"livro"},{"id":"igreja","nome":"Igreja e líderes","icone":"cruz"}],"todosM":"Todos os materiais","rotAbas":"Materiais por público","publicos":{"rotina-visual":["pais","professores"],"quadro-primeiro-depois":["pais","professores"],"termometro-das-emocoes":["pais","professores"],"prancha-comunicacao":["pais","professores","igreja"],"cartao-como-me-ajudar":["pais"],"conheca-o-aluno":["pais","professores"],"ficha-de-acolhimento":["pais","professores","igreja"],"guia-voluntarios-ministerio-infantil":["professores","igreja"],"checklist-sala-inclusiva":["professores"],"kids/plano-aula-um-lugar-a-mesa":["professores","igreja"],"kids/trilha-4-semanas-inclusao":["professores","igreja"],"checklist-igreja-inclusiva":["igreja"],"roteiro-visual-do-culto":["igreja","pais"],"cartoes-comunicacao-culto":["igreja","pais"],"placas-inclusao":["igreja","professores"],"cartaz-como-falar":["igreja","professores"],"kids/colorir-arca-de-noe":["kids"],"kids/livrinho-b01":["kids"],"kids/labirinto-ovelha-perdida":["kids"],"kids/caca-palavras-historias-da-biblia":["kids"],"kids/livrinho-b02":["kids"],"kids/livrinho-b03":["kids"],"kids/livrinho-b04":["kids"],"kids/livrinho-b05":["kids"],"kids/livrinho-b06":["kids"],"kids/livrinho-b07":["kids"],"kids/livrinho-b08":["kids"],"kids/livrinho-b09":["kids"],"kids/livrinho-b10":["kids"],"kids/livrinho-b11":["kids"],"kids/livrinho-b12":["kids"],"kids/livrinho-b13":["kids"],"kids/livrinho-b14":["kids"],"kids/livrinho-b15":["kids"],"kids/livrinho-b16":["kids"],"kids/livrinho-b17":["kids"],"kids/livrinho-b18":["kids"],"kids/livrinho-b19":["kids"],"kids/livrinho-b20":["kids"],"kids/livrinho-b21":["kids"],"kids/livrinho-b22":["kids"],"kids/livrinho-b23":["kids"],"kids/livrinho-b24":["kids"],"kids/livrinho-b25":["kids"],"kids/colorir-ovelha-perdida":["kids"],"kids/colorir-paes-e-peixes":["kids"],"kids/colorir-luz-do-mundo":["kids"],"kids/colorir-tunica-de-jose":["kids"],"kids/colorir-rute-no-campo":["kids"],"kids/colorir-daniel-e-os-leoes":["kids"],"kids/colorir-barco-no-lago":["kids"],"kids/colorir-estrela-de-belem":["kids"],"kids/ordene-a-historia-de-noe":["kids"],"kids/quem-e-meu-proximo":["kids"],"kids/ligue-os-pontos-estrela":["kids"],"kids/labirinto-rute-e-noemi":["kids"],"kids/caca-palavras-daniel-e-jose":["kids"],"kids/termometro-da-calma":["kids"],"kids/rotina-visual-kids":["kids"],"kids/massinha-ovelhinha":["kids"]}},"palestras":{"titulo":"Palestras","resumo":"Palestras sobre inclusão, 100% voluntárias, para escolas, igrejas, empresas e grupos.","h2":["Objetivo","Para quem","Como funciona","Quem apresenta","Temas das palestras","Onde já estivemos","Solicite uma palestra"],"bSol":"Solicitar uma palestra","bTemas":"Conhecer os temas","dts":["Para quem","Temas"],"pedir":"Pedir esta palestra","instaTexto":"Instagram de Pedro","ponte":[{"titulo":"Procurando pregações?","texto":"As mensagens bíblicas para crianças, adolescentes e jovens estão na página Ministrações.","href":"/ministracoes/","botao":"Ver ministrações"}],"responsavel":"Pedro Henrique Crispim"},"simbolos":{"titulo":"Símbolos e cores","resumo":"O que significam os símbolos e as cores da inclusão, de onde vieram e como usar com respeito.","princ":"Símbolos ajudam a identificar, conscientizar e acolher. Conhecer o significado de cada um é um jeito simples de praticar a inclusão.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rotNav":"Grupos de símbolos","saiba":["Saiba mais"],"dts":["História","No dia a dia","Atenção"],"ponte":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}],"desenhos":{"acesso":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2448B8\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003ccircle cx=\"34\" cy=\"12\" r=\"5\" fill=\"#fff\"/\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M33 20L31 37H44L48 51\"/\u003e\u003cpath d=\"M31 27H42\"/\u003e\u003cpath d=\"M23 31A13 13 0 1 0 44 45\"/\u003e\u003c/g\u003e\u003c/g\u003e","girassol":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2E9A6B\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(0 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(30 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(60 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(90 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(120 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(150 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(180 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(210 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(240 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(270 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(300 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(330 32 32)\"/\u003e\u003ccircle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#6B3E1F\"/\u003e\u003ccircle cx=\"29\" cy=\"30\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003ccircle cx=\"35\" cy=\"31\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003ccircle cx=\"31\" cy=\"36\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003c/g\u003e","quebra-cabeca":"\u003cg transform=\"translate(5 17.5) scale(0.84)\"\u003e\u003cpath fill=\"#2448B8\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e","fita-quebra-cabeca":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"10\" y1=\"0\" x2=\"54\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\"0\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".25\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".25\" stop-color=\"var(--amarelo)\"/\u003e\u003cstop offset=\".5\" stop-color=\"var(--amarelo)\"/\u003e\u003cstop offset=\".5\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".75\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".75\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\"1\" stop-color=\"#2E9A6B\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cg fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","infinito":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"9\" y1=\"0\" x2=\"55\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\"0\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".2\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".2\" stop-color=\"#FFC83D\"/\u003e\u003cstop offset=\".4\" stop-color=\"#FFC83D\"/\u003e\u003cstop offset=\".4\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\".6\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\".6\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".8\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".8\" stop-color=\"#8E44AD\"/\u003e\u003cstop offset=\"1\" stop-color=\"#8E44AD\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cpath d=\"M12 32C12 21 25 21 32 32C39 43 52 43 52 32C52 21 39 21 32 32C25 43 12 43 12 32Z\" fill=\"none\" stroke=\"#121633\" stroke-width=\"10.5\" stroke-linejoin=\"round\"/\u003e\u003cpath d=\"M12 32C12 21 25 21 32 32C39 43 52 43 52 32C52 21 39 21 32 32C25 43 12 43 12 32Z\" fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"6.5\" stroke-linejoin=\"round\"/\u003e","laco-down":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"18\" y1=\"0\" x2=\"46\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\".5\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".5\" stop-color=\"var(--amarelo)\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cg fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","meias":"\u003cg\u003e\u003cpath d=\"M14 8H25V36C25 44 20 48 14 48H8C3 48 3 40 8 40H14Z\" fill=\"var(--amarelo)\"/\u003e\u003crect x=\"14\" y=\"14\" width=\"11\" height=\"4\" fill=\"#E04A3F\"/\u003e\u003crect x=\"14\" y=\"24\" width=\"11\" height=\"4\" fill=\"#E04A3F\"/\u003e\u003c/g\u003e\u003cg transform=\"translate(26 6)\"\u003e\u003cpath d=\"M14 8H25V36C25 44 20 48 14 48H8C3 48 3 40 8 40H14Z\" fill=\"#2448B8\"/\u003e\u003ccircle cx=\"18\" cy=\"16\" r=\"2\" fill=\"#fff\"/\u003e\u003ccircle cx=\"21\" cy=\"25\" r=\"2\" fill=\"#fff\"/\u003e\u003ccircle cx=\"17\" cy=\"33\" r=\"2\" fill=\"#fff\"/\u003e\u003c/g\u003e","surdez":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2448B8\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M42 22C42 14 36 9 29 9C21 9 17 15 17 22C17 29 22 31 24 36C26 41 23 46 28 49C32 51 36 48 36 44\"/\u003e\u003cpath d=\"M26 23C26 18 33 17 34 22C35 27 29 28 29 32\"/\u003e\u003cpath d=\"M12 54L52 12\"/\u003e\u003c/g\u003e\u003c/g\u003e","libras":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#0F1B4C\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cpath d=\"M22 50V30C22 27 26 27 26 30V20C26 17 30 17 30 20V18C30 15 34 15 34 18V20C34 17 38 17 38 20V35L41 31C43 28 47 30 45 34L38 46C36 50 33 52 29 52H24C23 52 22 51 22 50Z\" fill=\"#fff\"/\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\"\u003e\u003cpath d=\"M13 18C9 23 9 31 13 36\"/\u003e\u003cpath d=\"M51 16C55 21 55 29 51 34\"/\u003e\u003c/g\u003e\u003c/g\u003e","bengala":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#121633\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\"\u003e\u003cpath d=\"M20 12C17 6 10 7 10 13\" stroke=\"#fff\"/\u003e\u003cpath d=\"M20 12L39 47\" stroke=\"#fff\"/\u003e\u003cpath d=\"M39 47L43 55\" stroke=\"#E04A3F\"/\u003e\u003c/g\u003e\u003c/g\u003e","pata":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#FFC83D\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"#121633\"\u003e\u003cellipse cx=\"32\" cy=\"40\" rx=\"12\" ry=\"10\"/\u003e\u003ccircle cx=\"18\" cy=\"27\" r=\"5.5\"/\u003e\u003ccircle cx=\"27\" cy=\"18\" r=\"5.5\"/\u003e\u003ccircle cx=\"37\" cy=\"18\" r=\"5.5\"/\u003e\u003ccircle cx=\"46\" cy=\"27\" r=\"5.5\"/\u003e\u003c/g\u003e\u003c/g\u003e","laco-azul":"\u003cg fill=\"none\" stroke=\"#2448B8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","laco-verde":"\u003cg fill=\"none\" stroke=\"#2E9A6B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","laco-azul-escuro":"\u003cg fill=\"none\" stroke=\"#1B2A6B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e"},"legendaTdah":"laço laranja"},"calendario":{"titulo":"Calendário da inclusão","resumo":"As datas mais importantes do ano. Toque em uma data para saber o que ela significa.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rotMes":"Escolher mês","setas":["mês anterior","próximo mês"],"tLista":"Datas deste mês","tAno":"Ver todas as datas do ano em lista","tStories":"Imagem para stories","nota":"Dica: o calendário também é um ótimo planejamento de conteúdos e ações para o ano todo.","tComo":"Como participar:","tRef":"Referência:","MESES":["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"],"SEMANA":["D","S","T","Q","Q","S","S"],"SEMANA_LONGA":["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"],"SEM":"Nenhuma data cadastrada neste mês.","TODO":"Todo o mês de "},"inicio":{"topo":"\u003cdiv class=\"container topo__barra\"\u003e\n    \u003ca class=\"marca\" href=\"#/inicio\" aria-label=\"Projeto Luz da Inclusão, página inicial\"\u003e\n      \u003cspan class=\"selo\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"44 40 152 222\"\u003e\u003cpath class=\"lamp-vidro\" d=\"M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z\"/\u003e\u003cg transform=\"translate(84.34 98.86) scale(1.1)\"\u003e\u003cpath class=\"lamp-peca\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e\u003crect class=\"lamp-base\" x=\"84\" y=\"212\" width=\"72\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base\" x=\"90\" y=\"230\" width=\"60\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base\" x=\"104\" y=\"248\" width=\"32\" height=\"10\" rx=\"5\"/\u003e\u003c/svg\u003e\u003c/span\u003e\n      \u003cspan class=\"marca__texto\"\u003e\u003cspan class=\"marca__pre\"\u003eProjeto\u003c/span\u003e \u003cspan class=\"marca__nome\"\u003eLuz da Inclusão\u003c/span\u003e\u003c/span\u003e\n    \u003c/a\u003e\n    \u003cnav class=\"topo__nav\" aria-label=\"Principal\"\u003e\u003cul\u003e\n      \u003cli\u003e\u003ca href=\"#/inicio\" aria-current=\"page\"\u003eInício\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/entenda\"\u003eEntenda\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/na-pratica\"\u003eInclusão na prática\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/fe-e-inclusao\"\u003eFé e inclusão\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/palestras\"\u003ePalestras\u003c/a\u003e\u003c/li\u003e\n    \u003c/ul\u003e\u003c/nav\u003e\n    \u003cdiv class=\"topo__acoes\"\u003e\n      \u003ca class=\"btn-pergunte so-pc\" href=\"#/pergunte\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003ePergunte à Luz\u003c/a\u003e\n      \u003ca class=\"btn-ico btn-ico--luz\" href=\"#/pergunte\" aria-label=\"Pergunte à Luz, a assistente do portal\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003e\u003c/a\u003e\n      \u003cbutton class=\"btn-ico\" type=\"button\" aria-label=\"Buscar no portal\" data-buscar\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"/\u003e\u003cpath d=\"M20 20l-4-4\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-ico so-pc\" type=\"button\" aria-label=\"Acessibilidade\" data-a11y\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"12\" cy=\"4.5\" r=\"1.6\"/\u003e\u003cpath d=\"M5 8.5l7 1.8 7-1.8M12 10.3V15M9 21l3-6 3 6\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-ico btn-menu-cel\" type=\"button\" data-tudo aria-label=\"Tudo: ver todas as páginas e Acessibilidade\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-tudo\" type=\"button\" data-tudo\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e\u003c/svg\u003eTudo\u003cspan class=\"sr-only\"\u003e: ver todas as páginas\u003c/span\u003e\u003c/button\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e","main":"\u003csection class=\"hero\" aria-labelledby=\"hero-titulo\"\u003e\n    \u003cdiv class=\"container hero__grade\"\u003e\n      \u003cdiv class=\"hero__conteudo\"\u003e\n        \u003ch1 id=\"hero-titulo\" class=\"hero__titulo\"\u003eUm projeto que nasceu do propósito de \u003cspan class=\"grifo\"\u003eamar, acolher e&nbsp;incluir.\u003c/span\u003e\u003c/h1\u003e\n        \u003cp class=\"hero__texto\"\u003eInformação e acolhimento sobre inclusão, neurodiversidade e&nbsp;deficiência\u003cspan class=\"fe-cel\"\u003e, com a&nbsp;fé&nbsp;cristã como&nbsp;base\u003c/span\u003e.\u003c/p\u003e\n        \u003cdiv class=\"hero__acoes\"\u003e\n          \u003ca class=\"botao botao--luz\" href=\"#/projeto\"\u003eConheça o projeto\u003c/a\u003e\n          \u003ca class=\"link-seta\" href=\"#/entenda\"\u003eEntenda a inclusão\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M5 12h14M13 6l6 6-6 6\"/\u003e\u003c/svg\u003e\u003c/a\u003e\n        \u003c/div\u003e\n      \u003c/div\u003e\n\n      \u003cdiv class=\"noite hero__arte\"\u003e\n        \u003cdiv class=\"noite__cartao\"\u003e\n          \u003csvg viewBox=\"0 0 240 270\" aria-hidden=\"true\" class=\"noite__ondas\"\u003e\u003ccircle class=\"onda-3\" cx=\"120\" cy=\"118\" r=\"262\"/\u003e\u003ccircle class=\"onda-2\" cx=\"120\" cy=\"118\" r=\"200\"/\u003e\u003ccircle class=\"onda-1\" cx=\"120\" cy=\"118\" r=\"146\"/\u003e\u003c/svg\u003e\n          \u003csvg viewBox=\"0 0 240 270\" aria-hidden=\"true\" class=\"noite__lamp\"\u003e\n            \u003cdefs\u003e\u003cradialGradient id=\"brilho\" cx=\"50%\" cy=\"50%\" r=\"50%\"\u003e\u003cstop offset=\"0%\" class=\"lamp-stop1\"/\u003e\u003cstop offset=\"100%\" class=\"lamp-stop2\"/\u003e\u003c/radialGradient\u003e\u003c/defs\u003e\n            \u003ccircle class=\"lamp-brilho\" cx=\"120\" cy=\"118\" r=\"118\" fill=\"url(#brilho)\"/\u003e\n            \u003cg class=\"lamp-raios\"\u003e\n              \u003cline x1=\"32\" y1=\"118\" x2=\"14\" y2=\"118\" pathLength=\"1\"/\u003e\u003cline x1=\"43.8\" y1=\"74\" x2=\"28.2\" y2=\"65\" pathLength=\"1\"/\u003e\u003cline x1=\"76\" y1=\"41.8\" x2=\"67\" y2=\"26.2\" pathLength=\"1\"/\u003e\u003cline x1=\"120\" y1=\"30\" x2=\"120\" y2=\"12\" pathLength=\"1\"/\u003e\u003cline x1=\"164\" y1=\"41.8\" x2=\"173\" y2=\"26.2\" pathLength=\"1\"/\u003e\u003cline x1=\"196.2\" y1=\"74\" x2=\"211.8\" y2=\"65\" pathLength=\"1\"/\u003e\u003cline x1=\"208\" y1=\"118\" x2=\"226\" y2=\"118\" pathLength=\"1\"/\u003e\n            \u003c/g\u003e\n            \u003cpath class=\"lamp-vidro\" d=\"M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z\"/\u003e\n            \u003cg transform=\"translate(84.34 98.86) scale(1.1)\"\u003e\u003cpath class=\"lamp-peca\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e\n            \u003crect class=\"lamp-base\" x=\"84\" y=\"212\" width=\"72\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base lamp-base--2\" x=\"90\" y=\"230\" width=\"60\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base lamp-base--3\" x=\"104\" y=\"248\" width=\"32\" height=\"10\" rx=\"5\"/\u003e\n          \u003c/svg\u003e\n        \u003c/div\u003e\n        \u003cdiv class=\"noite__faixa\" aria-hidden=\"true\"\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003c/div\u003e\n        \u003cdiv class=\"selo-f selo-f--fe\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M12 3v18M6.5 8.5h11\"/\u003e\u003c/svg\u003e\u003c/span\u003eFé cristã como base\u003c/div\u003e\n        \u003cdiv class=\"balao\"\u003e\n          \u003cdiv class=\"balao__quem\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003e\u003c/span\u003ePergunte à Luz\u003cspan class=\"sr-only\"\u003e, por exemplo:\u003c/span\u003e\u003c/div\u003e\n          \u003cp class=\"balao__frase\"\u003eComo acolher uma criança autista no culto?\u003c/p\u003e\n        \u003c/div\u003e\n      \u003c/div\u003e\n    \u003c/div\u003e\n  \u003c/section\u003e\n\n  \u003csection class=\"pilares\" aria-labelledby=\"pilares-titulo\"\u003e\n    \u003csvg viewBox=\"0 0 1440 80\" preserveAspectRatio=\"none\" class=\"onda\" aria-hidden=\"true\"\u003e\u003cpath d=\"M0 48C240 80 480 80 720 56S1200 8 1440 32V80H0Z\"/\u003e\u003c/svg\u003e\n    \u003cdiv class=\"container\"\u003e\n      \u003ch2 id=\"pilares-titulo\" class=\"titulo-secao\"\u003eInformar, conscientizar, acolher e servir\u003c/h2\u003e\n      \u003cul role=\"list\"\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14\"/\u003e\u003cpath d=\"M8 7h8\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eInformar\u003c/h3\u003e\u003cp\u003eConteúdo claro e responsável para quem quer entender inclusão, neurodiversidade e deficiência.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z\"/\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eConscientizar\u003c/h3\u003e\u003cp\u003eCombater preconceitos com informação e respeito às diferenças.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M12 20s-7-4.4-9.2-8.6C1.2 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.4 3.7 3.8 6.9C19 15.6 12 20 12 20z\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eAcolher\u003c/h3\u003e\u003cp\u003eTornar igrejas, escolas e outros ambientes lugares onde cada pessoa e cada família se sintam recebidas.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\"/\u003e\u003cpath d=\"M2 21v-1.5A4.5 4.5 0 0 1 6.5 15h5a4.5 4.5 0 0 1 4.5 4.5V21\"/\u003e\u003cpath d=\"M16 3.3a4 4 0 0 1 0 7.4M22 21v-1.5a4.5 4.5 0 0 0-3-4.2\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eServir\u003c/h3\u003e\u003cp\u003eTransformar amor em atitude, com ações que alcançam pessoas de verdade.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n      \u003c/ul\u003e\n    \u003c/div\u003e\n  \u003c/section\u003e","titulo":"Um projeto que nasceu do propósito de amar, acolher e incluir.","resumo":"Informação e acolhimento sobre inclusão, neurodiversidade e deficiência, com a fé cristã como base."},"caixinhas":{"icones":{"infinity":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\" /\u003e\u003c/g\u003e","zap":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\" /\u003e\u003c/g\u003e","brain":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12 18V5\" /\u003e \u003cpath d=\"M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4\" /\u003e \u003cpath d=\"M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294\" /\u003e \u003cpath d=\"M17.996 5.125a4 4 0 0 1 2.526 5.77\" /\u003e \u003cpath d=\"M18 18a4 4 0 0 0 2-7.465\" /\u003e \u003cpath d=\"M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517\" /\u003e \u003cpath d=\"M6 18a4 4 0 0 1-2-7.465\" /\u003e \u003cpath d=\"M6.004 5.125a4 4 0 0 0-2.526 5.77\" /\u003e\u003c/g\u003e","audio-lines":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2 10v3\" /\u003e \u003cpath d=\"M6 6v11\" /\u003e \u003cpath d=\"M10 3v18\" /\u003e \u003cpath d=\"M14 8v7\" /\u003e \u003cpath d=\"M18 5v13\" /\u003e \u003cpath d=\"M22 10v3\" /\u003e\u003c/g\u003e","book-a":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\" /\u003e \u003cpath d=\"m8 13 4-7 4 7\" /\u003e \u003cpath d=\"M9.1 11h5.7\" /\u003e\u003c/g\u003e","telescope":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z\" /\u003e \u003ccircle cx=\"12\" cy=\"13\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44\" /\u003e \u003cpath d=\"m13.56 11.747 4.332-.924\" /\u003e \u003cpath d=\"m16 21-3.105-6.21\" /\u003e \u003cpath d=\"M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z\" /\u003e \u003cpath d=\"m6.158 8.633 1.114 4.456\" /\u003e \u003cpath d=\"m8 21 3.105-6.21\" /\u003e \u003ccircle cx=\"12\" cy=\"13\" r=\"2\" /\u003e\u003c/g\u003e","dna":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m10 16 1.5 1.5\" /\u003e \u003cpath d=\"m14 8-1.5-1.5\" /\u003e \u003cpath d=\"M15 2c-1.798 1.998-2.518 3.995-2.807 5.993\" /\u003e \u003cpath d=\"m16.5 10.5 1 1\" /\u003e \u003cpath d=\"m17 6-2.891-2.891\" /\u003e \u003cpath d=\"M2 15c6.667-6 13.333 0 20-6\" /\u003e \u003cpath d=\"m20 9 .891.891\" /\u003e \u003cpath d=\"M3.109 14.109 4 15\" /\u003e \u003cpath d=\"m6.5 12.5 1 1\" /\u003e \u003cpath d=\"m7 18 2.891 2.891\" /\u003e \u003cpath d=\"M9 22c1.798-1.998 2.518-3.995 2.807-5.993\" /\u003e\u003c/g\u003e","blocks":"\u003cg class=\"cx-du\"\u003e\u003crect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2\" /\u003e \u003crect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\" /\u003e\u003c/g\u003e","accessibility":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"16\" cy=\"4\" r=\"1\" fill=\"currentColor\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M13.76 17.5a5 5 0 0 0-6.88-6\" /\u003e \u003cpath d=\"M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13\" /\u003e \u003cpath d=\"M4.24 14.5a5 5 0 0 0 6.88 6\" /\u003e \u003cpath d=\"m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5\" /\u003e \u003ccircle cx=\"16\" cy=\"4\" r=\"1\" fill=\"currentColor\" /\u003e\u003c/g\u003e","eye":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e \u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e \u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e\u003c/g\u003e","ear":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0\" /\u003e \u003cpath d=\"M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4\" /\u003e\u003c/g\u003e","footprints":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\" /\u003e \u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\" /\u003e \u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\" /\u003e \u003cpath d=\"M16 17h4\" /\u003e \u003cpath d=\"M4 13h4\" /\u003e\u003c/g\u003e","door-open":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M14 12h.01\" /\u003e \u003cpath d=\"M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 21H2\" /\u003e \u003cpath d=\"M10 3H7a2 2 0 0 0-2 2v16\" /\u003e \u003cpath d=\"M14 12h.01\" /\u003e \u003cpath d=\"M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z\" /\u003e \u003cpath d=\"M22 21h-3\" /\u003e\u003c/g\u003e","scale":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12 3v18\" /\u003e \u003cpath d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\" /\u003e \u003cpath d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\" /\u003e \u003cpath d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\" /\u003e \u003cpath d=\"M7 21h10\" /\u003e\u003c/g\u003e","messages-square":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z\" /\u003e \u003cpath d=\"M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1\" /\u003e\u003c/g\u003e","layers":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\" /\u003e \u003cpath d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\" /\u003e \u003cpath d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\" /\u003e\u003c/g\u003e","landmark":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 18v-7\" /\u003e \u003cpath d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\" /\u003e \u003cpath d=\"M14 18v-7\" /\u003e \u003cpath d=\"M18 18v-7\" /\u003e \u003cpath d=\"M3 22h18\" /\u003e \u003cpath d=\"M6 18v-7\" /\u003e\u003c/g\u003e","church":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 9h4\" /\u003e \u003cpath d=\"M12 7v5\" /\u003e \u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\" /\u003e \u003cpath d=\"m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9\" /\u003e \u003cpath d=\"M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14\" /\u003e\u003c/g\u003e","shapes":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z\" /\u003e \u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\" /\u003e \u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z\" /\u003e \u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\" /\u003e \u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\" /\u003e\u003c/g\u003e","music":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"18\" cy=\"16\" r=\"3\" /\u003e \u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19\" /\u003e \u003ccircle cx=\"18\" cy=\"16\" r=\"3\" /\u003e \u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003c/g\u003e","hand-heart":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\" /\u003e \u003cpath d=\"m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95\" /\u003e \u003cpath d=\"m2 15 6 6\" /\u003e \u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91\" /\u003e\u003c/g\u003e","stethoscope":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 2v2\" /\u003e \u003cpath d=\"M5 2v2\" /\u003e \u003cpath d=\"M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1\" /\u003e \u003cpath d=\"M8 15a6 6 0 0 0 12 0v-3\" /\u003e \u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e\u003c/g\u003e","users":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /\u003e \u003cpath d=\"M16 3.128a4 4 0 0 1 0 7.744\" /\u003e \u003cpath d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /\u003e \u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e","coffee":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 2v2\" /\u003e \u003cpath d=\"M14 2v2\" /\u003e \u003cpath d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\" /\u003e \u003cpath d=\"M6 2v2\" /\u003e\u003c/g\u003e","message-circle-question":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\" /\u003e \u003cpath d=\"M12 17h.01\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\" /\u003e \u003cpath d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\" /\u003e \u003cpath d=\"M12 17h.01\" /\u003e\u003c/g\u003e","school":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"12\" cy=\"9\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\" /\u003e \u003cpath d=\"M18 4.933V21\" /\u003e \u003cpath d=\"m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6\" /\u003e \u003cpath d=\"m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11\" /\u003e \u003cpath d=\"M6 4.933V21\" /\u003e \u003ccircle cx=\"12\" cy=\"9\" r=\"2\" /\u003e\u003c/g\u003e","handshake":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m11 17 2 2a1 1 0 1 0 3-3\" /\u003e \u003cpath d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\" /\u003e \u003cpath d=\"m21 3 1 11h-2\" /\u003e \u003cpath d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\" /\u003e \u003cpath d=\"M3 4h8\" /\u003e\u003c/g\u003e","user-plus":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /\u003e \u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e \u003cline x1=\"19\" x2=\"19\" y1=\"8\" y2=\"14\" /\u003e \u003cline x1=\"22\" x2=\"16\" y1=\"11\" y2=\"11\" /\u003e\u003c/g\u003e","briefcase":"\u003cg class=\"cx-du\"\u003e\u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\" /\u003e \u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\" /\u003e\u003c/g\u003e","headphones":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" /\u003e\u003c/g\u003e","volume-x":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z\" /\u003e \u003cpath d=\"m16.5 14.5 5-5\" /\u003e \u003cpath d=\"m16.5 9.5 5 5\" /\u003e\u003c/g\u003e","message-square-x":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" /\u003e \u003cpath d=\"m14.5 8.5-5 5\" /\u003e \u003cpath d=\"m9.5 8.5 5 5\" /\u003e\u003c/g\u003e","bus":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"7\" cy=\"18\" r=\"2\" /\u003e \u003ccircle cx=\"16\" cy=\"18\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M8 6v6\" /\u003e \u003cpath d=\"M15 6v6\" /\u003e \u003cpath d=\"M2 12h19.6\" /\u003e \u003cpath d=\"M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3\" /\u003e \u003ccircle cx=\"7\" cy=\"18\" r=\"2\" /\u003e \u003cpath d=\"M9 18h5\" /\u003e \u003ccircle cx=\"16\" cy=\"18\" r=\"2\" /\u003e\u003c/g\u003e","hand":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2\" /\u003e \u003cpath d=\"M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2\" /\u003e \u003cpath d=\"M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8\" /\u003e \u003cpath d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\" /\u003e\u003c/g\u003e","calendar-heart":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125\" /\u003e \u003cpath d=\"M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z\" /\u003e \u003cpath d=\"M16 2v3\" /\u003e \u003cpath d=\"M3 9h18\" /\u003e \u003cpath d=\"M8 2v3\" /\u003e\u003c/g\u003e","users-round":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"10\" cy=\"8\" r=\"5\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M18 21a8 8 0 0 0-16 0\" /\u003e \u003ccircle cx=\"10\" cy=\"8\" r=\"5\" /\u003e \u003cpath d=\"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3\" /\u003e\u003c/g\u003e","sprout":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3\" /\u003e \u003cpath d=\"M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\" /\u003e \u003cpath d=\"M5 21h14\" /\u003e\u003c/g\u003e"},"conteudo":{"entenda/tea":"infinity","entenda/tdah":"zap","entenda/neurodiversidade":"brain","entenda/tpac":"audio-lines","entenda/dislexia":"book-a","entenda/altas-habilidades":"telescope","entenda/sindrome-de-down":"dna","entenda/deficiencia-intelectual":"blocks","entenda/deficiencia-fisica":"accessibility","entenda/deficiencia-visual":"eye","entenda/deficiencia-auditiva":"ear","entenda/paralisia-cerebral":"footprints","entenda/inclusao-e-acessibilidade":"door-open","entenda/capacitismo":"scale","entenda/comunicacao-alternativa":"messages-square","entenda/comorbidade":"layers","entenda/leis-da-inclusao":"landmark","na-pratica/igreja-inclusiva":"church","na-pratica/ministerio-infantil-inclusivo":"shapes","na-pratica/culto-para-todos":"music","na-pratica/apoiar-familias-atipicas":"hand-heart","na-pratica/recebi-um-diagnostico":"stethoscope","na-pratica/conversar-com-familias":"messages-square","na-pratica/irmaos":"users","na-pratica/cuidar-de-quem-cuida":"coffee","na-pratica/falar-com-criancas":"message-circle-question","na-pratica/olhares-e-comentarios":"eye","na-pratica/escola-inclusiva":"school","na-pratica/direitos-na-escola":"scale","na-pratica/familia-e-escola":"handshake","na-pratica/direitos-no-trabalho":"scale","na-pratica/receber-colega":"user-plus","na-pratica/neurodivergentes-no-trabalho":"briefcase","na-pratica/acolher-crianca-autista":"headphones","na-pratica/sobrecarga-sensorial":"volume-x","na-pratica/ambientes-acessiveis":"accessibility","na-pratica/o-que-evitar-falar":"message-square-x","na-pratica/inclusao-no-cotidiano":"bus","na-pratica/formas-de-comunicacao":"hand"},"categoria":{"Apoio e cuidado":{"ico":"hand-heart","tema":"vermelho"},"Sensorial e comunicação":{"ico":"ear","tema":"azul"},"Campanhas e datas":{"ico":"calendar-heart","tema":"verde"},"Inclusão":{"ico":"users-round","tema":"verde"},"Escola e direitos":{"ico":"school","tema":"amarelo"},"Neurodiversidade":{"ico":"infinity","tema":"violeta"},"Desenvolvimento":{"ico":"sprout","tema":"violeta"},"Deficiência":{"ico":"accessibility","tema":"azul"},"Leis e direitos":{"ico":"scale","tema":"amarelo"}},"secao":{"neurodiversidade":"violeta","sindrome-de-down":"vermelho","deficiencias":"azul","inclusao":"verde","na-igreja":"violeta","na-familia":"verde","na-escola":"amarelo","no-trabalho":"azul","acolher-pessoas":"vermelho"},"figuras":{"na-pratica/escola-inclusiva":{"fig":"cadeira","arquivo":"escola-cadeira.webp","w":394,"h":400},"na-pratica/direitos-na-escola":{"fig":"muletas","arquivo":"escola-muletas.webp","w":263,"h":400},"na-pratica/familia-e-escola":{"fig":"andador","arquivo":"escola-andador.webp","w":535,"h":400}},"semSimbolo":true}};
+
+
+;
+/* Moldes */
+
+
+
+(function (raiz) {
+  'use strict';
+  var FX = raiz.LUZ_FIXOS;
+  if (!FX) return;
+  var ICONES = FX.icones;
+  var ORIGEM = 'https://projetoluzdainclusao.com.br';
+  var CFG = {}; 
+  var IMG = ORIGEM + '/assets/img/'; 
+  
+
+  var FIGURAS = false;
+  var PESSOAS = ['https://www.magnific.com/free-vector/children-with-disability-school-friends_32300299.htm'];
+
+  var esc = function (t) { return String(t === undefined || t === null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+  var ico = function (n, c) { if (!ICONES[n]) throw new Error('icone'); return '<svg viewBox="0 0 24 24" class="ico' + (c ? ' ' + c : '') + '" aria-hidden="true">' + ICONES[n] + '</svg>'; };
+  var luzinha = function (n) { return '<span class="luzinha" aria-hidden="true">' + ico(n) + '</span>'; };
+  var slug = function (t) { return 'sec-' + String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); };
+  var aspas = function (t) { return String(t).replace(/"([^"]+)"/g, '\u201C$1\u201D'); };
+  var fora = '<span class="sr-only"> (abre em nova aba)</span>';
+  var ROTA_OK = /^[a-z0-9-]{1,40}(\/[a-z0-9-]{1,80})?$/;
+  var ARQUIVOS = { 'index.html': 'inicio', 'checklist.html': 'checklist', 'ministracoes.html': 'ministracoes' };
+   
+  function url(u) {
+    u = String(u || '');
+    if (ARQUIVOS[u]) return '#/' + ARQUIVOS[u];
+    if (u === '/kids/') return ORIGEM + '/kids/';
+    if (u === '/') return '#/inicio';
+    if (u.charAt(0) === '/') { var r = u.replace(/^\/+|\/+$/g, ''); if (ROTA_OK.test(r)) return '#/' + r; }
+    
+    if (/^#\/?[A-Za-z0-9_\/-]*$/.test(u) || /^\/(?!\/)[A-Za-z0-9._~\/-]*$/.test(u) || /^(https:\/\/|mailto:)[^\s"'<>]+$/i.test(u)) return esc(u);
+    return '#/inicio';
+  }
+  var maiuscula = function (t) { t = String(t); return t.charAt(0).toUpperCase() + t.slice(1); };
+
+   
+  var VIDRO = '<path class="lamp-vidro" d="M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z"/>';
+  var PECA = '<g transform="translate(84.34 98.86) scale(1.1)"><path class="lamp-peca" d="M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z"/></g>';
+  var BASE = '<rect class="lamp-base" x="84" y="212" width="72" height="12" rx="6"/><rect class="lamp-base lamp-base--2" x="90" y="230" width="60" height="12" rx="6"/><rect class="lamp-base lamp-base--3" x="104" y="248" width="32" height="10" rx="5"/>';
+  var RAIOS = [[32, 118, 14, 118], [43.8, 74, 28.2, 65], [76, 41.8, 67, 26.2], [120, 30, 120, 12], [164, 41.8, 173, 26.2], [196.2, 74, 211.8, 65], [208, 118, 226, 118]].map(function (l) { return '<line x1="' + l[0] + '" y1="' + l[1] + '" x2="' + l[2] + '" y2="' + l[3] + '" pathLength="1"/>'; }).join('');
+  var lampPequena = function () { return '<svg viewBox="44 40 152 222" aria-hidden="true">' + VIDRO + PECA + BASE.replace(/ lamp-base--\d/g, '') + '</svg>'; };
+  var ondas = function (a, b, c) { a = a || 146; b = b || 200; c = c || 262; return '<svg viewBox="0 0 240 270" aria-hidden="true" class="noite__ondas"><circle class="onda-3" data-onda="3" cx="120" cy="118" r="' + c + '"/><circle class="onda-2" data-onda="2" cx="120" cy="118" r="' + b + '"/><circle class="onda-1" data-onda="1" cx="120" cy="118" r="' + a + '"/></svg>'; };
+  var lampada = function (id) { return '<svg viewBox="0 0 240 270" aria-hidden="true" class="noite__lamp"><defs><radialGradient id="' + id + '" cx="50%" cy="50%" r="50%"><stop offset="0%" class="lamp-stop1"/><stop offset="100%" class="lamp-stop2"/></radialGradient></defs><circle class="lamp-brilho" cx="120" cy="118" r="118" fill="url(#' + id + ')"/><g class="lamp-raios">' + RAIOS + '</g>' + VIDRO + PECA + BASE + '</svg>'; };
+  var deco = function (a, b, c) { return '<svg viewBox="0 0 400 400" class="deco" aria-hidden="true"><circle cx="200" cy="200" r="200" fill="' + c + '"/><circle cx="200" cy="200" r="150" fill="' + b + '"/><circle cx="200" cy="200" r="98" fill="' + a + '"/></svg>'; };
+  var DECO_NOITE = deco('#22378A', '#1A2C74', '#142262'), DECO_AZUL = deco('#3B5FD0', '#3155C5', '#2A4EBE');
+  var faixa = '<div class="faixa" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>';
+  var onda = '<svg viewBox="0 0 1440 80" preserveAspectRatio="none" class="onda" aria-hidden="true"><path d="M0 48C240 80 480 80 720 56S1200 8 1440 32V80H0Z"/></svg>';
+  var marca = function (tag, href) { return '<' + tag + ' class="marca"' + (href ? ' href="' + href + '" aria-label="Projeto Luz da Inclusão, página inicial"' : '') + '><span class="selo" aria-hidden="true">' + lampPequena() + '</span><span class="marca__texto"><span class="marca__pre">Projeto</span> <span class="marca__nome">Luz da Inclusão</span></span></' + tag + '>'; };
+  var passarinho = function () { return '<img src="' + IMG + 'passarinho-carta.webp" width="640" height="592" alt="" loading="lazy" decoding="async">'; };
+  var rosto = function () { return IMG + 'pedro-rosto.webp'; };
+
+   
+  var MENU = [['Início', 'index.html', 'inicio'], ['Entenda', '/entenda/', 'entenda'], ['Inclusão na prática', '/na-pratica/', 'pratica'], ['Fé e inclusão', '/fe-e-inclusao/', 'fe'], ['Palestras', '/palestras/', 'palestras']];
+   
+  var luzLigada = function () { return CFG.ASSISTENTE_DISPONIVEL === 'SIM'; };
+  var semPergunte = function (h) { return luzLigada() ? h : String(h).replace(/\s*<a [^>]*href="#\/pergunte"[^>]*>[\s\S]*?<\/a>/g, ''); };
+  function topo(atual) {
+    return '<div class="container topo__barra">\n  ' + marca('a', url('index.html')) + '\n'
+      + '  <nav class="topo__nav" aria-label="Principal"><ul>' + MENU.map(function (m) { return '<li><a href="' + url(m[1]) + '"' + (m[2] === atual ? ' aria-current="true"' : '') + '>' + m[0] + '</a></li>'; }).join('') + '</ul></nav>\n'
+      + '  <div class="topo__acoes">\n'
+      + (luzLigada() ? '    <a class="btn-pergunte so-pc" href="' + url('/pergunte/') + '">' + ico('b-luz') + 'Pergunte à Luz</a>\n'
+      + '    <a class="btn-ico btn-ico--luz" href="' + url('/pergunte/') + '" aria-label="Pergunte à Luz, a assistente do portal">' + ico('b-luz') + '</a>\n' : '')
+      + '    <button class="btn-ico" type="button" aria-label="Buscar no portal" data-buscar>' + ico('b-lupa') + '</button>\n'
+      + '    <button class="btn-ico so-pc" type="button" aria-label="Acessibilidade" data-a11y>' + ico('b-a11y') + '</button>\n'
+      + '    <a class="btn-ico btn-menu-cel" href="#rodape" data-tudo aria-label="Tudo: ver todas as páginas e Acessibilidade">' + ico('b-menu') + '</a>\n'
+      + '    <a class="btn-tudo" href="#rodape" data-tudo>' + ico('b-menu') + 'Tudo<span class="sr-only">: ver todas as páginas e Acessibilidade</span></a>\n'
+      + '  </div>\n</div>';
+  }
+  var TUDO = [
+    ['Aprender', [['Entenda', '/entenda/', 'entenda'], ['Glossário', '/glossario/', 'glossario'], ['Pergunte à Luz', '/pergunte/', 'pergunte'], ['Símbolos e cores', '/simbolos/', 'simbolos'], ['História da inclusão', '/historia/', 'historia']]],
+    ['Inclusão na prática', [['Todos os ambientes', '/na-pratica/', 'pratica'], ['Na igreja', '/na-pratica/na-igreja/', 'pratica-na-igreja'], ['Checklist: minha igreja é acolhedora?', 'checklist.html', 'checklist'], ['Na família', '/na-pratica/na-familia/', 'pratica-na-familia'], ['Na escola', '/na-pratica/na-escola/', 'pratica-na-escola'], ['No trabalho', '/na-pratica/no-trabalho/', 'pratica-no-trabalho']]],
+    ['Fé', [['Fé e inclusão', '/fe-e-inclusao/', 'fe'], ['Ministrações', 'ministracoes.html', 'ministracoes']]],
+    ['Recursos', [['Materiais para baixar', '/materiais/', 'materiais'], ['Calendário da inclusão', '/calendario/', 'calendario']]],
+    ['O projeto', [['Projeto', '/projeto/', 'projeto'], ['Palestras', '/palestras/', 'palestras'], ['Privacidade', '/privacidade/', 'privacidade'], ['Avaliar o portal', '#avaliar']]],
+    ['Para as crianças', [['Portal Kids', '/kids/', '', true]]]
+  ];
+  function itemTudo(l, aqui) {
+    if (l[1] === '#avaliar') return '<button type="button" data-avaliar>' + l[0] + '</button>';
+    var e = l[2] && l[2] === aqui;
+    return '<a href="' + url(l[1]) + '"' + (e ? ' aria-current="page"' : '') + (l[3] ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + (e ? '<span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span>' : '') + l[0] + (l[3] ? fora : '') + '</a>';
+  }
+   
+  function painelTudo(aqui) {
+    return '<dialog class="tudo" aria-label="Tudo: Acessibilidade e todas as páginas"><div class="tudo__caixa">\n'
+      + '  <div class="tudo__topo">' + marca('div') + '<button class="btn-ico tudo__fechar" type="button" data-fechar aria-label="Fechar">' + ico('l-x') + '</button></div>\n'
+      + '  <button class="tudo__a11y" type="button" data-a11y><span class="luzinha" aria-hidden="true">' + ico('b-a11y') + '</span><span>Acessibilidade</span>' + ico('l-chevron-right') + '</button>\n'
+      + '  <nav class="tudo__nav" aria-label="Todas as páginas">\n'
+      + '    <a class="tudo__inicio" href="' + url('index.html') + '"' + (aqui === 'inicio' ? ' aria-current="page"><span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span>' : '>') + 'Início</a>\n'
+      + '    <div class="tudo__grupos">' + TUDO.map(function (g, i) { return '<section class="tudo__grupo" aria-labelledby="tudo-' + i + '"><h2 id="tudo-' + i + '">' + g[0] + '</h2><ul role="list">' + g[1].filter(function (l) { return l[2] !== 'pergunte' || luzLigada(); }).map(function (l) { return '<li>' + itemTudo(l, aqui) + '</li>'; }).join('') + '</ul></section>'; }).join('') + '</div>\n'
+      + '  </nav>\n'
+      + '  <div class="tudo__pe">' + faixa + '<p>Inclusão é enxergar a pessoa antes do diagnóstico.</p><a class="link-seta" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener noreferrer">' + ico('instagram') + 'Acompanhe no Instagram' + fora + '</a></div>\n'
+      + '</div></dialog>';
+  }
+  var COLUNAS = [
+    ['Navegue', [['Início', 'index.html'], ['Entenda', '/entenda/'], ['Inclusão na prática', '/na-pratica/'], ['Fé e inclusão', '/fe-e-inclusao/'], ['Palestras', '/palestras/'], ['Pergunte à Luz', '/pergunte/']]],
+    ['Aprender', [['Glossário', '/glossario/'], ['Símbolos e cores', '/simbolos/'], ['História da inclusão', '/historia/'], ['Calendário da inclusão', '/calendario/']]],
+    ['Recursos', [['Materiais para baixar', '/materiais/'], ['Checklist da igreja', 'checklist.html'], ['Ministrações', 'ministracoes.html'], ['Portal Kids', '/kids/']]],
+    ['O projeto', [['Projeto', '/projeto/'], ['Privacidade', '/privacidade/'], ['Acessibilidade', '#a11y'], ['Avaliar o portal', '#avaliar']]]
+  ];
+  var linkRod = function (l) {
+    if (l[1] === '#a11y') return '<button type="button" data-a11y>' + l[0] + '</button>';
+    if (l[1] === '#avaliar') return '<button type="button" data-avaliar>' + l[0] + '</button>';
+    return '<a href="' + url(l[1]) + '">' + l[0] + '</a>';
+  };
+  var emailDe = function () { return String(CFG.EMAIL || '').trim(); };
+  function rodape() {
+    var EMAIL = emailDe();
+    return faixa + '\n  <div class="container"><div class="rodape__grade">\n'
+      + '    <div>' + marca('div') + '<p class="rodape__lema"><span>Informar para transformar.</span><span>Acolher para incluir.</span><span>Amar para servir.</span></p><a class="rodape__insta" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener noreferrer">' + ico('instagram') + '@projeto<wbr>luzdainclusao' + fora + '</a>' + (EMAIL ? '<a class="rodape__insta" href="mailto:' + esc(EMAIL) + '">' + ico('email') + esc(EMAIL).replace('@', '<wbr>@') + '</a>' : '') + '</div>\n'
+      + '    <nav class="rodape__colunas" aria-label="Rodapé">' + COLUNAS.map(function (c) { return '<div><h2>' + c[0] + '</h2><ul>' + c[1].filter(function (l) { return l[1] !== '/pergunte/' || luzLigada(); }).map(function (l) { return '<li>' + linkRod(l) + '</li>'; }).join('') + '</ul></div>'; }).join('') + '</nav>\n'
+      + '  </div>\n'
+      + '  <div class="rodape__base"><p>Amor precisa virar atitude.</p><p>© 2026 Projeto Luz da Inclusão</p>' + credito() + '</div></div>\n';
+  }
+   
+  var linkFora = function (href, txt) { return '<a href="' + href + '" target="_blank" rel="noopener noreferrer">' + txt + fora + '</a>'; };
+   
+  var creditoPessoas = function () {
+    var up = !PESSOAS.length ? '' : PESSOAS.length === 1 ? linkFora(PESSOAS[0], 'imagens de upklyak no Magnific')
+      : 'imagens de upklyak no Magnific (' + PESSOAS.map(function (u, i) { return linkFora(u, 'conjunto ' + (i + 1)); }).join(', ') + ')';
+    var ia = IA_CANVA ? 'ilustrações feitas com a IA do Canva' : '';
+    return up && ia ? up + ' e ' + ia : up || ia;
+  };
+  function credito() {
+    return '<p class="rodape__credito">Passarinho: ' + linkFora('https://www.magnific.com/free-vector/set-cute-handdrawn-blue-birds-holding-heart-carrying-letter-jogging-taking-photos_29081840.htm', 'imagens de pch.vector no Magnific')
+      + (COM_FIGURA && (PESSOAS.length || IA_CANVA) ? '<span class="ponto"> · </span><span class="junto">Pessoas: ' + creditoPessoas() + '</span>' : '')
+      + '<span class="ponto"> · </span><span class="junto"><span lang="en">Designed by Magnific</span> (' + linkFora('https://www.magnific.com', 'magnific.com') + ')</span></p>';
+  }
+
+   
+  var QUEBRAS = { neurodiversidade: [5], neurodivergente: [5], neurodivergentes: [5], neurodesenvolvimento: [5, 13], 'neuropsicológica': [5],
+    'neuropsicológico': [5], hipersensibilidade: [5, 10], hipossensibilidade: [5, 10], hiperatividade: [8], excepcionalidade: [8],
+    'características': [7], desenvolvimento: [8], potencialidades: [8], anticapacitismo: [4], multifuncionais: [5], previsibilidade: [7],
+    acessibilidade: [6], 'arquitetônicas': [9], 'audiodescrição': [5], autodefensoria: [4], fonoaudiologia: [4], psicopedagogia: [5], relacionamento: [9],
+    relacionamentos: [9], responsabilidade: [8], responsabilidades: [8], necessariamente: [10], 'conscientização': [10], individualizado: [9],
+    comprometimento: [8], temporariamente: [10], interdisciplinar: [5], 'desconfortáveis': [9], 'confraternizações': [11], processamento: [6],
+    acompanhamento: [6], 'discriminação': [8],
+    compartilhar: [6], pergunta: [3], perguntas: [3], capacitismo: [4], 'deficiência': [4], 'deficiências': [4],
+    relacionados: [7], relacionadas: [7],
+    privacidade: [5], preferencialmente: [8, 12], instagram: [5], evangelismo: [6], acolhimento: [6], 'informação': [5],
+    aprendizagem: [7], 'comunicação': [6], especializado: [7], acompanhante: [6], habilidades: [6], oportunidades: [8],
+    surdocegueira: [5],
+    'diferenças': [4], procurando: [5], 'ministrações': [5],
+    reconhecimento: [9], 'reivindicações': [6], internacional: [5], preconceito: [3], preconceitos: [3], visibilidade: [4], necessidades: [5],
+    'instituições': [5], 'paralímpico': [4], 'paralímpicos': [4], brincadeiras: [6], 'participação': [5], planejamento: [7] };
+  
+  var RE_QUEBRA = new RegExp('(^|[^\\p{L}])(' + Object.keys(QUEBRAS).join('|') + ')(?!\\p{L})', 'giu');
+  var quebra = function (w) { var ps = QUEBRAS[w.toLowerCase()], s = '', i = 0; ps.forEach(function (p) { s += w.slice(i, p) + '&shy;'; i = p; }); return s + w.slice(i); };
+  var PEDACOS = /(\x3cscript[\s\S]*?\x3c\/script>|\x3cstyle[\s\S]*?\x3c\/style>|<[^>]+>)|([^<]+)/g;
+  var hifenar = function (h) { return h.replace(PEDACOS, function (m, marcaT, texto) { return texto ? texto.replace(RE_QUEBRA, function (m0, antes, w) { return antes + quebra(w); }) : m; }); };
+  var INGLES = ['self-advocacy', 'meltdown', 'shutdown', 'masking'];
+  var RE_INGLES = new RegExp('(^|[^\\p{L}-])(' + INGLES.join('|') + ')(?![\\p{L}-])', 'giu');
+  var idioma = function (h) { return h.replace(PEDACOS, function (m, marcaT, texto) { return texto ? texto.replace(RE_INGLES, '$1<span lang="en">$2</span>') : m; }); };
+  var palavraLonga = function (t) { return Math.max.apply(null, [0].concat(String(t || '').split(/\s+/).map(function (w) { return w.length; }))) >= 19 ? ' titulo-pag--longa' : ''; };
+  function trilha(itens, atual, longo) {
+    return '<nav class="trilha" aria-label="Você está em"><ol>' + itens.map(function (i) { return '<li><a href="' + url(i[1]) + '">' + i[0] + '</a></li>'; }).join('') + '<li' + (longo ? ' class="sr-only"' : '') + '><span aria-current="page">' + esc(atual) + '</span></li></ol></nav>';
+  }
+  var junto = function (h) { return h.replace(/([^\s<>"“”(]+-(?:l?[ao]s?|n[ao]s?|me|te|se|nos|lhes?)(?![\wÀ-ÿ-]))/g, '<span class="junto">$1</span>'); };
+   
+  var negrito = function (t) {
+    return junto(esc(aspas(t)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'))
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1<span class="sr-only"> (abre em nova aba)</span></a>')
+      .replace(/\[([^\]]+)\]\((mailto:[^)\s]+)\)/g, function (m, txt, href) { return '<a href="' + href + '">' + txt.replace('@', '@<wbr>') + '</a>'; });
+  };
+  var seta = function () { return ico('b-seta'); };
+
+   
+  var TEMA = { 'Necessidades diferentes': 'formas', 'Comunicação': 'conversa', 'Questões sensoriais': 'ouvido', 'Ambiente sensorial': 'ouvido', 'Rotina e previsibilidade': 'l-calendar-days', 'Interação social': 'pessoas', 'Quando procurar profissionais': 'l-stethoscope', 'Quando procurar ajuda profissional': 'l-stethoscope', 'Direitos no Brasil': 'balanca', 'Espaço físico': 'acessivel', 'Na escola': 'escola' };
+  var FACA = /^(Como acolher|Como apoiar|Atitudes que ajudam|Como respeitar)$/, EVITE = /^(O que evitar|O que não fazer|Evite)$/, MITOS = /^Mitos/;
+  var VIDEO = /^(?:https?:\/\/)?(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})\S*(?:\s+\|\s+(.+))?$/;
+  var REF_BIBLIA = new RegExp('(?:[1-3]\\s?)?(?:Gênesis|Êxodo|Levítico|Números|Deuteronômio|Josué|Juízes|Rute|Samuel|Reis|Crônicas|Esdras|Neemias|Ester|Jó|Salmos?|Provérbios|Eclesiastes|Cânticos|Isaías|Jeremias|Lamentações|Ezequiel|Daniel|Oseias|Joel|Amós|Obadias|Jonas|Miqueias|Naum|Habacuque|Sofonias|Ageu|Zacarias|Malaquias|Mateus|Marcos|Lucas|João|Atos|Romanos|Coríntios|Gálatas|Efésios|Filipenses|Colossenses|Tessalonicenses|Timóteo|Tito|Filemom|Hebreus|Tiago|Pedro|Judas|Apocalipse)\\s+\\d{1,3}:\\d{1,3}(?:[-–]\\d{1,3})?');
+  function partes(txt) {
+    var out = [], p = null, lista = null, tab = null;
+    String(txt || '').split('\n').map(function (l) { return l.trim(); }).filter(Boolean).forEach(function (l) {
+      if (l.indexOf('## ') === 0) { p = { titulo: l.slice(3).trim(), nos: [] }; out.push(p); lista = tab = null; return; }
+      if (!p) { p = { titulo: '', nos: [] }; out.push(p); }
+      if (l.charAt(0) === '|') {
+        var c = l.replace(/^\||\|$/g, '').split('|').map(function (s) { return s.trim(); }); lista = null;
+        if (c.every(function (s) { return /^:?-{3,}:?$/.test(s); })) return;
+        if (!tab) { tab = { tipo: 'tabela', cab: c, linhas: [] }; p.nos.push(tab); } else tab.linhas.push(c);
+        return;
+      }
+      tab = null;
+      var num = /^\d+\.\s/.test(l), item = l.indexOf('- ') === 0;
+      if (num || item) { var tipo = num ? 'numerada' : 'lista'; if (!lista || lista.tipo !== tipo) { lista = { tipo: tipo, itens: [] }; p.nos.push(lista); } lista.itens.push(l.replace(/^(\d+\.|-)\s+/, '')); return; }
+      lista = null; var v = l.match(VIDEO);
+      if (l.indexOf('### ') === 0) p.nos.push({ tipo: 'h3', t: l.slice(4) });
+      else if (v) p.nos.push({ tipo: 'video', id: v[1], t: v[2] || '' });
+      else if (l.indexOf('> ') === 0 && REF_BIBLIA.test(l)) p.nos.push({ tipo: 'versiculo', t: l.slice(2), ref: l.match(REF_BIBLIA)[0] });
+      else if (l.indexOf('> ') === 0) p.nos.push({ tipo: 'nota', t: l.slice(2) }); else p.nos.push({ tipo: 'p', t: l });
+    });
+    return out;
+  }
+  var PAR = /^\*\*(.+?)(?::\*\*|\*\*:)\s+([\s\S]+)$/;
+  var refNoNome = function (m) { if (/\([^()]+\)\s*$/.test(m[1])) return m; var r = m[2].match(/^(.*?)\s*(\((?:Decreto|Lei)[^()]+\))\.?\s*$/); return r ? [m[0], m[1] + ' ' + r[2], r[1] + '.'] : m; };
+  var refLei = function (t) { var r = t.match(/^(.+?)\s*(\([^()]+\))$/); return r ? esc(r[1]) + ' <span class="tabela__ref">' + esc(r[2]) + '</span>' : esc(t); };
+   
+  function versiculo(n) {
+    var t = String(n.t || ''), i = t.lastIndexOf(n.ref), cit = (i > 0 ? t.slice(0, i) : t).replace(/[\s(—–-]+$/, '').trim();
+    return '<blockquote class="citacao versiculo"><p>' + negrito(cit) + '</p><footer class="versiculo__ref">' + esc(i > 0 ? t.slice(i).replace(/[)\s]+$/, '') : n.ref) + '</footer></blockquote>';
+  }
+  function no(n, titulo, opc) {
+    if (n.tipo === 'p') return '<p>' + negrito(n.t) + '</p>';
+    if (n.tipo === 'h3') return '<h3>' + negrito(n.t) + '</h3>';
+    if (n.tipo === 'versiculo') return versiculo(n);
+    if (n.tipo === 'nota') return '<div class="nota">' + luzinha('conversa') + '<p>' + negrito(n.t) + '</p></div>';
+    if (n.tipo === 'video') return '<div class="video"><a class="video__abrir" href="https://www.youtube.com/watch?v=' + n.id + '" target="_blank" rel="noopener noreferrer">' + ondas() + '<span class="video__play" aria-hidden="true">' + ico('l-play') + '</span><span class="video__titulo">' + esc(n.t || 'Assistir ao vídeo') + '<small>Abre no YouTube' + fora + '</small></span></a></div>';
+    if (n.tipo === 'tabela') return '<div class="tabela"><table>' + (titulo ? '<caption class="sr-only">' + esc(titulo) + '</caption>' : '') + '<thead><tr>' + n.cab.map(function (c) { return '<th scope="col">' + negrito(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + n.linhas.map(function (r) { return '<tr>' + r.map(function (c, i) { return i ? '<td data-nome="' + esc(n.cab[i]) + '">' + negrito(c) + '</td>' : '<th scope="row">' + negrito(c) + '</th>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+    if (n.tipo === 'numerada') return '<ol>' + n.itens.map(function (i) { return '<li>' + negrito(i) + '</li>'; }).join('') + '</ol>';
+    if (n.itens.every(function (i) { return PAR.test(i); })) {
+      var ms = n.itens.map(function (i) { return i.match(PAR); });
+      if (ms.length > 6) return '<div class="tabela tabela--pares"><table>' + (titulo ? '<caption class="sr-only">' + esc(titulo) + '</caption>' : '') + '<tbody>' + ms.map(refNoNome).map(function (m) { return '<tr><th scope="row">' + refLei(m[1]) + '</th><td>' + negrito(maiuscula(m[2])) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+      if (opc && opc.paresLinhas) return '<ul class="pares pares--linhas" role="list">' + ms.map(function (m) { return '<li><strong>' + esc(aspas(m[1])) + '<span class="sr-only">:</span></strong> <span class="pares__texto">' + negrito(maiuscula(m[2])) + '</span></li>'; }).join('') + '</ul>';
+      return '<ul class="pares" role="list">' + ms.map(function (m) { return '<li><strong>' + esc(m[1]) + '<span class="sr-only">:</span></strong> ' + negrito(maiuscula(m[2])) + '</li>'; }).join('') + '</ul>';
+    }
+    return '<ul class="itens itens--simples" role="list">' + n.itens.map(function (i) { return '<li>' + negrito(i) + '</li>'; }).join('') + '</ul>';
+  }
+  var itens = function (n, icone) { return '<ul class="itens" role="list">' + n.itens.map(function (i) { return '<li><span class="marcador" aria-hidden="true">' + ico(icone) + '</span><span>' + negrito(i) + '</span></li>'; }).join('') + '</ul>'; };
+  var JURIDICO = /orienta[çc][ãa]o jur[íi]dica|advogad|Defensoria/i;
+  var botaoStories = function (dados) { return '<button class="botao botao--contorno" type="button" data-stories="' + esc(JSON.stringify(dados)) + '">' + ico('l-image') + 'Imagem para stories</button>'; };
+  function fazGuia(tea, comGrifo) {
+    var AREA = { entenda: ['Entenda', '/entenda/', 'entenda'], 'na-pratica': ['Inclusão na prática', '/na-pratica/', 'pratica'] }[tea.rota] || ['Entenda', '/entenda/', 'entenda'];
+    var ps = partes(tea.conteudo), usados = {};
+    ps.forEach(function (p) { var b = p.titulo ? slug(p.titulo) : 'sec-comeco', id = b, n = 2; while (usados[id]) id = b + '-' + (n++); usados[id] = true; p.id = id; });
+    var ehLei = ps.some(function (p) { return p.nos.some(function (n) { return n.tipo === 'nota' && JURIDICO.test(n.t); }); });
+    var acao = ps.filter(function (p) { return FACA.test(p.titulo) && p.nos.some(function (n) { return n.tipo === 'lista'; }); })[0];
+    var titulo = comGrifo ? esc(tea.titulo).replace(comGrifo, '<span class="grifo">' + comGrifo + '</span>') : /\s/.test(String(tea.titulo).trim()) ? esc(tea.titulo).replace(/(\S+)$/, '<span class="grifo">$1</span>') : esc(tea.titulo);
+    var corpoGuia = ps.map(function (p) {
+      if (!p.titulo) return '<div id="' + p.id + '" tabindex="-1">' + p.nos.map(function (n) { return no(n, '', tea); }).join('') + '</div>';
+      var id = p.id, h = '<h2 id="' + id + '" tabindex="-1">' + esc(p.titulo) + '</h2>', L = p.nos.filter(function (n) { return n.tipo === 'lista'; })[0];
+      var resto = function (exceto) { return p.nos.filter(function (n) { return n !== exceto; }).map(function (n) { return no(n, p.titulo, tea); }).join(''); };
+      if (FACA.test(p.titulo) && L) return '<section class="faca sobre-noite" data-parte>' + DECO_NOITE + '<div class="faca__topo">' + h + lampPequena() + '</div>' + itens(L, 'certo') + '</section>' + resto(L);
+      if (EVITE.test(p.titulo) && L) return '<section class="evite" data-parte>' + h + itens(L, 'fechar') + '</section>';
+      if (MITOS.test(p.titulo) && L && L.itens.every(function (i) { return /^\*\*Mito: .+?\*\* Verdade: /.test(i); })) return '<section class="mitos-bloco" data-parte>' + h + '<ul class="mitos" role="list">' + L.itens.map(function (i) { var m = i.match(/^\*\*Mito: (.+?)\*\* Verdade: ([\s\S]+)$/); return '<li><p class="mitos__linha"><span class="pilula pilula--mito">Mito<span class="sr-only">:</span></span><span>' + esc(maiuscula(m[1])) + '</span></p><p class="mitos__linha mitos__linha--sim"><span class="pilula pilula--sim">Verdade<span class="sr-only">:</span></span><span>' + esc(maiuscula(m[2])) + '</span></p></li>'; }).join('') + '</ul></section>';
+      if (tea.secoesHtml && tea.secoesHtml[p.titulo]) return h.replace(' tabindex', ' data-parte tabindex') + tea.secoesHtml[p.titulo];
+      if (TEMA[p.titulo]) return '<section class="tema" data-parte><div class="tema__topo">' + luzinha(TEMA[p.titulo]) + h + '</div><div class="tema__corpo">' + p.nos.map(function (n) { return no(n, p.titulo, tea); }).join('') + '</div></section>';
+      return h.replace(' tabindex', ' data-parte tabindex') + p.nos.map(function (n) { return no(n, p.titulo, tea); }).join('');
+    }).join('\n');
+    var sumario = ps.filter(function (p) { return p.titulo; }).map(function (p) { return '<li><a href="#' + p.id + '">' + esc(p.titulo) + '</a></li>'; }).join('');
+    var rotaR = tea.r || (tea.rota + '/' + tea.slug);
+    var msgWhats = encodeURIComponent(tea.titulo + ': ' + tea.resumo + '\n\nLeia no portal do Projeto Luz da Inclusão.\n\n' + ORIGEM + '/?r=' + encodeURIComponent(rotaR));
+    var rel = tea.relacionados || [], termos = tea.termos || [];
+    return {
+      titulo: tea.titulo, resumo: tea.resumo, atual: tea.trilha ? tea.atual : AREA[2], aqui: tea.aqui, comBarra: true,
+      corpo: '<section class="intro intro--guia" aria-labelledby="titulo"><div class="container intro__grade">\n'
+        + '  <div class="intro__conteudo">\n'
+        + '    ' + (tea.trilha ? trilha(tea.trilha, tea.titulo, tea.trilha.length > 1) : trilha([['Início', 'index.html'], [AREA[0], AREA[1]]], tea.titulo, true)) + '\n'
+        + '    <h1 class="titulo-pag' + palavraLonga(tea.titulo) + '" id="titulo">' + titulo + '</h1>\n'
+        + '    <p class="intro__texto pagina-topo__resumo">' + esc(tea.resumo) + '</p>\n'
+        + '    <p class="meta">' + ico('relogio') + '<span>' + esc(tea.leitura) + ' min de leitura' + (tea.categoria ? ' · ' + esc(tea.categoria.nome) : '') + '</span></p>\n'
+        + '    <div class="intro__acoes">' + (acao ? '<a class="botao" href="#' + acao.id + '">Ver ' + esc(acao.titulo.charAt(0).toLowerCase() + acao.titulo.slice(1)) + '</a><a class="link-seta so-largo" href="#' + ps[0].id + '">Ler do começo' + ico('b-seta') + '</a>' : '<a class="botao" href="#' + (ps[0] ? ps[0].id : 'titulo') + '">Começar a ler</a>') + '</div>\n'
+        + '  </div>\n'
+        + '  <div class="noite intro__arte">\n'
+        + '    ' + ((tea.resumoRapido || []).length || tea.papelHtml ? '<div class="noite__cartao noite__cartao--papel">' + ondas() + lampada('brilho') + '\n'
+          + '      <section class="papel" aria-labelledby="rapido"><h2 class="papel__titulo" id="rapido">' + esc(tea.papelTitulo || 'Em 30 segundos') + '</h2>' + (tea.papelHtml || '<ul class="papel__lista" role="list">' + tea.resumoRapido.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>') + '</section>\n'
+          + '    </div>' : '<div class="noite__cartao">' + ondas() + lampada('brilho') + '</div>') + faixa + '\n'
+        + '  </div>\n'
+        + '</div>\n'
+        + '<div class="container"><nav class="sumario-cel-nav" aria-label="Nesta página"><details class="sumario-cel"><summary>Nesta página' + ico('l-chevron-down') + '</summary><ol>' + sumario + '</ol></details></nav></div>\n'
+        + '</section>\n'
+        + '<section class="secao secao--creme">' + onda + '<div class="container leitura__grade">\n'
+        + '  <nav class="sumario-pc" aria-labelledby="nesta"><h2 id="nesta">Nesta página</h2><div class="sumario-pc__lista"><span class="luz-anda" aria-hidden="true">' + ico('b-luz') + '</span><ol>' + sumario + '</ol></div></nav>\n'
+        + '  <article class="texto">\n'
+        + corpoGuia + (tea.depoisDoTexto ? '\n' + tea.depoisDoTexto : '') + '\n'
+        + '    ' + (tea.semLeva ? '' : '<div class="leva">' + passarinho() + '<div><p class="leva__texto">Este conteúdo pode ajudar alguém?</p><div class="leva__acoes"><a class="botao" href="https://wa.me/?text=' + msgWhats + '" target="_blank" rel="noopener noreferrer">' + ico('whats') + 'Compartilhar no WhatsApp' + fora + '</a>' + botaoStories({ etiqueta: AREA[0], titulo: tea.titulo, texto: tea.resumo, nomeArquivo: tea.slug }) + '</div></div></div>') + '\n'
+        + '    ' + (termos.length ? '<aside class="termos" aria-labelledby="termos"><h2 class="rotulo" id="termos">Palavras do glossário neste conteúdo</h2><ul class="termos__lista" role="list">' + termos.map(function (t) { return '<li><a class="chip" href="' + url('/glossario/' + t.id + '/') + '">' + esc(t.termo) + '</a></li>'; }).join('') + '</ul></aside>' : '') + '\n'
+        + '    ' + (tea.semUtil ? '' : '<section class="util" aria-labelledby="util" data-obrigado="Obrigado pela sua resposta!" data-util="' + esc(rotaR) + '"><h2 class="rotulo" id="util">Este conteúdo foi útil?</h2><div class="util__botoes"><button class="botao botao--contorno" type="button" aria-pressed="false">' + ico('l-thumbs-up') + 'Sim</button><button class="botao botao--contorno" type="button" aria-pressed="false">' + ico('l-thumbs-down') + 'Não</button></div><p class="util__status" role="status"></p></section>') + '\n'
+        + '    ' + (ehLei || tea.semAviso ? '' : '<aside class="aviso" aria-label="Aviso importante">' + ico('info') + '<p>Este conteúdo é educativo. Ele não faz diagnóstico, não indica tratamento e não substitui a avaliação de profissionais de saúde. Cada pessoa é única.</p></aside>') + '\n'
+        + '  </article>\n'
+        + '</div></section>\n'
+        + (rel.length || !tea.semPonte ? '<section class="secao secao--branca"' + (rel.length ? ' aria-labelledby="mais"' : '') + '>' + onda + '<div class="container">\n'
+          + '  ' + (rel.length ? '<h2 class="titulo-secao" id="mais">Continue aprendendo</h2>\n'
+            + '  <ul class="leituras" role="list">' + rel.map(function (r) { return '<li><a class="leitura-card" href="' + url('/' + r.rota + '/' + r.slug + '/') + '"><h3>' + esc(r.titulo) + '</h3><p>' + esc(r.resumo) + '</p><span class="leitura-card__pe">' + esc(r.leitura) + ' min de leitura' + ico('b-seta') + '</span></a></li>'; }).join('') + '</ul>' : '') + '\n'
+          + '  ' + (tea.semPonte ? '' : '<aside class="ponte" aria-labelledby="ponte">' + DECO_AZUL + '<div><h2 id="ponte">Entendeu? Agora é hora de agir.</h2><p>Veja atitudes simples para acolher pessoas e famílias na igreja, na escola e no dia a dia.</p></div><a class="botao botao--branco" href="' + url('/na-pratica/') + '">Ver inclusão na prática</a></aside>') + '\n'
+          + '</div></section>' : '')
+    };
+  }
+  var GRIFO = { tea: 'Espectro Autista', 'leis-da-inclusao': 'linguagem simples' };
+  function texto(c) { return fazGuia(c, GRIFO[c.slug] || null); }
+
+   
+  var ICO_MSG = ['l-signpost', 'l-mountain-snow', 'cuidado', 'olho', 'casa', 'l-shield', 'l-route', 'l-apple'];
+  var INSTA = 'https://www.instagram.com/pedro_crispiim';
+  var refs = function (t) { return String(t).replace(/\b([1-3]) (?=[A-ZÀ-Ú])/g, '$1\u00a0').split(/;\s*/).map(function (r, i, a) { return '<span>' + esc(r) + (i < a.length - 1 ? ';' : '') + '</span>'; }).join(' '); };
+  function ministracoes() {
+    var m = FX.ministracoes;
+    return {
+      titulo: 'Ministrações', resumo: 'Mensagens bíblicas para crianças, adolescentes e jovens.', atual: '', aqui: 'ministracoes',
+      corpo: '<section class="intro intro--capa" aria-labelledby="titulo"><div class="container intro__grade">\n'
+        + '  <div class="intro__conteudo">\n'
+        + '    ' + trilha([['Início', 'index.html']], 'Ministrações') + '\n'
+        + '    <h1 class="titulo-pag" id="titulo">Ministrações</h1>\n'
+        + '    <p class="intro__texto intro__texto--frase pagina-topo__resumo">Mensagens bíblicas para <strong>crianças, adolescentes e jovens.</strong></p>\n'
+        + '    <div class="intro__acoes"><a class="botao" href="#mensagens">Ver as mensagens</a><a class="link-seta" href="#convite">Quer convidar?' + seta() + '</a></div>\n'
+        + '  </div>\n'
+        + '  <div class="noite intro__arte">\n'
+        + '    <div class="noite__cartao noite__cartao--pessoa">' + ondas() + lampada('brilho') + '</div>' + faixa + '\n'
+        + '    <a class="selo-f pessoa-selo" href="#quem"><img src="' + rosto() + '" width="360" height="360" alt=""><span class="pessoa-selo__txt"><small>Quem ministra</small> Pedro Henrique Crispim</span></a>\n'
+        + '  </div>\n'
+        + '</div></section>\n'
+        + '<section class="secao secao--creme" id="mensagens" aria-labelledby="mensagens-t">' + onda + '<div class="container">\n'
+        + '  <h2 class="titulo-secao" id="mensagens-t">Mensagens</h2>\n'
+        + '  <p class="secao__apoio">Os temas falam de Jesus, fé, propósito, amor e relacionamento com Deus.</p>\n'
+        + '  <ul class="mensagens" role="list">' + m.itens.map(function (x, i) { return '<li class="mensagem"><div class="mensagem__capa">' + DECO_NOITE + '<h3>' + esc(x.titulo) + '</h3>' + ico(ICO_MSG[i]) + '</div><div class="mensagem__corpo"><p>' + esc(x.frase) + '</p><div class="mensagem__temas"><ul aria-label="Temas" role="list">' + x.temas.map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul></div>' + (x.refs ? '<p class="mensagem__base">' + ico('livro') + '<span><span class="sr-only">Base bíblica: </span>' + refs(x.refs) + '</span></p>' : '') + '</div></li>'; }).join('\n') + '</ul>\n'
+        + '</div>' + onda.replace('class="onda"', 'class="onda onda--pe"') + '</section>\n'
+        + '<section class="secao secao--noite sobre-noite" id="quem" aria-labelledby="quem-t">' + DECO_NOITE + '<div class="container"><div class="quem">\n'
+        + '  <div class="quem__pessoa"><img class="quem__foto" src="' + rosto() + '" width="360" height="360" alt="Pedro Henrique Crispim sorrindo" loading="lazy" decoding="async"><div><h2 class="quem__rotulo" id="quem-t">Quem ministra</h2><p class="quem__nome">Pedro Henrique Crispim</p></div><div class="quem__bio">' + m.bio.map(function (b) { return '<p>' + esc(b).replace('Luz da Inclusão', 'Luz\u00a0da\u00a0Inclusão') + '</p>'; }).join('') + '</div></div>\n'
+        + '  <div class="convite" id="convite">' + passarinho() + '<h2>Quer convidar para ministrar?</h2><p>Os convites para cultos, células e encontros são combinados diretamente com Pedro pelo Instagram.</p><a class="botao" href="' + INSTA + '" target="_blank" rel="noopener noreferrer">' + ico('instagram') + 'Falar pelo Instagram' + fora + '</a></div>\n'
+        + '</div></div></section>'
+    };
+  }
+
+   
+  var ICO_AREA = { 'acolhimento-e-recepcao': 'cuidado', 'espaco-fisico': 'acessivel', 'ambiente-sensorial': 'ouvido', 'comunicacao': 'conversa', 'ministerio-infantil': 'l-baby', 'lideranca-e-participacao': 'pessoas' };
+  var CAPA = ['Vídeos e telões têm legenda.', 'As vagas reservadas são respeitadas.', 'Existe um espaço calmo para pausas durante o culto.'];
+  var RESUMO_CK = 'Descubra em que ponto do caminho a sua igreja está e quais são os próximos passos.';
+  var linkCk = function (l) { return l ? url(String(l).replace(/^#/, '') + '/') : ''; };
+  var caixa = function (sim) { return '<span class="caixa' + (sim ? ' caixa--sim' : '') + '" aria-hidden="true">' + ico('certo') + '</span>'; };
+  function checklist(ck) {
+    var total = ck.blocos.reduce(function (s, b) { return s + b.itens.length; }, 0);
+    var capa = CAPA.filter(function (t) { return ck.blocos.some(function (b) { return b.itens.some(function (i) { return i.texto === t; }); }); });
+    return {
+      titulo: 'Minha igreja é acolhedora?', resumo: RESUMO_CK, atual: 'pratica', aqui: 'checklist',
+      corpo: '<section class="intro intro--capa" aria-labelledby="titulo"><div class="container intro__grade">\n'
+        + '  <div class="intro__conteudo">\n'
+        + '    ' + trilha([['Início', 'index.html'], ['Inclusão na prática', '/na-pratica/'], ['Na igreja', '/na-pratica/na-igreja/']], 'Checklist', true) + '\n'
+        + '    <h1 class="titulo-pag" id="titulo">Minha igreja é <span class="grifo">acolhedora?</span></h1>\n'
+        + '    <p class="intro__texto pagina-topo__resumo">' + RESUMO_CK + '</p>\n'
+        + '    <div class="intro__acoes"><a class="botao" href="#checklist">Começar</a><a class="link-seta link-seta--baixar" href="' + esc(ck.pdf) + '" target="_blank" rel="noopener noreferrer">Prefere imprimir? Baixe o PDF' + ico('baixar') + fora + '</a></div>\n'
+        + '  </div>\n'
+        + '  <div class="noite intro__arte">\n'
+        + '    <div class="noite__cartao noite__cartao--papel noite__cartao--lista" aria-hidden="true">' + ondas() + lampada('brilho') + '<a class="papel folha-lista" href="#checklist" tabindex="-1">' + capa.map(function (t) { return '<span>' + caixa(true) + esc(t) + '</span>'; }).join('') + '</a></div>' + faixa + '\n'
+        + '  </div>\n'
+        + '</div></section>\n'
+        + '<section class="secao secao--creme">' + onda + '<div class="container">\n'
+        + '  <div class="ck" id="checklist">\n'
+        + '    <div class="ck__lado">\n'
+        + '      <p class="ck__instrucao">Marque o que a sua igreja já faz. O que ficar em branco vira o próximo passo.</p>\n'
+        + '      <div class="ck__areas so-js"><span class="luz-anda" aria-hidden="true">' + ico('b-luz') + '</span><ol aria-label="Áreas do checklist">' + ck.blocos.map(function (b) { return '<li><button type="button"><span>' + esc(b.bloco) + '</span><span>0 de ' + b.itens.length + '</span></button></li>'; }).join('') + '</ol></div>\n'
+        + '      <p class="ck__privado">' + ico('cadeado') + '<span>Suas respostas ficam só nesta página: nada é enviado nem guardado. Se fechar ou recarregar, o checklist recomeça.</span></p>\n'
+        + '    </div>\n'
+        + '    <form class="ck-form">\n'
+        + '      <div class="so-js ck__passo"><p class="passos-barra"><strong data-area>Área 1 de ' + ck.blocos.length + '</strong><span data-contador role="status">0 de ' + total + ' marcados</span></p><div class="pedacos" aria-hidden="true">' + ck.blocos.map(function (b, i) { return '<i' + (i ? '' : ' class="feito"') + '></i>'; }).join('') + '</div></div>\n'
+        + '      ' + ck.blocos.map(function (b) { return '<fieldset class="area" data-nome="' + esc(b.bloco) + '"><legend><h2 class="area__titulo" tabindex="-1">' + luzinha(ICO_AREA[b.id] || 'cuidado') + '<span>' + esc(b.bloco) + '</span></h2></legend><div class="area__itens">' + b.itens.map(function (i) { return '<label class="item"><input type="checkbox" data-texto="' + esc(aspas(i.texto)) + '" data-dica="' + esc(aspas(i.dica)) + '"' + (i.link ? ' data-link="' + esc(linkCk(i.link)) + '"' : '') + '>' + caixa() + '<span>' + esc(aspas(i.texto)) + '</span></label>'; }).join('') + '</div></fieldset>'; }).join('\n') + '\n'
+        + '      <div class="ck__nav so-js"><button class="botao botao--contorno" type="button" data-voltar hidden>Voltar</button><button class="botao" type="button" data-seguir>Continuar</button></div>\n'
+        + '    </form>\n'
+        + '  </div>\n'
+        + '  <section id="resultado" aria-labelledby="res-titulo" hidden>\n'
+        + '    <div class="res__cartao noite sobre-noite"><div class="res__luz">' + ondas(146, 184, 222) + lampada('brilho-res') + '</div><div class="res__texto"><p class="res__pre">Em que ponto do caminho a sua igreja está?</p><h2 class="res__titulo" id="res-titulo" tabindex="-1"></h2><p><strong data-res-conta></strong><span data-res-texto></span></p></div></div>\n'
+        + '    <div class="res__grade">\n'
+        + '      <section aria-labelledby="res-areas"><h3 class="titulo-secao" id="res-areas">Por área</h3><ul class="areas-lista" role="list"></ul></section>\n'
+        + '      <section class="res__passos" aria-labelledby="res-passos"><h3 class="titulo-secao" id="res-passos">Próximos passos</h3><ol class="passos" role="list"></ol><p class="res__mais"></p></section>\n'
+        + '    </div>\n'
+        + '    <div class="res__fim">' + passarinho().replace('loading="lazy" decoding="async"', 'decoding="sync"') + '<div><p class="res__frase">Este resultado não é uma nota: é um retrato de onde vocês estão hoje no caminho.</p><div class="res__acoes"><button class="botao" type="button" data-salvar-resultado>' + ico('l-image') + '<span>Salvar resultado <br class="quebra-cel">como imagem</span></button><a class="botao botao--contorno" href="' + esc(ck.pdf) + '" target="_blank" rel="noopener noreferrer">' + ico('baixar') + '<span>Baixar o checklist em PDF' + fora + '</span></a><button class="link-seta link-seta--botao" type="button" data-recomecar>' + ico('l-rotate-ccw') + 'Recomeçar</button></div></div></div>\n'
+        + '  </section>\n'
+        + '  \u003cscript type="application/json" id="niveis">' + JSON.stringify(FX.niveis).replace(/</g, '\\u003c') + '\u003c/script><template id="seta">' + ico('b-seta') + '</template>\n'
+        + '</div></section>'
+    };
+  }
+
+   
+  var ponteAzul = function (p, id, clara) { return '<aside class="ponte' + (clara ? ' ponte--clara' : '') + '" aria-labelledby="' + id + '">' + (clara ? '' : DECO_AZUL) + '<div><h2 id="' + id + '">' + esc(p.titulo) + '</h2><p>' + esc(p.texto) + '</p></div><a class="botao' + (clara ? '' : ' botao--branco') + '" href="' + url(p.href) + '">' + esc(p.botao) + '</a></aside>'; };
+  var grifoFim = function (t) { return /\s/.test(String(t).trim()) ? esc(t).replace(/(\S+)$/, '<span class="grifo">$1</span>') : esc(t); };
+  var ICO_EXPLORE = { '/simbolos/': 'coracao', '/calendario/': 'l-calendar-days', '/historia/': 'relogio', '/materiais/': 'baixar' };
+  function introLista(o) {
+    return '<section class="intro intro--guia" aria-labelledby="titulo"><div class="container intro__grade">\n'
+      + '  <div class="intro__conteudo">\n'
+      + '    ' + o.trilha + '\n'
+      + '    <h1 class="titulo-pag" id="titulo">' + grifoFim(o.titulo) + '</h1>\n'
+      + '    ' + o.texto + '\n'
+      + '    <div class="intro__acoes">' + o.acoes + '</div>\n'
+      + '  </div>\n'
+      + '  <div class="noite intro__arte">\n'
+      + '    <div class="noite__cartao noite__cartao--papel' + (o.cartao ? ' ' + o.cartao : '') + '">' + ondas() + lampada('brilho') + '\n'
+      + '      ' + (o.papelInteiro || '<section class="papel comece" aria-labelledby="comece"><h2 class="papel__titulo" id="comece">' + esc(o.papelTitulo) + '</h2>' + o.papel + '</section>') + '\n'
+      + '    </div>' + faixa + '\n'
+      + '  </div>\n'
+      + '</div></section>';
+  }
+  var fimEntenda = function (id) {
+    var p = FX.pratica.pontes.filter(function (x) { return x.href === '/entenda/'; })[0];
+    return '<section class="secao secao--branca">' + onda + '<div class="container pontes-fim">' + ponteAzul(p, id) + '</div></section>';
+  };
+
+   
+  
+
+  var CX = FX.caixinhas || null;
+  
+  var IA_CANVA = false;
+  if (CX && CX.credito) { PESSOAS = CX.credito.pessoas.slice(); IA_CANVA = !!CX.credito.ia; }
+  
+  var SEM_SIMBOLO = !!(CX && CX.semSimbolo);
+  var semDesenho = function (arte) { return SEM_SIMBOLO && !/cx-arte--fig/.test(arte) ? ' leitura-card--titulo' : ''; };
+  
+  var corpoCx = function (arte, cab) { return semDesenho(arte) ? cab + '<div class="cx-corpo">' : '<div class="cx-corpo">' + cab; };
+  
+  var COM_FIGURA = FIGURAS && !!CX && !!CX.figuras && Object.keys(CX.figuras).length > 0;
+  var TEMAS = ['violeta', 'azul', 'verde', 'vermelho', 'amarelo'];
+  var temaDoGrupo = function (slug, i) { return (CX && CX.secao[slug]) || TEMAS[i % TEMAS.length]; };
+  var largo = function (nome) { return String(nome).replace(/\u00AD/g, '').length >= 14; };
+  var atalho = function (c, i) { return '<li' + (CX && largo(c.nome) ? ' class="atalhos__largo"' : '') + '><a href="#cat-' + c.slug + '"' + (CX ? ' data-tema="' + temaDoGrupo(c.slug, i) + '"' : '') + '>' + esc(c.nome) + '</a></li>'; };
+  var abreGrupo = function (c, i) { return '<section class="categoria" aria-labelledby="cat-' + c.slug + '"' + (CX ? ' data-tema="' + temaDoGrupo(c.slug, i) + '"' : '') + '>'; };
+  
+
+  var TITULO_CARTAO = { 'entenda/tdah': 'TDAH (déficit de atenção e hiperatividade)' };
+   
+  var SILABAS_CARTAO = { 'superdotação': 5, comorbidade: 5 };
+  var RE_SILABAS = /(^|[^\p{L}])(superdotação|comorbidade)(?!\p{L})/giu;
+  var silabasCartao = function (h) { return h.replace(RE_SILABAS, function (m, antes, w) { var p = SILABAS_CARTAO[w.toLowerCase()]; return antes + w.slice(0, p) + '&shy;' + w.slice(p); }); };
+  var cxSvg = function (n) { return '<svg viewBox="0 0 24 24" class="cx-ico" aria-hidden="true" focusable="false">' + CX.icones[n] + '</svg>'; };
+   
+  var icoDe = function (rota, irmaos) {
+    if (CX.icones[CX.conteudo[rota]]) return CX.conteudo[rota];
+    for (var i = 0; i < irmaos.length; i++) if (CX.icones[CX.conteudo[irmaos[i]]]) return CX.conteudo[irmaos[i]];
+    return CX.icones.heart ? 'heart' : Object.keys(CX.icones)[0];
+  };
+  var comFiguras = function (rotas) { return FIGURAS && rotas.length > 0 && rotas.every(function (r) { return !!CX.figuras[r]; }); };
+  function cxArte(rota, ico, aneis, figura) {
+    var f = figura && CX.figuras[rota];
+    if (f) return '<span class="cx-arte cx-arte--fig" data-fig="' + f.fig + '" aria-hidden="true"><span class="cx-luz"></span><img class="cx-fig" src="' + IMG + f.arquivo + '" alt="" width="' + f.w + '" height="' + f.h + '" loading="lazy" decoding="async"></span>';
+    if (SEM_SIMBOLO) return '';
+    return aneis ? '<span class="cx-arte cx-arte--ico" data-ico="' + ico + '" aria-hidden="true"><span class="cx-luz"></span>' + cxSvg(ico) + '</span>'
+      : '<span class="cx-arte" data-ico="' + ico + '" aria-hidden="true">' + cxSvg(ico) + '</span>';
+  }
+   
+  function cartaoCx(x, rotaBase, o) {
+    var rota = rotaBase + '/' + x.slug, arte = cxArte(rota, icoDe(rota, o.irmaos), o.aneis, o.figura);
+    return '<li><a class="leitura-card leitura-card--revista' + semDesenho(arte) + '" href="' + url('/' + rota + '/') + '" data-tema="' + o.tema + '">' + arte
+      + corpoCx(arte, '<div class="cx-cab"><' + o.h + '>' + silabasCartao(esc(TITULO_CARTAO[rota] || x.titulo)) + '</' + o.h + '>' + (o.etiqueta ? '<span class="leitura-card__etiqueta">' + esc(o.etiqueta) + '</span>' : '') + '</div>')
+      + '<p>' + esc(x.resumo) + '</p>' + (x.leitura ? '<span class="leitura-card__pe">' + esc(x.leitura) + ' min de&nbsp;leitura' + seta() + '</span>' : '<span class="leitura-card__pe leitura-card__pe--seta" aria-hidden="true">' + seta() + '</span>') + '</div></a></li>';
+  }
+   
+  function cartoesDoGrupo(c, i, rotaBase, aneis, h, etiqueta) {
+    var rotas = c.conteudos.map(function (x) { return rotaBase + '/' + x.slug; });
+    var o = { tema: temaDoGrupo(c.slug, i), irmaos: rotas, aneis: aneis, figura: aneis && comFiguras(rotas), h: h, etiqueta: etiqueta ? c.nome : '' };
+    return c.conteudos.map(function (x) { return cartaoCx(x, rotaBase, o); }).join('');
+  }
+
+   
+  var MEIA_LINHA = function (i) { return [0, 3, 8].indexOf(i) < 0; };
+  var maiorPalavra = function (t) { var n = Math.max.apply(null, String(t).split(/\s+/).map(function (w) { return w.replace(/[^\p{L}]/gu, '').length; })); return n >= 10 ? ' mosaico__nome--l' + Math.min(n, 18) : ''; };
+  var COR_MOSAICO = ['noite', 'claro', 'azul', 'branco', 'noite', 'azul', 'claro', 'noite', 'azul'];
+  var cartaoTexto = function (x, rota) { return '<li><a class="leitura-card" href="' + url('/' + rota + '/' + x.slug + '/') + '"><h4>' + esc(x.titulo) + '</h4><p>' + esc(x.resumo) + '</p><span class="leitura-card__pe">' + esc(x.leitura) + ' min de leitura' + seta() + '</span></a></li>'; };
+  function entenda(ent) {
+    var TE = FX.ar.entenda;
+    var NOMES_MEIA = TE.mosaico.filter(function (x, i) { return MEIA_LINHA(i); }).map(function (x) { return x.nome; }).join(' ');
+    var ICO_GRUPO = {}; ent.categorias.forEach(function (c) { ICO_GRUPO[c.nome] = c.icone; });
+    var arteMosaico = function (x) { return ICO_GRUPO[x.nome] && ICO_GRUPO[x.nome] !== 'peca' && ICONES[ICO_GRUPO[x.nome]] ? '<g transform="translate(8 8) scale(2)" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">' + ICONES[ICO_GRUPO[x.nome]] + '</g>' : x.arte; };
+    return {
+      titulo: 'Entenda', resumo: TE.resumo, atual: 'entenda', aqui: 'entenda',
+      corpo: '<section class="intro intro--guia" aria-labelledby="titulo"><div class="container intro__grade">\n'
+        + '  <div class="intro__conteudo">\n'
+        + '    ' + trilha([['Início', 'index.html']], 'Entenda') + '\n'
+        + '    <h1 class="titulo-pag" id="titulo">Entenda</h1>\n'
+        + '    <p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(TE.resumo).replace(/(de forma .+)$/, '<strong>$1</strong>') + '</p>\n'
+        + '    <p class="principio"><span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span><span>' + esc(TE.principio) + '</span></p>\n'
+        + '    <div class="intro__acoes"><a class="botao" href="#temas">Ver todos os temas</a><a class="link-seta" href="' + url('/glossario/') + '">' + esc(TE.pontes[0].botao) + seta() + '</a></div>\n'
+        + '  </div>\n'
+        + '  <div class="noite intro__arte">\n'
+        + '    <div class="noite__cartao noite__cartao--papel">' + ondas() + lampada('brilho') + '\n'
+        + '      <section class="papel comece" aria-labelledby="comece"><h2 class="papel__titulo" id="comece">' + esc(TE.comece.titulo) + '</h2><p class="comece__texto">' + esc(TE.comece.texto) + '</p><ol class="comece__lista" role="list">' + TE.comece.passos.map(function (x) { return '<li><a class="comece__passo" href="' + url(x.href) + '"><span class="comece__num" aria-hidden="true">' + esc(x.num) + '</span><span class="comece__info"><strong>' + esc(x.titulo) + '</strong><span>' + esc(x.texto) + '</span></span>' + seta() + '</a></li>'; }).join('') + '</ol></section>\n'
+        + '    </div>' + faixa + '\n'
+        + '  </div>\n'
+        + '</div></section>\n'
+        + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+        + '  <section aria-labelledby="mosaico-t"><h2 class="sr-only" id="mosaico-t">' + esc(TE.mosaicoTitulo) + '</h2><ul class="mosaico" role="list">' + TE.mosaico.map(function (x, i) { return '<li><a class="mosaico__bloco mosaico__bloco--' + COR_MOSAICO[i] + '" href="' + url(x.href) + '"><svg viewBox="0 0 64 64" class="mosaico__arte" aria-hidden="true">' + arteMosaico(x) + '</svg><span class="mosaico__nome' + maiorPalavra(MEIA_LINHA(i) ? NOMES_MEIA : x.nome) + '">' + esc(x.nome) + '</span>' + (x.tempo ? '<span class="mosaico__tempo">' + esc(x.tempo) + '<span class="sr-only"> de leitura</span></span>' : '') + '</a></li>'; }).join('') + '</ul></section>\n'
+        + '  <h2 class="titulo-secao indice__titulo" id="temas" tabindex="-1">' + esc(TE.todosTitulo) + '</h2>\n'
+        + '  <nav class="atalhos" aria-label="Ir para um grupo de temas"><ul role="list">' + ent.categorias.map(atalho).join('') + '</ul></nav>\n'
+        + '  <div class="indice">' + ent.categorias.map(function (c, i) { return abreGrupo(c, i) + '<div class="categoria__topo">' + luzinha(ICONES[c.icone] ? c.icone : 'livro') + '<div><h3 id="cat-' + c.slug + '" tabindex="-1">' + esc(c.nome) + '</h3><p>' + esc(c.descricao) + '</p></div></div><ul class="indice__lista" role="list">' + (CX ? cartoesDoGrupo(c, i, 'entenda', SEM_SIMBOLO && comFiguras(c.conteudos.map(function (x) { return 'entenda/' + x.slug; })), 'h4', false) : c.conteudos.map(function (x) { return cartaoTexto(x, 'entenda'); }).join('')) + '</ul></section>'; }).join('\n') + '</div>\n'
+        + '</div></div>\n'
+        + '<section class="secao secao--branca" aria-labelledby="explore">' + onda + '<div class="container">\n'
+        + '  <h2 class="titulo-secao" id="explore">' + esc(TE.exploreTitulo) + '</h2>\n'
+        + '  <ul class="leituras leituras--4" role="list">' + TE.explore.map(function (x) { return '<li><a class="leitura-card leitura-card--ico" href="' + url(x.href) + '">' + luzinha(ICO_EXPLORE[x.href] || 'livro') + '<h3>' + esc(x.titulo) + '</h3><p>' + esc(x.texto) + '</p><span class="leitura-card__pe leitura-card__pe--seta" aria-hidden="true">' + seta() + '</span></a></li>'; }).join('') + '</ul>\n'
+        + '  ' + ponteAzul(TE.pontes[0], 'ponte-1', true) + '\n'
+        + '  ' + ponteAzul(TE.pontes[1], 'ponte-2') + '\n'
+        + '</div></section>'
+    };
+  }
+
+   
+  var ICO_TEMA_LUZ = ['livro', 'igreja', 'familia', 'cruz'], ICO_COMO = ['l-book-open', 'l-lightbulb', 'cadeado', 'conversa', 'l-stethoscope', 'coracao'];
+  var cvv = function (t) { return esc(t).replace(/CVV (\d+)/, 'CVV <a href="tel:$1">$1</a>'); };
+  var htmlAr = function (h) { return String(h).replace(/href="(\/[^"]*)"/g, function (m, u) { return 'href="' + url(u) + '"'; }).split(/(<[^>]+>)/).map(function (p, i) { return i % 2 ? p : aspas(p); }).join(''); };
+   
+  function paginaAviso(o) {
+    return { titulo: o.titulo, resumo: o.frase, atual: o.atual || '', aqui: o.aqui || '', corpo: '<section class="intro intro--guia intro--aviso" aria-labelledby="titulo"><div class="container">\n'
+      + '  <div class="intro__conteudo">\n'
+      + '    ' + trilha(o.trilha, o.ultimo || o.titulo) + '\n'
+      + '    <h1 class="titulo-pag" id="titulo">' + esc(o.titulo) + '</h1>\n'
+      + '    <div class="vazio"><p class="vazio__titulo">' + esc(o.frase) + '</p><p>' + esc(o.texto) + '</p>' + o.acao + '</div>\n'
+      + '  </div>\n'
+      + '</div></section>' };
+  }
+  var LISTAS = { glossario: ['Glossário', 'entenda', 'glossario'], entenda: ['Entenda', 'entenda', 'entenda'], 'na-pratica': ['Inclusão na prática', 'pratica', 'pratica'] };
+  function naoEncontrado(tipo, lista) {
+    var Li = LISTAS[lista] || LISTAS.entenda, termo = tipo === 'termo';
+    return paginaAviso({ trilha: [['Início', 'index.html'], [Li[0], '/' + lista + '/']], atual: Li[1], aqui: Li[2],
+      titulo: termo ? 'Termo não encontrado' : 'Conteúdo não encontrado', ultimo: termo ? 'Termo não encontrado' : 'Não encontrado',
+      frase: termo ? 'Não encontramos esse termo.' : 'Esse endereço não leva a nenhum conteúdo.',
+      texto: termo ? 'Ele pode ter mudado de nome. Veja a lista completa do glossário.' : 'Ele pode ter mudado de lugar. Veja todos os temas disponíveis.',
+      acao: '<a class="botao" href="' + url('/' + lista + '/') + '">' + (termo ? 'Ver o glossário' : 'Ver todos os temas') + '</a>' });
+  }
+  function pergunte() {
+    if (!luzLigada()) return paginaAviso({ trilha: [['Início', 'index.html']], aqui: 'pergunte', titulo: 'Pergunte à Luz',
+      frase: 'O assistente está desligado no momento.', texto: 'Use a busca para encontrar os conteúdos do portal.',
+      acao: '<button class="botao" type="button" data-buscar>Buscar no portal</button>' });
+    var TL = FX.ar.pergunte, AV = FX.avisoLuz;
+    return {
+      titulo: 'Pergunte à Luz', resumo: TL.texto, atual: '', aqui: 'pergunte',
+      corpo: '<section class="intro intro--guia" aria-labelledby="titulo"><div class="container intro__grade">\n'
+        + '  <div class="intro__conteudo">\n'
+        + '    ' + trilha([['Início', 'index.html']], 'Pergunte à Luz') + '\n'
+        + '    <p class="luz-quem"><span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span><span><strong>' + esc(TL.nome) + '</strong> · ' + esc(TL.ponto) + '</span></p>\n'
+        + '    <h1 class="titulo-pag" id="titulo">' + esc(TL.titulo).replace(/(\S+)$/, '<span class="grifo">$1</span>') + '</h1>\n'
+        + '    <p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(TL.texto).replace('comece por um tema', '<a href="#temas-luz">comece por um tema</a>') + '</p>\n'
+        + '  </div>\n'
+        + '  <div class="noite intro__arte">\n'
+        + '    <div class="noite__cartao noite__cartao--papel noite__cartao--luz">' + ondas() + lampada('brilho') + '\n'
+        + '      <form class="papel pergunta" data-luz-form><label class="papel__titulo" for="pergunta">' + esc(TL.rotulo) + '</label><p class="luz-aviso" id="luz-aviso">' + ico('cadeado') + '<span><strong>' + esc(AV[0]) + '</strong> ' + esc(AV[1]).replace('18 anos', '18&nbsp;anos') + ' <a href="' + url('/privacidade/') + '">Privacidade</a></span></p><textarea id="pergunta" name="pergunta" rows="3" maxlength="' + esc(TL.maximo) + '" placeholder="' + esc(TL.placeholder) + '" autocomplete="off" spellcheck="true" aria-describedby="pergunta-status luz-aviso luz-limite"></textarea><p class="luz-limite" id="luz-limite">Até ' + esc(TL.maximo) + ' letras.</p><button class="botao botao--seta" type="submit">' + esc(TL.enviar) + seta() + '</button><p class="pergunta__status" id="pergunta-status" role="status"></p></form>\n'
+        + '      <ul class="luz-dicas sobre-noite" id="luz-dicas" role="list"><li>' + ico('info') + '<a href="#como">' + esc(TL.comoTitulo) + '</a></li><li>' + ico('coracao') + '<span>' + cvv(TL.dicas[1]) + '</span></li></ul>\n'
+        + '    </div>' + faixa + '\n'
+        + '  </div>\n'
+        + '</div></section>\n'
+        + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+        + '  <section aria-labelledby="temas-luz"><h2 class="titulo-secao" id="temas-luz" tabindex="-1">Comece por um tema</h2>\n'
+        + '  <ul class="luz-temas" role="list">' + TL.temas.map(function (t, i) { return '<li class="luz-tema"><h3 class="luz-tema__nome">' + luzinha(ICO_TEMA_LUZ[i]) + '<span>' + esc(t.nome) + '</span></h3><ul role="list">' + t.perguntas.map(function (q) { return '<li><button class="luz-pergunta" type="button" data-pergunta="' + esc(q) + '"><span>' + esc(q) + '</span>' + seta() + '</button></li>'; }).join('') + '</ul></li>'; }).join('') + '</ul></section>\n'
+        + '  <section class="como" aria-labelledby="como"><h2 class="titulo-secao" id="como" tabindex="-1">' + esc(TL.comoTitulo) + '</h2>\n'
+        + '  <ul class="como__lista" role="list">' + TL.como.map(function (c, i) { return '<li>' + luzinha(ICO_COMO[i]) + '<p><strong>' + esc(c.titulo) + '<span class="sr-only">:</span></strong> ' + htmlAr(maiuscula(c.html)) + '</p></li>'; }).join('') + '</ul>\n'
+        + '  <div class="creditos"><p>' + esc(TL.credito[0]) + '</p><p>' + esc(TL.credito[1]) + '</p><details><summary>' + esc(TL.creditosTitulo) + ico('l-chevron-down') + '</summary>' + TL.creditos.map(function (c) { return '<p' + (c.lang ? ' lang="' + c.lang + '"' : '') + '>' + htmlAr(c.html).replace(/<\/a>/g, fora + '</a>') + '</p>'; }).join('') + '</details></div></section>\n'
+        + '</div></div>'
+    };
+  }
+
+   
+  var NOME_AREA = { entenda: 'Entenda', 'na-pratica': 'Na prática' };
+  function verbete(t) {
+    var TV = FX.ar.verbete;
+    var titulo = /\s/.test(String(t.termo).trim()) ? esc(t.termo).replace(/(\S+)$/, '<span class="grifo">$1</span>') : esc(t.termo);
+    var msg = encodeURIComponent(t.termo + ': ' + t.explicacaoSimples + '\n\nVeja no glossário do Projeto Luz da Inclusão.\n\n' + ORIGEM + '/?r=' + encodeURIComponent('glossario/' + t.id));
+    var rel = (t.relacionados || []).filter(function (r) { return r.id && r.termo; }), con = (t.conteudos || []).filter(function (c) { return c.slug && c.rota; });
+    return {
+      titulo: t.termo, resumo: t.explicacaoSimples, atual: '', aqui: 'glossario',
+      corpo: '<section class="intro intro--guia" aria-labelledby="titulo"><div class="container intro__grade verbete__grade">\n'
+        + '  <div class="intro__conteudo">\n'
+        + '    ' + trilha([['Início', 'index.html'], ['Glossário', '/glossario/']], t.termo, true) + '\n'
+        + '    <h1 class="titulo-pag' + palavraLonga(t.termo) + '" id="titulo">' + titulo + '</h1>\n'
+        + '    ' + (t.nomeCompleto ? '<p class="verbete__nome">' + esc(t.nomeCompleto) + '</p>' : '') + '\n'
+        + '    <p class="verbete__meta">' + (t.categoria ? '<span class="pilula pilula--cat"><span class="sr-only">Categoria: </span>' + esc(t.categoria) + '</span>' : '') + (t.posicao && t.total ? '<span>' + esc(TV.posicao.replace('{n}', t.posicao).replace('{total}', t.total)) + '</span>' : '') + '</p>\n'
+        + '  </div>\n'
+        + '  <div class="noite intro__arte">\n'
+        + '    <div class="noite__cartao noite__cartao--papel">' + ondas() + lampada('brilho') + '\n'
+        + '      <section class="papel" aria-labelledby="simples"><h2 class="papel__titulo" id="simples">' + esc(TV.rotulos[0]) + '</h2><p class="papel__frase pagina-topo__resumo">' + esc(t.explicacaoSimples) + '</p></section>\n'
+        + '    </div>' + faixa + '\n'
+        + '  </div>\n'
+        + '  <div class="verbete__mais">\n'
+        + '    ' + (t.definicaoTecnica ? '<section class="verbete__def" aria-labelledby="def"><h2 class="verbete__rotulo" id="def">' + esc(TV.rotulos[1]) + '</h2><p>' + negrito(t.definicaoTecnica) + '</p></section>' : '') + '\n'
+        + '    ' + (t.exemplo ? '<section class="exemplo" aria-labelledby="exemplo">' + luzinha('aspas') + '<div><h2 class="verbete__rotulo" id="exemplo">' + esc(TV.rotulos[2]) + '</h2><p>' + negrito(t.exemplo) + '</p></div></section>' : '') + '\n'
+        + '  </div>\n'
+        + '</div></section>\n'
+        + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+        + '  ' + (rel.length ? '<section class="relacionados" aria-labelledby="rel"><h2 class="titulo-secao" id="rel">' + esc(TV.subtitulos[0]) + '</h2><ul class="leituras leituras--3" role="list">' + rel.map(function (r) { return '<li><a class="leitura-card" href="' + url('/glossario/' + r.id + '/') + '"><h3>' + esc(r.termo) + '</h3>' + (r.explicacao ? '<p>' + esc(r.explicacao) + '</p>' : '') + '</a></li>'; }).join('') + '</ul></section>' : '') + '\n'
+        + '  <div class="leva leva--termo">' + passarinho() + '<div><p class="leva__texto">' + esc(TV.compartilhar) + '</p><div class="leva__acoes"><a class="botao" href="https://wa.me/?text=' + msg + '" target="_blank" rel="noopener noreferrer">' + ico('whats') + 'Compartilhar no WhatsApp' + fora + '</a>' + botaoStories({ etiqueta: 'Glossário', titulo: t.termo, texto: t.explicacaoSimples, nomeArquivo: t.id }) + '</div></div></div>\n'
+        + '</div></div>\n'
+        + '<div class="secao secao--branca">' + onda + '<div class="container">\n'
+        + '  ' + (con.length ? '<h2 class="titulo-secao" id="conteudos">' + esc(TV.subtitulos[1]) + '</h2><ul class="leituras leituras--' + (con.length === 4 ? 4 : 3) + '" role="list">' + con.map(function (c) { return '<li><a class="leitura-card" href="' + url('/' + c.rota + '/' + c.slug + '/') + '"><span class="leitura-card__area">' + esc(NOME_AREA[c.rota] || '') + '</span><h3>' + esc(c.titulo) + '</h3><p>' + esc(c.resumo) + '</p><span class="leitura-card__pe">' + esc(c.leitura) + ' min de leitura' + seta() + '</span></a></li>'; }).join('') + '</ul>' : '') + '\n'
+        + '  ' + (t.anterior || t.proximo ? '<nav class="verbete-nav" aria-label="Outros termos do glossário">' + (t.anterior ? '<a href="' + url('/glossario/' + t.anterior.id + '/') + '" rel="prev">' + ico('l-arrow-left') + '<span><small>' + esc(TV.anterior) + '</small><strong>' + esc(t.anterior.termo) + '</strong></span></a>' : '') + (t.proximo ? '<a href="' + url('/glossario/' + t.proximo.id + '/') + '" rel="next"><span><small>' + esc(TV.proximo) + '</small><strong>' + esc(t.proximo.termo) + '</strong></span>' + seta() + '</a>' : '') + '</nav>' : '') + '\n'
+        + '  <p class="verbete__todos"><a class="botao botao--contorno" href="' + url('/glossario/') + '">' + esc(TV.todos) + '</a></p>\n'
+        + '</div></div>'
+    };
+  }
+
+   
+  var minutosDe = function (t) { return Math.max(1, Math.round(String(t).split(/\s+/).filter(Boolean).length / 200)); };
+  function privacidade() {
+    var P = FX.privacidade, EMAIL = emailDe();
+    var B = P.blocos, bloco = function (t) { return B.filter(function (y) { return y.titulo === t; })[0]; };
+    var tira = function (t) { return String(t).replace(/^"|"$/g, ''); };
+    var mail = function (t) { return EMAIL ? String(t).replace(/\[e-mail de contato\]/g, '[' + EMAIL + '](mailto:' + EMAIL + ')') : String(t); };
+    var resumo = tira(bloco('Subtítulo do topo').itens[0].t), resumoRapido = bloco('Em resumo').itens.map(function (x) { return x.t; }), data = tira(bloco('Data').resto);
+    var secoes = B.filter(function (x) { return ['Subtítulo do topo', 'Em resumo', 'Data'].indexOf(x.titulo) < 0 && !/^Ajuste\b/.test(x.titulo); });
+    var conteudo = secoes.map(function (s) { return ['## ' + aspas(s.titulo)].concat(s.itens.map(function (x) { return (x.li ? '- ' : '') + mail(x.t); })).join('\n'); }).join('\n');
+    return fazGuia({ titulo: P.titulo, resumo: resumo, papelTitulo: bloco('Em resumo').titulo, resumoRapido: resumoRapido,
+      conteudo: conteudo, leitura: minutosDe([resumo].concat(resumoRapido, [conteudo]).join(' ')), trilha: [['Início', 'index.html']], atual: '', aqui: 'privacidade', r: 'privacidade',
+      semLeva: true, semUtil: true, semAviso: true, semPonte: true, paresLinhas: true, relacionados: [], termos: [],
+      depoisDoTexto: '<p class="texto__data">' + esc(data) + '</p>' }, null);
+  }
+  var CINZA = [[22, 30], [30, 22], [40, 26], [44, 36], [34, 40], [24, 40], [32, 31]];
+  var DESENHO = {
+    'Exclusão': { cor: [[6, 10], [58, 12], [8, 56], [57, 54]] },
+    'Segregação': { anel: [54, 54, 9], cor: [[51, 51], [57, 51], [51, 57], [57, 57]] },
+    'Integração': { anel: [32, 48, 7], cor: [[29.5, 45.5], [34.5, 45.5], [29.5, 50.5], [34.5, 50.5]] },
+    'Inclusão': { cor: [[27, 26], [38, 33], [28, 35], [37, 21]] }
+  };
+  var desenhoP = function (nome) { var d = DESENHO[nome]; if (!d) return '';
+    return '<svg viewBox="0 0 64 64" class="paradigma__desenho" aria-hidden="true"><circle cx="32" cy="32" r="24" class="paradigma__mundo"/>' + CINZA.map(function (c) { return '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="3.2" class="paradigma__cinza"/>'; }).join('') + (d.anel ? '<circle cx="' + d.anel[0] + '" cy="' + d.anel[1] + '" r="' + d.anel[2] + '" class="paradigma__anel"/>' : '') + d.cor.map(function (c, i) { return '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="3.2" class="p-' + (i + 1) + '"/>'; }).join('') + '</svg>'; };
+  function historia(H) {
+    var X = FX.historia, P = H.paradigmas || [], M = H.marcos || [];
+    var lugares = []; M.forEach(function (x) { if (lugares.indexOf(x.escopo) < 0) lugares.push(x.escopo); });
+    var idP = function (t) { return 'paradigma-' + slug(t).slice(4); };
+    var papel = '<ol class="paradigmas-mini" role="list">' + P.map(function (p, i) { return '<li' + (i === P.length - 1 ? ' class="paradigmas-mini__meta"' : '') + '>' + desenhoP(p.titulo) + '<span>' + esc(p.titulo) + '</span></li>'; }).join('') + '</ol>\n'
+      + '      <p class="legenda" aria-hidden="true"><span><i class="legenda__cinza"></i>' + esc(X.semDef) + '</span><span><i class="legenda__cor"></i><i class="legenda__cor legenda__cor--2"></i>' + esc(X.comDef) + '</span></p>';
+    var secao1 = '<p>' + negrito(X.NOTA) + '</p><ol class="paradigmas" role="list">' + P.map(function (p, i) { return '<li class="paradigma' + (i === P.length - 1 ? ' paradigma--meta' : '') + '" id="' + idP(p.titulo) + '">' + desenhoP(p.titulo) + '<div><h3>' + esc(p.titulo) + '</h3><p>' + negrito(p.texto) + '</p></div></li>'; }).join('') + '</ol>';
+    var secao2 = '<div class="filtro" role="group" aria-label="' + esc(X.ROT) + '" data-lista="marcos" data-um="marco" data-varios="marcos" hidden>' + [''].concat(lugares).map(function (v, i) { return '<button class="filtro__botao" type="button" aria-pressed="' + (i === 0) + '" data-valor="' + esc(v) + '">' + esc(v || X.TODOS) + '</button>'; }).join('') + '</div><p class="sr-only" role="status" data-filtro-status></p>\n'
+      + '  <ol class="tempo" id="marcos" role="list">' + M.map(function (x) { return '<li class="marco marco--' + slug(x.escopo).slice(4) + '" data-filtro="' + esc(x.escopo) + '"><h3><span class="marco__ano">' + esc(x.ano) + '</span> <span class="marco__nome">' + esc(x.titulo) + '</span></h3><p>' + negrito(x.texto) + '</p><span class="marco__onde">' + esc(x.escopo) + '</span></li>'; }).join('') + '</ol>';
+    var sec = {}; sec[X.T1] = secao1; sec[X.T2] = secao2;
+    return fazGuia({ titulo: X.titulo, resumo: X.resumo, conteudo: '## ' + X.T1 + '\n## ' + X.T2, secoesHtml: sec,
+      papelTitulo: X.resumo.split(':')[0], papelHtml: papel, leitura: minutosDe([X.NOTA].concat(P.map(function (p) { return p.texto; }), M.map(function (x) { return x.titulo + ' ' + x.texto; })).join(' ')),
+      trilha: [['Início', 'index.html'], ['Entenda', '/entenda/']], atual: 'entenda', aqui: 'historia', r: 'historia',
+      semLeva: true, semUtil: true, semAviso: true, relacionados: [], termos: [] }, null);
+  }
+  var COR_VALOR = ['azul', 'vermelho', 'verde', 'violeta'];
+  function projeto(J) {
+    var X = FX.projeto;
+    var paras = function (t) { return String(t || '').split(/\n+/).map(function (x) { return x.trim(); }).filter(Boolean); };
+    var primeiro = function (k) { return (J[k] || [])[0] || { titulo: '', texto: '' }; };
+    var ori = primeiro('origem'), pro = primeiro('proposito'), mis = primeiro('missao'), vis = primeiro('visao'), val = primeiro('valores');
+    var pv = paras(val.texto), introVal = pv[0] || '', valores = pv.slice(1);
+    var ARTE = {
+      'A lâmpada': lampPequena(),
+      'A luz': '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" class="identidade__luz3"/><circle cx="20" cy="20" r="13.5" class="identidade__luz2"/><circle cx="20" cy="20" r="8" class="identidade__luz1"/></svg>',
+      'A peça de quebra-cabeça': '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="identidade__peca" d="' + esc(X.pecaD) + '"/></svg>'
+    };
+    var ICO_P = ['l-flag', 'l-eye', 'coracao'];
+    var cartao = function (x, i, corpo) { return '<li class="proposito proposito--' + (i + 1) + '"><div class="proposito__topo">' + luzinha(ICO_P[i]) + '<h3>' + esc(x.titulo) + '</h3></div>' + corpo + '</li>'; };
+    var acoes = J.acoes || [];
+    var secao1 = '<h3 class="texto__sub">' + esc(ori.titulo) + '</h3>' + paras(ori.texto).map(function (p) { return '<p>' + negrito(p) + '</p>'; }).join('') + '\n'
+      + '  <ul class="propositos" role="list">' + [mis, vis].map(function (x, i) { return cartao(x, i, paras(x.texto).map(function (p) { return '<p>' + negrito(p) + '</p>'; }).join('')); }).join('') + cartao(val, 2, '<p>' + negrito(introVal) + '</p><ul class="valores" role="list">' + valores.map(function (v, i) { return '<li class="valor valor--' + COR_VALOR[i % 4] + '">' + esc(v.replace(/^- /, '')) + '</li>'; }).join('') + '</ul>') + '</ul>';
+    var secao2 = '<div class="frente sobre-noite">' + DECO_NOITE + '<img class="quem__foto" src="' + rosto() + '" width="360" height="360" alt="' + esc(X.fotoAlt) + '" loading="lazy" decoding="async"><div class="frente__texto"><p class="quem__nome">' + esc(X.nome) + '</p><div class="quem__bio">' + X.bio.map(function (b) { return '<p>' + negrito(b) + '</p>'; }).join('') + '</div><a class="botao botao--branco" href="' + INSTA + '" target="_blank" rel="noopener noreferrer">' + ico('instagram') + esc(X.instaTexto) + fora + '</a></div></div>';
+    var secao3 = '<p>' + negrito(X.introId) + '</p><ul class="identidade" role="list">' + (J.identidade || []).map(function (x) {
+      return '<li class="identidade__item"><span class="identidade__arte">' + (ARTE[x.titulo] || lampPequena()) + '</span><div><h3>' + esc(x.titulo) + '</h3>' + paras(x.texto).map(function (p) { return '<p>' + negrito(p) + '</p>'; }).join('') + '</div></li>'; }).join('') + '</ul>\n'
+      + '  <p class="lema"><span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span><span>' + esc(X.lema).replace('a pessoa', '<span class="grifo">a pessoa</span>') + '</span></p>';
+    var cats = []; acoes.forEach(function (a) { if (cats.indexOf(a.categoria) < 0) cats.push(a.categoria); });
+    var botoes = [['', X.botoes[0] ? X.botoes[0][1] : 'Todas']].concat(cats.map(function (c) { var b = X.botoes.filter(function (y) { return y[0] === c; })[0]; return [c, b ? b[1] : c]; }));
+    var secao4 = '<p>' + negrito(X.introAcao) + '</p><div class="filtro" role="group" aria-label="' + esc(X.rotFiltro) + '" data-lista="acoes" data-um="ação" data-varios="ações" hidden>' + botoes.map(function (b, i) { return '<button class="filtro__botao" type="button" aria-pressed="' + (i === 0) + '" data-valor="' + esc(b[0]) + '">' + esc(b[1]) + '</button>'; }).join('') + '</div><p class="sr-only" role="status" data-filtro-status></p>\n'
+      + '  <ul class="acoes" id="acoes" role="list">' + acoes.map(function (a) { return '<li class="acao' + (a.destaque ? ' acao--destaque' : '') + '" data-filtro="' + esc(a.categoria) + '"><p class="acao__categoria acao__categoria--' + slug(a.categoria).slice(4) + '">' + esc(a.categoria) + '</p><h3>' + esc(a.titulo) + '</h3><p class="acao__meta"><span>' + ico('l-calendar-days') + '<span class="sr-only">Data: </span>' + esc(a.data) + '</span><span>' + ico('l-map-pin') + '<span class="sr-only">Local: </span>' + esc(a.local) + '</span></p>' + paras(a.descricao).map(function (p) { return '<p>' + negrito(p) + '</p>'; }).join('') + '</li>'; }).join('') + '</ul>';
+    var todoTexto = [ori.texto, mis.texto, vis.texto, val.texto].concat(X.bio, [X.introId], (J.identidade || []).map(function (x) { return x.texto; }), [X.lema, X.introAcao], acoes.map(function (a) { return a.titulo + ' ' + a.descricao; })).join(' ');
+    var sec = {}; sec[X.T[0]] = secao1; sec[X.T[1]] = secao2; sec[X.T[2]] = secao3; sec[X.T[3]] = secao4;
+    return fazGuia({ titulo: X.titulo, resumo: X.resumo, conteudo: X.T.map(function (t) { return '## ' + t; }).join('\n'), secoesHtml: sec,
+      papelTitulo: pro.titulo, papelHtml: '<p class="papel__frase">' + esc(pro.texto) + '</p>', leitura: minutosDe(todoTexto),
+      trilha: [['Início', 'index.html']], atual: '', aqui: 'projeto', r: 'projeto',
+      semLeva: true, semUtil: true, semAviso: true, relacionados: [], termos: [] }, null);
+  }
+
+   
+  var AMB = ['na-igreja', 'na-familia', 'na-escola', 'no-trabalho'], GERAL = 'acolher-pessoas';
+  var qtd = function (n) { return n === 1 ? '1 conteúdo' : n + ' conteúdos'; };
+  var cartaoSemTempo = function (x, rota, h) { return '<li><a class="leitura-card" href="' + url('/' + rota + '/' + x.slug + '/') + '"><' + h + '>' + esc(x.titulo) + '</' + h + '><p>' + esc(x.resumo) + '</p><span class="leitura-card__pe leitura-card__pe--seta" aria-hidden="true">' + seta() + '</span></a></li>'; };
+  var portasPapel = function (cats) { return '<ul class="comece__lista" role="list">' + cats.map(function (c) { return '<li><a class="comece__passo" href="' + url('/na-pratica/' + c.slug + '/') + '"><span class="comece__num comece__num--ico" aria-hidden="true">' + ico(ICONES[c.icone] ? c.icone : 'livro') + '</span><span class="comece__info"><strong>' + esc(c.nome) + '</strong><span>' + qtd(c.conteudos.length) + '</span></span>' + seta() + '</a></li>'; }).join('') + '</ul>'; };
+  function catP(PR, s) { return (PR.categorias || []).filter(function (x) { return x.slug === s; })[0] || null; }
+  function pratica(PR) {
+    var X = FX.pratica;
+    var cats = AMB.map(function (s) { return catP(PR, s); }).filter(Boolean).concat((PR.categorias || []).filter(function (c) { return AMB.indexOf(c.slug) < 0 && c.conteudos.length; }));
+    var portas = AMB.concat([GERAL]).map(function (s) { return catP(PR, s); }).filter(Boolean);
+    return { titulo: X.titulo, resumo: X.resumo, atual: 'pratica', aqui: 'pratica', corpo: introLista({ titulo: X.titulo, trilha: trilha([['Início', 'index.html']], X.titulo),
+      texto: '<p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(X.resumo).replace(/: (.+)$/, ': <strong>$1</strong>') + '</p>\n'
+        + '    <p class="principio"><span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span><span>' + esc(X.princ) + '</span></p>',
+      acoes: '<a class="botao" href="#temas">Ver ' + esc(X.tTodos.charAt(0).toLowerCase() + X.tTodos.slice(1)) + '</a><a class="link-seta" href="' + url(X.pontes[0].href) + '">' + esc(X.pontes[0].botao) + seta() + '</a>',
+      papelTitulo: X.tPortas, papel: portasPapel(portas) }) + '\n'
+      + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+      + '  <h2 class="titulo-secao" id="temas" tabindex="-1">' + esc(X.tTodos) + '</h2>\n'
+      + '  <nav class="atalhos" aria-label="Ir para um grupo de conteúdos"><ul role="list">' + cats.map(atalho).join('') + '</ul></nav>\n'
+      + '  <div class="indice">' + cats.map(function (c, i) { return abreGrupo(c, i) + '<div class="categoria__topo">' + luzinha(ICONES[c.icone] ? c.icone : 'livro') + '<div><h3 id="cat-' + c.slug + '" tabindex="-1">' + esc(c.nome) + '</h3><p>' + esc(c.descricao) + '</p></div></div><ul class="indice__lista" role="list">' + (CX ? cartoesDoGrupo(c, i, 'na-pratica', true, 'h4', false) : c.conteudos.map(function (x) { return cartaoSemTempo(x, 'na-pratica', 'h4'); }).join('')) + '</ul></section>'; }).join('\n') + '</div>\n'
+      + '</div></div>\n'
+      + '<section class="secao secao--branca" aria-labelledby="explore">' + onda + '<div class="container">\n'
+      + '  <h2 class="titulo-secao" id="explore">' + esc(X.tExp) + '</h2>\n'
+      + '  <ul class="leituras leituras--4" role="list">' + X.explore.map(function (x) { return '<li><a class="leitura-card leitura-card--ico" href="' + url(x.href) + '">' + luzinha(ICO_EXPLORE[x.href] || 'livro') + '<h3>' + esc(x.titulo) + '</h3><p>' + esc(x.texto) + '</p><span class="leitura-card__pe leitura-card__pe--seta" aria-hidden="true">' + seta() + '</span></a></li>'; }).join('') + '</ul>\n'
+      + '  ' + ponteAzul(X.pontes[0], 'ponte-1', true) + '\n'
+      + '  ' + ponteAzul(X.pontes[1], 'ponte-2') + '\n'
+      + '</div></section>' };
+  }
+  function ambiente(PR, s) {
+    var c = catP(PR, s); if (!c) return null;
+    var X = FX.ambientes, ehGeral = s === GERAL, nomeMin = c.nome.charAt(0).toLowerCase() + c.nome.slice(1);
+    var titulo = 'Inclusão ' + nomeMin;
+    var outros = AMB.filter(function (x) { return x !== s; }).map(function (x) { return catP(PR, x); }).filter(Boolean), geral = ehGeral ? null : catP(PR, GERAL);
+    var pon = ehGeral ? FX.pratica.pontes.filter(function (p) { return p.href === '/entenda/'; }) : (X.pontes[s] || []);
+    var ck = s === 'na-igreja' ? X.ck : null, n = c.conteudos.length;
+    return { titulo: titulo, resumo: c.descricao, atual: 'pratica', aqui: ehGeral ? 'pratica' : 'pratica-' + s, corpo: introLista({ titulo: titulo,
+      trilha: trilha([['Início', 'index.html'], [FX.pratica.titulo, '/na-pratica/']], c.nome, false),
+      texto: '<p class="intro__texto pagina-topo__resumo">' + esc(c.descricao) + '</p>',
+      acoes: '<a class="botao" href="#conteudos">' + (n === 1 ? 'Ver o conteúdo' : 'Ver os ' + n + ' conteúdos') + '</a>',
+      papelTitulo: (X.outros && X.outros[s]) || X.tOutros, papel: portasPapel(outros) }) + '\n'
+      + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+      + '  <h2 class="sr-only" id="conteudos" tabindex="-1">Conteúdos</h2>\n'
+      + '  <ul class="leituras leituras--3 ambiente__lista' + (n === 4 ? ' ambiente__lista--2' : '') + '" role="list">' + (CX ? cartoesDoGrupo(c, (PR.categorias || []).indexOf(c), 'na-pratica', true, 'h3', true) : c.conteudos.map(function (x) { return cartaoSemTempo(x, 'na-pratica', 'h3'); }).join('')) + '</ul>\n'
+      + '  ' + (ck ? ponteAzul(ck, 'ck-chamada') : '') + '\n'
+      + '  ' + (geral ? '<section class="ambiente__geral" aria-labelledby="geral-titulo"><h2 class="titulo-secao" id="geral-titulo">' + esc(X.tGeral) + '</h2><p class="ambiente__texto">' + esc(geral.descricao) + '</p><ul class="leituras leituras--3" role="list">' + (CX ? cartoesDoGrupo(geral, (PR.categorias || []).indexOf(geral), 'na-pratica', true, 'h3', true) : geral.conteudos.map(function (x) { return cartaoSemTempo(x, 'na-pratica', 'h3'); }).join('')) + '</ul></section>' : '') + '\n'
+      + '</div></div>\n'
+      + (pon.length ? '<section class="secao secao--branca">' + onda + '<div class="container pontes-fim">\n'
+        + '  ' + pon.map(function (p, i) { return ponteAzul(p, 'ponte-' + (i + 1), pon.length > 1 && i === 0); }).join('\n  ') + '\n'
+        + '</div></section>' : '') };
+  }
+
+   
+  var semAcento = function (t) { return String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+  function glossario(G) {
+    var X = FX.glossario, termos = G.termos || [], cats = G.categorias || [];
+    var palavra = X.palavra || 'termos', conta = termos.length + ' ' + (termos.length === 1 ? palavra.replace(/s$/, '') : palavra);
+    var ordem = termos.slice().sort(function (a, b) { return a.termo.localeCompare(b.termo, 'pt-BR', { sensitivity: 'base' }); });
+    var letraDe = function (t) { var l = semAcento(t.termo).charAt(0).toUpperCase(); return /^[A-Z0-9]$/.test(l) ? l : '#'; }, letras = [];
+    var idLetra = function (l) { return 'letra-' + (l === '#' ? 'outros' : l.toLowerCase()); };
+    ordem.forEach(function (t) { var l = letraDe(t); if (letras.indexOf(l) < 0) letras.push(l); });
+    var corCat = function (c) { return ['azul', 'vermelho', 'verde', 'violeta'][Math.max(0, cats.indexOf(c)) % 4]; };
+    var card = function (t) { return '<li data-filtro="' + esc(t.categoria) + '"><a class="leitura-card termo-card" href="' + url('/glossario/' + t.id + '/') + '"><h4>' + esc(t.termo) + '</h4>' + (t.nomeCompleto ? '<p class="termo-card__completo">' + esc(t.nomeCompleto) + '</p>' : '') + '<p>' + esc(t.explicacaoSimples) + '</p><span class="leitura-card__pe"><span class="termo-cat termo-cat--' + corCat(t.categoria) + '">' + esc(t.categoria) + '</span>' + seta() + '</span></a></li>'; };
+    var catCx = function (c) { return (CX && CX.categoria[c]) || { ico: CX && CX.icones['users-round'] ? 'users-round' : '', tema: '' }; };
+    if (CX) card = function (t) { var k = catCx(t.categoria), arte = k.ico ? cxArte('glossario/' + t.id, k.ico, false, false) : ''; return '<li data-filtro="' + esc(t.categoria) + '"><a class="leitura-card termo-card leitura-card--revista' + semDesenho(arte) + '" href="' + url('/glossario/' + t.id + '/') + '"' + (k.tema ? ' data-tema="' + k.tema + '"' : '') + '>' + arte + corpoCx(arte, '<div class="cx-cab"><h4>' + silabasCartao(esc(t.termo)) + '</h4><span class="leitura-card__etiqueta">' + esc(t.categoria) + '</span></div>') + (t.nomeCompleto ? '<p class="termo-card__completo">' + esc(t.nomeCompleto) + '</p>' : '') + '<p>' + esc(t.explicacaoSimples) + '</p><span class="leitura-card__pe leitura-card__pe--seta" aria-hidden="true">' + seta() + '</span></div></a></li>'; };
+    var papel = '<section class="papel papel--busca">\n'
+      + '      <div class="so-js" role="search"><h2 class="papel__titulo"><label for="busca-glossario">' + esc(X.rotBusca) + '</label></h2>\n'
+      + '      <div class="busca">' + ico('b-lupa') + '<input id="busca-glossario" class="busca__campo" type="search" placeholder="' + esc(X.dica) + '" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="lista-termos" data-busca-lista="lista-termos" data-busca-ir="termos-t"></div>\n'
+      + '      <p class="busca__conta" role="status" data-conta="lista-termos" data-um="' + esc(palavra.replace(/s$/, '')) + '" data-varios="' + esc(palavra) + '">' + esc(conta) + '</p></div>\n'
+      + '      <nav class="letras" id="letras" aria-label="Ir para a letra"><ul role="list">' + letras.map(function (l) { return '<li><a href="#' + idLetra(l) + '">' + esc(l) + '</a></li>'; }).join('') + '</ul></nav>\n'
+      + '    </section>';
+    return { titulo: X.titulo, resumo: X.resumo, atual: '', aqui: 'glossario', corpo: introLista({ titulo: X.titulo, trilha: trilha([['Início', 'index.html']], X.titulo),
+      texto: '<p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(X.resumo).replace(/(de forma .+)$/, '<strong>$1</strong>') + '</p>',
+      acoes: '<a class="botao" href="#termos-t">Ver ' + esc(X.todosT.toLowerCase()) + ' os ' + esc(palavra) + '</a>', papelInteiro: papel }) + '\n'
+      + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+      + '  <h2 class="titulo-secao" id="termos-t" tabindex="-1">' + esc(X.todosT) + ' os ' + esc(palavra) + '</h2>\n'
+      + '  <div class="filtro" role="group" aria-label="' + esc(X.rotFiltro) + '" data-lista="lista-termos" hidden>' + [''].concat(cats).map(function (v, i) { return '<button class="filtro__botao" type="button" aria-pressed="' + (i === 0) + '" data-valor="' + esc(v) + '"' + (CX && v && catCx(v).tema ? ' data-tema="' + catCx(v).tema + '"' : '') + '>' + esc(v || X.todosT) + '</button>'; }).join('') + '</div>\n'
+      + '  <div class="glossario-lista" id="lista-termos">' + letras.map(function (l) { var k = idLetra(l); return '<section class="letra-grupo" id="' + k + '" data-grupo aria-labelledby="' + k + '-t"><div class="letra-grupo__topo"><h3 class="letra-grupo__titulo" id="' + k + '-t" tabindex="-1">' + esc(l) + '</h3><a class="letra-grupo__voltar" href="#letras">' + ico('b-seta') + '<span class="sr-only">Voltar às </span>Letras</a></div><ul class="leituras leituras--3" role="list">' + ordem.filter(function (t) { return letraDe(t) === l; }).map(card).join('') + '</ul></section>'; }).join('\n') + '</div>\n'
+      + '  <div class="vazio" data-vazio="lista-termos" hidden><p class="vazio__titulo">' + esc(X.vazioT) + '</p><p>' + esc(X.vazioX) + '</p><button class="botao" type="button" data-limpar="lista-termos">' + esc(X.limpar) + '</button></div>\n'
+      + '</div></div>\n'
+      + fimEntenda('ponte-glossario') };
+  }
+
+   
+  var ICO_MAT = { 'rotina-visual': 'l-calendar-days', 'prancha-comunicacao': 'conversa', 'checklist-igreja-inclusiva': 'l-clipboard-check',
+    'ficha-de-acolhimento': 'l-file-text', 'roteiro-visual-do-culto': 'l-route', 'cartoes-comunicacao-culto': 'l-pointer',
+    'guia-voluntarios-ministerio-infantil': 'l-heart-handshake', 'placas-inclusao': 'l-signpost', 'termometro-das-emocoes': 'l-thermometer',
+    'quadro-primeiro-depois': 'l-columns-2', 'cartao-como-me-ajudar': 'l-id-card', 'conheca-o-aluno': 'l-backpack',
+    'checklist-sala-inclusiva': 'l-clipboard-check', 'cartaz-como-falar': 'aspas' };
+  var COR_MAT = ['azul', 'vermelho', 'verde', 'violeta'];
+  function materiais(MD) {
+    var X = FX.materiais, M = (MD && MD.materiais) || [];
+    var itensM = M.map(function (x, i) {
+      var arq = String(x.link || '').split('/').pop().replace(/\.pdf$/, ''), ids = X.publicos[arq] || [];
+      var pubs = X.cats.filter(function (k) { return ids.indexOf(k.id) > -1; });
+      return { x: x, arq: arq, pubs: pubs, cor: COR_MAT[i % 4], pg: Math.min(3, Math.max(1, parseInt(x.paginas, 10) || 1)) };
+    });
+    var qtdM = function (n) { return n === 1 ? '1 material' : n + ' materiais'; };
+    var conta = function (k) { return itensM.filter(function (y) { return y.pubs.indexOf(k) > -1; }).length; };
+    var card = function (y) {
+      var x = y.x, id = 'mat-' + y.arq;
+      var como = y.arq === 'checklist-igreja-inclusiva' ? negrito(x.comoUsar).replace('versão interativa', '<a href="' + url('/checklist/') + '">versão interativa</a>') : negrito(x.comoUsar);
+      return '<li data-filtro="' + esc(y.pubs.map(function (k) { return k.nome; }).join('|')) + '"><article class="mat mat--' + y.cor + '" aria-labelledby="' + id + '">\n'
+        + '    <div class="mat__topo"><span class="mat__papel mat__papel--' + y.pg + '" aria-hidden="true"><i></i><i></i><span class="mat__folha">' + ico(ICO_MAT[y.arq] || 'l-file-text') + '</span></span><div><h3 class="mat__titulo" id="' + id + '">' + negrito(x.titulo) + '</h3><p class="mat__formato"><span class="sr-only">' + esc(X.dts[1]) + ': </span>' + esc(x.formato) + ', ' + esc(x.paginas) + '</p></div></div>\n'
+        + '    <p class="mat__texto">' + negrito(x.descricao) + '</p>\n'
+        + '    <div class="mat__serve"><p class="mat__rotulo">' + ico('l-lightbulb') + esc(X.rot[0]) + '</p><p>' + negrito(x.paraQue) + '</p></div>\n'
+        + '    <p class="mat__para"><strong>' + esc(X.dts[0]) + ':</strong> ' + negrito(x.publico) + '</p>\n'
+        + '    <details class="mat__como"><summary>' + ico('l-scissors') + '<span>' + esc(X.rot[1]) + '</span>' + ico('l-chevron-down', 'mat__seta') + '</summary><p>' + como + '</p></details>\n'
+        + '    <a class="botao mat__baixar" href="' + esc(x.link) + '" target="_blank" rel="noopener noreferrer">' + ico('baixar') + esc(X.baixar) + '<span class="sr-only">: ' + esc(aspas(x.titulo)) + ' (abre em nova aba)</span></a>\n'
+        + '  </article></li>';
+    };
+    var portas = '<ul class="comece__lista" role="list">' + X.cats.map(function (k) { return '<li><a class="comece__passo" href="#materiais-t" data-filtrar="lista-materiais" data-valor="' + esc(k.nome) + '"><span class="comece__num comece__num--ico" aria-hidden="true">' + ico(k.icone) + '</span><span class="comece__info"><strong>' + esc(k.nome) + '</strong><span>' + qtdM(conta(k)) + '</span></span>' + seta() + '</a></li>'; }).join('') + '</ul>';
+    return { titulo: X.titulo, resumo: X.resumo, atual: '', aqui: 'materiais', corpo: introLista({ titulo: X.titulo, trilha: trilha(X.trilha, X.titulo),
+      texto: '<p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(X.resumo).replace(/(em casa, na igreja e na escola\.)$/, '<strong>$1</strong>') + '</p>',
+      acoes: '<a class="botao" href="#materiais-t">Ver os ' + itensM.length + ' materiais</a>',
+      papelTitulo: X.dts[0], papel: portas }) + '\n'
+      + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+      + '  <h2 class="titulo-secao" id="materiais-t" tabindex="-1">' + esc(X.todosM) + '</h2>\n'
+      + '  <p class="secao__apoio">' + esc(X.princ) + '</p>\n'
+      + '  <div class="filtro" role="group" aria-label="' + esc(X.rotAbas) + '" data-lista="lista-materiais" data-um="material" data-varios="materiais" hidden>' + [{ nome: '' }].concat(X.cats).map(function (k, i) { return '<button class="filtro__botao" type="button" aria-pressed="' + (i === 0) + '" data-valor="' + esc(k.nome) + '">' + esc(k.nome || 'Todos') + '</button>'; }).join('') + '</div><p class="sr-only" role="status" data-filtro-status></p>\n'
+      + '  <ul class="mats" id="lista-materiais" role="list">' + itensM.map(card).join('\n  ') + '</ul>\n'
+      + '  <div class="aviso mats__nota">' + ico('info') + '<p>' + esc(X.nota) + '</p></div>\n'
+      + '</div></div>\n'
+      + fimEntenda('ponte-materiais') };
+  }
+
+   
+  var T_PEDIDO = { nome: 'Seu nome', contato: 'WhatsApp ou e-mail', dicaContato: 'Para WhatsApp, inclua o DDD. Ex.: (11) 99999-9999',
+    inst: 'Escola, igreja ou instituição', cidade: 'Cidade', data: 'Data desejada', tema: 'Tema ou assunto de interesse',
+    dicaTema: 'Pode ser um dos temas acima ou outro assunto ligado à inclusão.', msg: 'Mensagem',
+    dicaMsg: 'Conte o público (faixa de idade ou série), quantas pessoas e quanto tempo. Não escreva nomes nem dados de saúde de crianças ou de outras pessoas.',
+    obrig: ' (obrigatório)', opc: ' (opcional)', avisoT: 'Como usamos seus dados',
+    aviso1: 'Seus dados servem só para responder a este pedido. Quem recebe é ',
+    aviso2: ', responsável pelo Projeto Luz da Inclusão: o pedido fica numa planilha privada e chega a ele por e-mail. Nada aparece no site e nada é vendido nem passado a outras pessoas. ',
+    aviso3: 'Se o pedido já estiver encerrado, o nome e o contato saem da planilha 12 meses depois do envio. O resto do pedido e o e-mail ficam guardados até você pedir para apagar.',
+    aviso4: 'Para ver, corrigir ou apagar seus dados quando quiser, ', aviso5: 'escreva para ', priv: 'Leia a Privacidade',
+    consent: 'Li o aviso acima e autorizo o uso destes dados só para responderem a este pedido.', isca: 'Não preencha este campo', enviar: 'Enviar pedido',
+    eNome: 'Informe seu nome.', eContato: 'Informe um WhatsApp com DDD ou um e-mail válido.', eInst: 'Informe o nome da escola, igreja ou instituição.',
+    eConsent: 'Para enviar, autorize o uso dos dados para o retorno do pedido.', eGeral: 'Confira os campos destacados.', formato: 'Formato' };
+  function palestras(P) {
+    var X = FX.palestras, c = CFG, T = T_PEDIDO, EMAIL = emailDe();
+    var h2 = X.h2, tObj = h2[0], tPub = h2[1], tComo = h2[2], tQuem = h2[3], tTemas = h2[4], tOnde = h2[5], tPedido = h2[6];
+    var paras = function (t) { return String(t || '').split(/\n+/).map(function (x) { return x.trim(); }).filter(Boolean); };
+    var luzJunto = function (h) { return h.replace('Luz da Inclusão', '<span class="junto">Luz da Inclusão</span>'); };
+    var nome = c.PALESTRANTE_NOME || '', como = paras(c.PALESTRAS_COMO_FUNCIONA);
+    var publicos = String(c.PALESTRAS_PUBLICOS || '').split('|').map(function (s) { return s.trim(); }).filter(Boolean);
+    var lista = (P && P.palestras) || [], feitas = (P && P.realizadas) || [];
+    var cartao = function (i, ic, t, corpo) { return '<li class="proposito proposito--' + i + '"><div class="proposito__topo">' + luzinha(ic) + '<h2 class="proposito__titulo">' + esc(t) + '</h2></div>' + corpo + '</li>'; };
+    var dado = function (dt, dd, cls) { return '<div><dt>' + esc(dt) + '</dt><dd' + (cls ? ' class="' + cls + '"' : '') + '>' + dd + '</dd></div>'; };
+    var palestra = function (p) { var temas = p.temas || []; return '<li class="mensagem palestra"><div class="mensagem__capa">' + DECO_NOITE + '<h3>' + esc(p.titulo) + '</h3>' + ico('microfone') + '</div><div class="mensagem__corpo">' + paras(p.descricao).map(function (x) { return '<p>' + negrito(x) + '</p>'; }).join('') + '\n'
+      + '    <dl class="palestra__dados">' + (p.publico ? dado(X.dts[0], esc(p.publico)) : '') + (p.formato ? dado(T.formato, esc(p.formato)) : '') + (temas.length ? dado(X.dts[1], '<ul role="list">' + temas.map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul>', 'mensagem__temas') : '') + '</dl>\n'
+      + '    <a class="botao palestra__pedir" href="#solicitar" data-pedir="' + esc(p.titulo) + '">' + esc(X.pedir) + '<span class="sr-only">: ' + esc(p.titulo) + '</span></a></div></li>'; };
+    var realizada = function (r) { return '<li class="onde__item"><h3>' + esc(r.instituicao) + '</h3>' + (r.cidade || r.data ? '<p class="acao__meta">' + (r.cidade ? '<span>' + ico('l-map-pin') + '<span class="sr-only">Cidade: </span>' + esc(r.cidade) + '</span>' : '') + (r.data ? '<span>' + ico('l-calendar-days') + '<span class="sr-only">Data: </span>' + esc(r.data) + '</span>' : '') + '</p>' : '') + (r.tema ? '<p class="acao__categoria"><span class="sr-only">Tema: </span>' + esc(r.tema) + '</p>' : '') + paras(r.descricao).map(function (x) { return '<p>' + negrito(x) + '</p>'; }).join('') + '</li>'; };
+    var erro = function (id) { return '<p class="campo__erro" id="' + id + '-erro" hidden>' + ico('info') + '<span></span></p>'; };
+    var campo = function (id, rot, ctrl, o) { o = o || {}; return '<div class="campo' + (o.cls ? ' ' + o.cls : '') + '"><label class="campo__rotulo" for="' + id + '">' + esc(rot) + '<span class="' + (o.erro ? 'campo__obrigatorio' : 'campo__opcional') + '">' + esc(o.erro ? T.obrig : T.opc) + '</span></label>' + (o.dica ? '<p class="campo__dica" id="' + id + '-dica">' + esc(o.dica).replace(/\(\d{2}\) [\d-]+/, function (x) { return '<span class="junto">' + x + '</span>'; }) + '</p>' : '') + ctrl('id="' + id + '" class="campo__controle" aria-describedby="' + (o.dica ? id + '-dica ' : '') + id + '-erro"' + (o.erro ? ' aria-required="true" data-erro="' + esc(o.erro) + '"' : '')) + erro(id) + '</div>'; };
+    var campos = [
+      campo('f-nome', T.nome, function (a) { return '<input type="text" ' + a + ' maxlength="120" autocomplete="name">'; }, { erro: T.eNome }),
+      campo('f-contato', T.contato, function (a) { return '<input type="text" ' + a + ' maxlength="160" autocomplete="on">'; }, { erro: T.eContato, dica: T.dicaContato }),
+      campo('f-instituicao', T.inst, function (a) { return '<input type="text" ' + a + ' maxlength="160" autocomplete="organization">'; }, { erro: T.eInst }),
+      campo('f-cidade', T.cidade, function (a) { return '<input type="text" ' + a + ' maxlength="120" autocomplete="address-level2">'; }, { cls: 'campo--curto' }),
+      campo('f-data', T.data, function (a) { return '<input type="date" ' + a + '>'; }, { cls: 'campo--curto' }),
+      campo('f-tema', T.tema, function (a) { return '<textarea ' + a + ' rows="3" maxlength="160"></textarea>'; }, { dica: T.dicaTema }),
+      campo('f-mensagem', T.msg, function (a) { return '<textarea ' + a + ' rows="4" maxlength="2000"></textarea>'; }, { dica: T.dicaMsg })
+    ].join('\n      ');
+    var avisoDados = '<div class="aviso-dados" id="f-aviso-dados">' + ico('cadeado') + '<div><p class="aviso-dados__titulo">' + esc(T.avisoT) + '</p><p>' + esc(T.aviso1 + X.responsavel + T.aviso2 + T.aviso3).replace('12 meses', '12\u00a0meses') + '</p><p>' + esc(T.aviso4 + T.aviso5) + (EMAIL ? '<a href="mailto:' + esc(EMAIL) + '">' + esc(EMAIL).replace('@', '@<wbr>') + '</a>' : '') + '. <a href="' + url('/privacidade/') + '">' + esc(T.priv) + '</a>.</p></div></div>';
+    var abertura = luzJunto(esc(c.PALESTRAS_TEXTO || '')).replace('informação e conscientização', '<span class="grifo">informação e conscientização</span>');
+    return { titulo: X.titulo, resumo: X.resumo, atual: 'palestras', aqui: 'palestras', corpo: '<section class="intro intro--capa" aria-labelledby="titulo"><div class="container intro__grade">\n'
+      + '  <div class="intro__conteudo">\n'
+      + '    ' + trilha([['Início', 'index.html']], X.titulo) + '\n'
+      + '    <h1 class="titulo-pag" id="titulo">' + grifoFim(X.titulo) + '</h1>\n'
+      + '    <p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(X.resumo).replace(/(escolas, igrejas, empresas e grupos\.)$/, '<strong>$1</strong>') + '</p>\n'
+      + '    <div class="intro__acoes"><a class="botao" href="#solicitar">' + esc(X.bSol) + '</a><a class="link-seta" href="#temas-t">' + esc(X.bTemas) + seta() + '</a></div>\n'
+      + '  </div>\n'
+      + '  <div class="noite intro__arte">\n'
+      + '    <div class="noite__cartao noite__cartao--pessoa">' + ondas() + lampada('brilho') + '</div>' + faixa + '\n'
+      + '    <a class="selo-f pessoa-selo" href="#quem"><img src="' + rosto() + '" width="360" height="360" alt=""><span class="pessoa-selo__txt"><small>' + esc(tQuem) + '</small> ' + esc(nome) + '</span></a>\n'
+      + '  </div>\n'
+      + '</div></section>\n'
+      + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+      + '  <p class="palestras__abertura">' + abertura + '</p>\n'
+      + '  <ul class="propositos propositos--3" role="list">\n'
+      + '    ' + cartao(1, 'l-sprout', tObj, '<p>' + negrito(c.PALESTRAS_OBJETIVO || '') + '</p>') + '\n'
+      + '    ' + cartao(2, 'pessoas', tPub, '<ul class="valores" role="list">' + publicos.map(function (s, i) { return '<li class="valor valor--' + COR_VALOR[i % 4] + '">' + esc(s) + '</li>'; }).join('') + '</ul>') + '\n'
+      + '    ' + cartao(3, 'l-calendar-days', tComo, como.map(function (x, i) { return '<p>' + (i ? negrito(x) : '<strong>' + negrito(x) + '</strong>') + '</p>'; }).join('')) + '\n'
+      + '  </ul>\n'
+      + '  <h2 class="titulo-secao palestras__titulo" id="temas-t" tabindex="-1">' + esc(tTemas) + '</h2>\n'
+      + '  <ul class="mensagens palestras' + (lista.length === 1 ? ' palestras--uma' : '') + '" role="list">' + lista.map(palestra).join('\n') + '</ul>\n'
+      + '</div>' + onda.replace('class="onda"', 'class="onda onda--pe"') + '</div>\n'
+      + '<section class="secao secao--noite sobre-noite" id="quem" aria-labelledby="quem-t">' + DECO_NOITE + '<div class="container"><div class="quem">\n'
+      + '  <div class="quem__pessoa"><img class="quem__foto" src="' + rosto() + '" width="360" height="360" alt="' + esc(c.PALESTRANTE_FOTO_ALT || '') + '" loading="lazy" decoding="async"><div><h2 class="quem__rotulo" id="quem-t">' + esc(tQuem) + '</h2><p class="quem__nome">' + esc(nome) + '</p></div><div class="quem__bio">' + paras(c.PALESTRANTE_BIO).map(function (b) { return '<p>' + luzJunto(negrito(b)) + '</p>'; }).join('') + '</div><a class="botao botao--branco" href="' + INSTA + '" target="_blank" rel="noopener noreferrer">' + ico('instagram') + esc(X.instaTexto) + fora + '</a></div>\n'
+      + '  ' + (feitas.length ? '<section class="onde" aria-labelledby="onde-t"><h2 id="onde-t">' + esc(tOnde) + '</h2><ul class="onde__lista" role="list">' + feitas.map(realizada).join('') + '</ul></section>' : '') + '\n'
+      + '</div></div></section>\n'
+      + '<section class="secao secao--creme" id="solicitar" aria-labelledby="solicitar-t">' + onda + '<div class="container">\n'
+      + '  <div class="pedido">\n'
+      + '    <div class="pedido__texto"><h2 class="titulo-secao" id="solicitar-t">' + esc(tPedido) + '</h2><p class="secao__apoio">' + negrito(c.SOLICITAR_TEXTO || '') + '</p></div>\n'
+      + '    <div class="pedido__cartao">' + passarinho().replace('<img ', '<img class="pedido__passaro" ') + '\n'
+      + '    <form class="pedido__form" method="dialog" novalidate aria-labelledby="solicitar-t" data-pedido data-erro-geral="' + esc(T.eGeral) + '">\n'
+      + '      ' + campos + '\n'
+      + '      ' + avisoDados + '\n'
+      + '      <div class="campo campo--check"><label class="opcao--check" for="f-consentimento"><input type="checkbox" id="f-consentimento" class="campo__check" aria-describedby="f-aviso-dados f-consentimento-erro" aria-required="true" data-erro="' + esc(T.eConsent) + '"><span>' + esc(T.consent) + '</span></label>' + erro('f-consentimento') + '</div>\n'
+      + '      <div class="campo-isca" aria-hidden="true"><label for="f-site">' + esc(T.isca) + '</label><input type="text" id="f-site" tabindex="-1" autocomplete="off"></div>\n'
+      + '      <div class="form__acoes"><button class="botao botao--seta" type="submit">' + esc(T.enviar) + seta() + '</button><p class="form__status" role="status" aria-live="polite"></p></div>\n'
+      + '    </form></div>\n'
+      + '  </div>\n'
+      + '  ' + ponteAzul(X.ponte[0], 'ponte-pregacoes') + '\n'
+      + '</div></section>' };
+  }
+
+   
+  var CORES_SIMB = /^(#2448B8|#2E9A6B|#FFC83D|#6B3E1F|#3B210F|#E04A3F|#8E44AD|#121633|#0F1B4C|#1B2A6B|#fff)$/i;
+  function desenhoSimb(nome, id) {
+    
+    var D = FX.simbolos.desenhos || {}, d = Object.prototype.hasOwnProperty.call(D, nome) ? D[nome] : null;
+    if (typeof d !== 'string') return null;
+    var svg = d.split('__ID__').join(esc(id)).replace(/var\(--amarelo\)/g, '#FFC83D');
+    var estranhas = (svg.match(/#[0-9A-Fa-f]{3,6}\b|var\([^)]*\)/g) || []).filter(function (x) { return !CORES_SIMB.test(x); });
+    return estranhas.length ? null : svg;
+  }
+  var arteSimb = function (s, id, curto) {
+    var svg = desenhoSimb(s.desenho, id);
+    if (svg) return '<svg viewBox="0 0 64 64" class="simb__svg" focusable="false">' + svg + '</svg>';
+    return ico('l-lightbulb', 'simb__neutro') + (curto || s.desenho !== 'laco-laranja' ? '' : '<span class="simb__legenda">' + esc(FX.simbolos.legendaTdah) + '</span>');
+  };
+  var qtdS = function (n) { return n === 1 ? '1 símbolo' : n + ' símbolos'; };
+  function simbolos(SD) {
+    var X = FX.simbolos, G = (SD && SD.grupos) || [], todos = [];
+    G.forEach(function (g) { todos = todos.concat(g.simbolos); });
+    var gid = function (g) { return 'grupo-' + slug(g.grupo).slice(4); };
+    var bloco = function (s, k, i) { return s[k] ? '<div class="simb__bloco' + (i === 2 ? ' simb__bloco--atencao' : '') + '"><dt>' + (i === 2 ? ico('info') : '') + esc(X.dts[i]) + '</dt><dd>' + negrito(s[k]) + '</dd></div>' : ''; };
+    var card = function (s) { var blocos = ['historia', 'comoUsar', 'atencao'].map(function (k, i) { return bloco(s, k, i); }).join('');
+      return '<li class="simb" id="simbolo-' + esc(s.id) + '"><div class="simb__topo"><span class="simb__arte' + (desenhoSimb(s.desenho, 'x') ? '' : ' simb__arte--sem') + '" aria-hidden="true">' + arteSimb(s, 'g-' + s.id) + '</span><h4 class="simb__nome">' + negrito(s.nome) + '</h4></div>' + (s.significado ? '<p class="simb__texto">' + negrito(s.significado) + '</p>' : '') + (blocos ? '<details class="simb__mais"><summary>' + ico('l-book-open') + '<span>' + esc(X.saiba[0]) + '<span class="sr-only"> sobre ' + esc(aspas(String(s.nome).replace(/\*\*/g, ''))) + '</span></span>' + ico('l-chevron-down', 'simb__seta') + '</summary><dl class="simb__lista">' + blocos + '</dl></details>' : '') + '</li>'; };
+    var papel = '<nav class="papel comece" aria-labelledby="comece"><h2 class="papel__titulo" id="comece">' + esc(X.rotNav) + '</h2><ul class="comece__lista" role="list">' + G.map(function (g) { return '<li><a class="comece__passo" href="#' + gid(g) + '"><span class="comece__num comece__num--arte" aria-hidden="true">' + arteSimb(g.simbolos[0], 'p-' + g.simbolos[0].id, true) + '</span><span class="comece__info"><strong>' + esc(g.grupo) + '</strong><span>' + qtdS(g.simbolos.length) + '</span></span>' + seta() + '</a></li>'; }).join('') + '</ul></nav>';
+    return { titulo: X.titulo, resumo: X.resumo, atual: 'entenda', aqui: 'simbolos', corpo: introLista({ titulo: X.titulo, trilha: trilha(X.trilha, X.titulo),
+      texto: '<p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(X.resumo).replace(/(como usar com respeito\.)$/, '<strong>$1</strong>') + '</p>\n'
+        + '    <p class="principio principio--leve"><span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span><span>' + esc(X.princ).replace(/^([^.]+\.)/, '<strong>$1</strong>') + '</span></p>',
+      acoes: '<a class="botao" href="#simbolos-t">Ver os ' + todos.length + ' símbolos</a>', papelInteiro: papel, cartao: 'noite__cartao--grupos' }) + '\n'
+      + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+      + '  <h2 class="titulo-secao" id="simbolos-t" tabindex="-1">Todos os símbolos</h2>\n'
+      + '  <div class="indice">' + G.map(function (g) { return '<section class="categoria simb-grupo" aria-labelledby="' + gid(g) + '"><div class="categoria__topo"><div><h3 id="' + gid(g) + '" tabindex="-1">' + esc(g.grupo) + '</h3><p>' + qtdS(g.simbolos.length) + '</p></div></div><ul class="simbs" role="list">' + g.simbolos.map(card).join('') + '</ul></section>'; }).join('\n') + '</div>\n'
+      + '</div></div>\n'
+      + '<section class="secao secao--branca">' + onda + '<div class="container pontes-fim">' + ponteAzul(X.ponte[0], 'ponte-glossario') + '</div></section>' };
+  }
+
+   
+  var diaTxt = function (d) { return Number(d) === 1 ? '1º' : String(d); }; 
+  function calendario(DD) {
+    var X = FX.calendario, D = (DD && DD.datas) || [], MESES = X.MESES;
+    var mesMin = function (n) { return MESES[n - 1].toLowerCase(); };
+    var quando = function (x) { return x.periodo === 'Mês' ? X.TODO + mesMin(x.mes) : (x.diaFim ? diaTxt(x.dia) + ' a ' + x.diaFim : diaTxt(x.dia)) + ' de ' + mesMin(x.mes); };
+    var doMes = function (n) { return D.filter(function (x) { return Number(x.mes) === n; }); };
+    var qtdD = function (n) { return n === 0 ? 'sem datas' : n === 1 ? '1 data' : n + ' datas'; };
+    var item = function (x) { return '<li><a class="cal-item' + (x.periodo === 'Mês' ? ' cal-item--campanha cal-item--' + esc(x.cor) : '') + '" href="#data-' + esc(x.id) + '" data-cal-data="' + esc(x.id) + '"' + (x.periodo === 'Mês' ? ' data-cor="' + esc(x.cor) + '"' : ' data-dia="' + esc(x.dia) + '"' + (x.diaFim ? ' data-fim="' + esc(x.diaFim) + '"' : '')) + '><span class="cal-item__quando">' + esc(quando(x)) + '</span><span class="cal-item__titulo">' + esc(x.titulo) + '</span></a></li>'; };
+    var det = function (x) {
+      var q = x.periodo === 'Mês' ? ['Todo o mês', 'de ' + mesMin(x.mes)] : [x.diaFim ? diaTxt(x.dia) + ' a ' + x.diaFim : diaTxt(x.dia), 'de ' + mesMin(x.mes)];
+      var stories = { etiqueta: 'Calendário da inclusão', titulo: x.titulo, texto: x.resumo || '', data: quando(x), nomeArquivo: x.id };
+      return '<article class="cal-det sobre-noite" id="data-' + esc(x.id) + '" aria-labelledby="data-' + esc(x.id) + '-t">' + DECO_NOITE + '<div class="cal-det__topo"><p class="cal-det__quando"><span class="cal-det__num' + (x.periodo === 'Mês' ? ' cal-det__num--mes' : '') + '">' + esc(q[0]) + '</span> <span class="cal-det__mes">' + esc(q[1]) + '</span></p><h3 class="cal-det__titulo" id="data-' + esc(x.id) + '-t" tabindex="-1">' + esc(x.titulo) + '</h3>' + (x.resumo ? '<p class="cal-det__resumo">' + negrito(x.resumo) + '</p>' : '') + '</div><div class="cal-det__papel">' + (x.explicacao ? '<p>' + negrito(x.explicacao) + '</p>' : '') + (x.comoParticipar ? '<p class="cal-det__participar"><strong>' + esc(X.tComo) + '</strong> ' + negrito(x.comoParticipar) + '</p>' : '') + (x.fonte ? '<p class="cal-det__fonte">' + esc(X.tRef) + ' ' + esc(x.fonte) + '</p>' : '') + '</div><button class="botao botao--branco cal-det__stories so-js" type="button" data-stories="' + esc(JSON.stringify(stories)) + '">' + ico('l-image') + esc(X.tStories) + '</button></article>';
+    };
+    var secMes = function (n) { var L = doMes(n); return '<section class="cal-mes" id="mes-' + n + '" data-mes="' + n + '" aria-labelledby="mes-' + n + '-t"><h2 class="cal-mes__nome" id="mes-' + n + '-t" tabindex="-1">' + esc(MESES[n - 1]) + '</h2>' + (L.length ? '<p class="cal-mes__rotulo so-js">' + esc(X.tLista) + '</p><ul class="cal-mes__lista" role="list">' + L.map(item).join('') + '</ul><div class="cal-mes__datas">' + L.map(det).join('') + '</div>' : '<p class="cal-mes__sem">' + esc(X.SEM) + '</p>') + '</section>'; };
+    var papel = '<nav class="papel comece" aria-labelledby="comece"><h2 class="papel__titulo" id="comece">' + esc(X.rotMes) + '</h2><ul class="ano-meses" role="list">' + MESES.map(function (nome, i) { var n = doMes(i + 1).length;
+      return '<li><a class="ano-mes' + (n ? '' : ' ano-mes--sem') + '" href="#mes-' + (i + 1) + '" data-cal-mes="' + (i + 1) + '"><span class="ano-mes__nome" aria-hidden="true">' + esc(nome.slice(0, 3)) + '</span><span class="sr-only">' + esc(nome) + ': </span>' + (n ? '<span class="ano-mes__pontos" aria-hidden="true">' + new Array(n + 1).join('<i></i>') + '</span>' : '') + '<span class="ano-mes__qtd">' + qtdD(n) + '</span></a></li>'; }).join('') + '</ul></nav>';
+    var anoLista = '<details class="cal-ano so-js" id="ano"><summary>' + ico('l-list') + '<span>' + esc(X.tAno) + '</span>' + ico('l-chevron-down', 'cal-ano__seta') + '</summary><ol class="cal-ano__lista" role="list">' + MESES.map(function (nome, i) { var L = doMes(i + 1);
+      return L.length ? '<li><p class="cal-ano__mes">' + esc(nome) + '</p><ul role="list">' + L.map(function (x) { return '<li><a href="#data-' + esc(x.id) + '" data-cal-data="' + esc(x.id) + '"><strong>' + esc(quando(x)) + ':</strong> ' + esc(x.titulo) + '</a></li>'; }).join('') + '</ul></li>' : ''; }).join('') + '</ol></details>';
+    return { titulo: X.titulo, resumo: X.resumo, atual: 'entenda', aqui: 'calendario', corpo: introLista({ titulo: X.titulo, trilha: trilha(X.trilha, X.titulo),
+      texto: '<p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(X.resumo).replace(/^([^.]+\.)/, '<strong>$1</strong>') + '</p>',
+      acoes: '<a class="botao" href="#calendario">Ver o calendário</a><a class="link-seta so-js" href="#ano" data-cal-ano>' + esc(X.tAno) + seta() + '</a>', papelInteiro: papel, cartao: 'noite__cartao--meses' }) + '\n'
+      + '<section class="secao secao--creme" id="calendario">' + onda + '<div class="container">\n'
+      + '  <div class="cal" data-cal data-meses="' + esc(JSON.stringify(MESES)) + '" data-semana="' + esc(JSON.stringify(X.SEMANA)) + '" data-semana-longa="' + esc(JSON.stringify(X.SEMANA_LONGA)) + '">\n'
+      + '    <div class="cal__fundo so-js" aria-hidden="true"></div>\n'
+      + '    <button class="cal__seta cal__seta--antes so-js" type="button" data-cal-ir="-1">' + ico('l-chevron-right') + '<span class="sr-only">' + esc(X.setas[0]) + '</span></button>\n'
+      + '    <button class="cal__seta so-js" type="button" data-cal-ir="1">' + ico('l-chevron-right') + '<span class="sr-only">' + esc(X.setas[1]) + '</span></button>\n'
+      + '    <div class="cal__grade so-js" aria-hidden="true"></div>\n'
+      + '    <p class="cal__legenda so-js" aria-hidden="true"><span class="cal__leg-item"><span class="cal__leg cal__leg--data"></span>Data importante</span><span class="cal__leg-item"><span class="cal__leg cal__leg--hoje"></span>Hoje</span></p>\n'
+      + '    <p class="sr-only" role="status" data-cal-status></p>\n'
+      + '    ' + MESES.map(function (x, i) { return secMes(i + 1); }).join('\n    ') + '\n'
+      + '  </div>\n'
+      + '  ' + anoLista + '\n'
+      + '  <div class="aviso cal__nota">' + ico('info') + '<p>' + esc(X.nota) + '</p></div>\n'
+      + '</div></section>\n'
+      + fimEntenda('ponte-calendario') };
+  }
+
+   
+  
+
+  
+  
+  var COR_DESTINO = ['azul', 'verde', 'violeta', 'amarelo', 'vermelho', 'azul', 'violeta', 'verde', 'amarelo'];
+  var ICO_DESTINO = { entenda: 'shapes', 'na-pratica': 'hand-heart', 'fe-e-inclusao': 'church', projeto: 'handshake', palestras: 'users',
+    ministracoes: 'sprout', glossario: 'book-a', simbolos: 'calendar-heart', materiais: 'layers' };
+  var FIG_DESTINO = { 'na-pratica': 'na-pratica/escola-inclusiva' }; 
+  var HOME_TODOS = false; 
+  if (CX && CX.destinos) Object.keys(CX.destinos).forEach(function (d) { FIG_DESTINO[d] = CX.destinos[d]; }); 
+  var PALETA = '<svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/></svg>'; 
+  var rotaDe = function (link) { return String(link || '').replace(/^#\/?/, '').replace(/^\/+|\/+$/g, '').split('/')[0]; };
+  
+
+  var SILABAS_DESTINO = { 'Ministrações': 'Minis&shy;trações', 'Glossário': 'Glos&shy;sário', 'Palestras': 'Pales&shy;tras', 'Materiais': 'Mate&shy;riais' };
+  var silabasDestino = function (h) { return h.replace(/(^|[^\p{L}])(Ministrações|Glossário|Palestras|Materiais)(?!\p{L})/gu, function (m, antes, w) { return antes + SILABAS_DESTINO[w]; }); };
+  function destino(t, i) {
+    var rota = rotaDe(t.link), tema = COR_DESTINO[i % COR_DESTINO.length];
+    
+    var arte = CX ? cxArte(FIG_DESTINO[rota] || rota, CX.icones[ICO_DESTINO[rota]] ? ICO_DESTINO[rota] : 'shapes', false, FIGURAS && (!SEM_SIMBOLO || HOME_TODOS) && !!FIG_DESTINO[rota])
+      : '<span class="h-destino__ico" aria-hidden="true">' + luzinha(ICONES[t.icone] ? t.icone : 'luz') + '</span>';
+    var cab = '<div class="cx-cab"><h3>' + silabasDestino(esc(t.titulo)) + '</h3><span class="h-seta" aria-hidden="true">' + seta() + '</span></div>';
+    return '<li' + (/cx-arte--fig/.test(arte) ? ' class="h-destinos__fig"' : '') + '><a class="leitura-card leitura-card--revista' + (CX ? semDesenho(arte) : '') + '" href="' + url(t.link) + '" data-tema="' + tema + '">' + arte
+      + corpoCx(arte, cab) + (t.texto ? '<p>' + esc(t.texto) + '</p>' : '') + '</div></a></li>';
+  }
+  function restoDaHome(H) {
+    var temas = (H.temas || []).filter(function (t) { return t && t.titulo && t.link; });
+    HOME_TODOS = !!CX && temas.length > 0 && temas.every(function (t) { var r = FIG_DESTINO[rotaDe(t.link)]; return !!(r && CX.figuras && CX.figuras[r]); });
+    var novaAba = function (href, cls, txt, icone) { return '<a class="' + cls + '" href="' + url(href) + '" target="_blank" rel="noopener noreferrer">' + (icone ? ico(icone) : '') + txt + fora + '</a>'; };
+    var h = '';
+    if (temas.length) h += '<section class="h-destinos" id="temas" tabindex="-1" aria-labelledby="temas-titulo"><div class="container">\n'
+      + '  <h2 id="temas-titulo" class="titulo-secao">' + esc(CFG.TEMAS_TITULO || 'O que você encontra aqui') + '</h2>'
+      + (CFG.TEMAS_TEXTO ? '<p class="h-intro">' + esc(CFG.TEMAS_TEXTO) + '</p>' : '') + '\n'
+      + '  <ul class="h-destinos__lista" role="list">' + temas.map(destino).join('') + '</ul>\n'
+      + '</div></section>\n';
+    if (CFG.BASE_TEXTO || H.versiculo) h += '<section class="h-base" id="nossa-base" aria-labelledby="base-titulo">' + DECO_NOITE + '<div class="container h-base__grade">\n'
+      + '  <div class="h-base__texto"><h2 id="base-titulo" class="titulo-secao">' + esc(CFG.BASE_TITULO || 'Nossa base') + '</h2>'
+      + (CFG.BASE_TEXTO ? '<p>' + esc(CFG.BASE_TEXTO) + '</p>' : '') + '<a class="botao h-botao-claro" href="' + url('/fe-e-inclusao/') + '">Ler sobre fé e inclusão</a></div>\n'
+      + (H.versiculo ? '  <div class="h-base__versiculo" data-versiculo><span class="h-base__aspas" aria-hidden="true">' + ico('aspas') + '</span></div>\n' : '')
+      + '</div></section>\n';
+    if (luzLigada()) h += '<section class="h-luz" aria-labelledby="h-luz-titulo"><div class="container">\n'
+      + '  <div class="h-luz__cartao"><span class="selo" aria-hidden="true">' + lampPequena() + '</span>'
+      + '<div><h2 id="h-luz-titulo" class="h-luz__titulo">Ficou com alguma dúvida? Pergunte à Luz.</h2><p>A Luz é a assistente do portal: ela responde em linguagem simples e mostra onde ler mais.</p></div>'
+      + '<a class="botao botao--luz" href="#/pergunte">Conversar com a Luz</a></div>\n'
+      + '</div></section>\n';
+    if (CFG.LINK_KIDS) h += '<section class="h-kids" aria-labelledby="kids-titulo">' + DECO_AZUL
+      + '<span class="h-kids__ponto h-kids__ponto--1" aria-hidden="true"></span><span class="h-kids__ponto h-kids__ponto--2" aria-hidden="true"></span><span class="h-kids__ponto h-kids__ponto--3" aria-hidden="true"></span><span class="h-kids__ponto h-kids__ponto--4" aria-hidden="true"></span>'
+      + '<div class="container h-kids__grade">\n'
+      + '  <div class="h-kids__texto"><h2 id="kids-titulo" class="h-kids__titulo">Luz da Inclusão Kids</h2><p class="h-kids__pill">Para as crianças</p><p class="h-kids__lema">Aqui todo mundo tem lugar.</p>'
+      + novaAba(CFG.LINK_KIDS, 'botao h-botao-claro', 'Conhecer o portal Kids') + '</div>\n'
+      + '  <ul class="h-kids__itens" role="list">' + [['l-book-open', 'Histórias'], ['l-gamepad-2', 'Jogos'], [null, 'Colorir'], ['l-scissors', 'Atividades']].map(function (k) {
+        return '<li><span class="h-kids__bola" aria-hidden="true">' + (k[0] ? ico(k[0]) : PALETA) + '</span>' + k[1] + '</li>'; }).join('') + '</ul>\n'
+      + '</div></section>\n';
+    h += '<section class="h-convite" aria-labelledby="convite-titulo"><div class="container">\n'
+      + '  <div class="h-convite__cartao">' + ico('instagram', 'h-convite__decor') + '<div><h2 id="convite-titulo">' + esc(CFG.INSTAGRAM_TITULO || 'Continue essa conversa com a gente.') + '</h2>'
+      + (CFG.INSTAGRAM_TEXTO ? '<p>' + esc(CFG.INSTAGRAM_TEXTO) + '</p>' : '') + '</div>'
+      + (CFG.INSTAGRAM_URL ? novaAba(CFG.INSTAGRAM_URL, 'botao h-botao-claro', 'Conheça nosso Instagram', 'instagram') : '<p class="h-convite__breve">Em breve teremos novidades por aqui.</p>') + '</div>\n'
+      + '</div></section>\n';
+    return h;
+  }
+  
+
+  function inicio(dados) {
+    var I = FX.inicio;
+    var topoI = semPergunte(I.topo).replace('Tudo<span class="sr-only">: ver todas as páginas</span>', 'Tudo<span class="sr-only">: ver todas as páginas e Acessibilidade</span>');
+    return { titulo: I.titulo, resumo: I.resumo, atual: 'inicio', aqui: 'inicio', topoHtml: topoI, corpo: I.main + (dados ? restoDaHome(dados) : ''), cru: true };
+  }
+
+   
+  function aquiDaRota(rota) {
+    var p = String(rota || 'inicio').split('/');
+    if (p[0] === 'glossario') return 'glossario';
+    if (p[0] === 'na-pratica') return p[1] && AMB.indexOf(p[1]) > -1 ? 'pratica-' + p[1] : 'pratica';
+    if (p[0] === 'entenda') return 'entenda';
+    if (p[0] === 'fe-e-inclusao') return 'fe';
+    return p[0];
+  }
+
+   
+  function montar(o, rota, config) {
+    if (config) CFG = config;
+    var corpo = o.cru ? o.corpo : hifenar(idioma(o.corpo));
+    var r = function (h) { return h.replace(/<a href="([^"]+)" aria-current="page"/g, function (m0, href) { return href === '#/' + rota ? m0 : '<a href="' + href + '" aria-current="true"'; }); };
+    return { titulo: o.titulo, descricao: o.resumo, topo: r(o.topoHtml || topo(o.atual)), main: r(corpo), rodape: r(rodape()), tudo: r(painelTudo(o.aqui || o.atual)), barra: !!o.comBarra };
+  }
+
+  var M = {
+    fixos: FX, url: url, esc: esc, ico: ico, aquiDaRota: aquiDaRota, figuras: COM_FIGURA, pessoas: PESSOAS.slice(), ia: IA_CANVA,
+    configurar: function (c) { CFG = c || {}; },
+    paginas: {
+      inicio: inicio, naoEncontrado: naoEncontrado, texto: texto, ministracoes: ministracoes, checklist: checklist, entenda: entenda, pergunte: pergunte, verbete: verbete,
+      privacidade: privacidade, historia: historia, projeto: projeto, pratica: pratica, ambiente: ambiente, glossario: glossario,
+      materiais: materiais, palestras: palestras, simbolos: simbolos, calendario: calendario
+    },
+    montar: montar, topo: topo, rodape: rodape, painelTudo: painelTudo
+  };
+  if (typeof module === 'object' && module.exports) module.exports = M; else raiz.LUZ_MOLDES = M;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+
+;
 /* App */
 
 
@@ -290,7 +1324,7 @@
 
   const MAPA_CORES = {
     COR_AZUL: '--azul', COR_NOITE: '--noite', COR_AMARELO: '--amarelo', COR_VERMELHO: '--vermelho',
-    COR_VERDE: '--verde', COR_LARANJA: '--laranja', COR_CREME: '--creme', COR_TINTA: '--tinta'
+    COR_VERDE: '--verde', COR_CREME: '--creme', COR_TINTA: '--tinta'
   };
 
   function aplicarCores(config) {
@@ -588,21 +1622,24 @@
     );
   }
 
+   
+  function figuraBase(v) {
+    if (!v || !v.texto) return null;
+    const temDetalhes = v.contexto || v.reflexao || v.aplicacao;
+    return h('figure', { class: 'versiculo escuro' },
+      h('blockquote', { class: 'versiculo__texto' }, h('p', null, '“' + v.texto + '”')),
+      h('figcaption', { class: 'versiculo__ref' }, v.referencia),
+      temDetalhes ? h('details', { class: 'versiculo__contexto' },
+        h('summary', null, 'Contexto e reflexão'),
+        v.contexto ? h('p', null, h('strong', null, 'Contexto. '), v.contexto) : null,
+        v.reflexao ? h('p', null, h('strong', null, 'Reflexão. '), v.reflexao) : null,
+        v.aplicacao ? h('p', null, h('strong', null, 'Na prática. '), v.aplicacao) : null
+      ) : null
+    );
+  }
+
   function secaoBase(c, v) {
-    let figura = null;
-    if (v && v.texto) {
-      const temDetalhes = v.contexto || v.reflexao || v.aplicacao;
-      figura = h('figure', { class: 'versiculo escuro' },
-        h('blockquote', { class: 'versiculo__texto' }, h('p', null, '“' + v.texto + '”')),
-        h('figcaption', { class: 'versiculo__ref' }, v.referencia),
-        temDetalhes ? h('details', { class: 'versiculo__contexto' },
-          h('summary', null, 'Contexto e reflexão'),
-          v.contexto ? h('p', null, h('strong', null, 'Contexto. '), v.contexto) : null,
-          v.reflexao ? h('p', null, h('strong', null, 'Reflexão. '), v.reflexao) : null,
-          v.aplicacao ? h('p', null, h('strong', null, 'Na prática. '), v.aplicacao) : null
-        ) : null
-      );
-    }
+    const figura = figuraBase(v);
     return h('section', { class: 'secao base', id: 'nossa-base', 'aria-labelledby': 'base-titulo' },
       h('div', { class: 'container base__grade' },
         h('div', { class: 'base__texto' },
@@ -702,11 +1739,25 @@
     return sub ? id + '/' + sub : id;
   }
 
+  function jaNaTela() {
+    const main = document.getElementById('conteudo');
+    return !!(window.__SITE__ && !/[?&]prerender=1(&|$)/.test(location.search) && main && main.firstElementChild &&
+      !main.querySelector('.estado[role="status"]') && document.documentElement.getAttribute('data-rota') === rotaAtual);
+  }
+
   function concluirRender(no, opcoes) {
     const main = document.getElementById('conteudo');
-    main.replaceChildren(no);
     
-    try { window.dispatchEvent(new CustomEvent('luz:rota', { detail: { caminho: rotaAtual } })); } catch (erro) {   }
+    const novo = window.LUZ && window.LUZ.novo;
+    const carregando = !!(opcoes && opcoes.carregando);
+    const montagem = novo ? novo.antes(no, rotaAtual, main, carregando) : null;
+    main.replaceChildren(no);
+    if (novo) {
+      if (!carregando) novo.depois(montagem, rotaAtual, main, false);
+      else if (!document.getElementById('topo').firstElementChild) novo.depois(null, rotaAtual, main, false);
+    }
+    
+    if (!carregando) { try { window.dispatchEvent(new CustomEvent('luz:rota', { detail: { caminho: rotaAtual } })); } catch (erro) {   } }
     if (opcoes && opcoes.foco) {
       window.scrollTo(0, 0);
       const titulo = main.querySelector('h1');
@@ -736,7 +1787,8 @@
     }
 
     if (resultado && typeof resultado.then === 'function') {
-      concluirRender(estado({ carregando: true, titulo: 'Estamos preparando essa luz. 💡' }), { foco: false });
+      
+      if (!jaNaTela()) concluirRender(estado({ carregando: true, titulo: 'Estamos preparando essa luz. 💡' }), { foco: false, carregando: true });
       if (opcoes && opcoes.foco) window.scrollTo(0, 0);
       resultado
         .then(function (no) { if (token === tokenRender) concluirRender(no, opcoes); })
@@ -768,7 +1820,16 @@
         renderizar(rotaDe(e && e.location ? e.location.hash : ''), { foco: true });
       });
       google.script.url.getLocation(function (local) {
-        renderizar(rotaDe(local.hash), { foco: false });
+        const rota = rotaDe(local.hash);
+        const novo = window.LUZ && window.LUZ.novo;
+        
+        if (novo && novo.jaMontada(rota)) {
+          rotaAtual = rota;
+          novo.ligarMontada(rota);
+          try { window.dispatchEvent(new CustomEvent('luz:rota', { detail: { caminho: rota } })); } catch (erro) {   }
+          return;
+        }
+        renderizar(rota, { foco: false });
       });
     } else {
       window.addEventListener('hashchange', function () {
@@ -807,6 +1868,7 @@
   
 
   function mostrarErro() {
+    if (window.LUZ && window.LUZ.novo) window.LUZ.novo.erro(); 
     montarTopo();
     document.getElementById('conteudo').replaceChildren(estado({
       nivel: 'h1',
@@ -837,9 +1899,12 @@
 
   function iniciar() {
     if (!DADOS) { mostrarErro(); return; }
-    aplicarCores(DADOS.config);
-    montarTopo();
-    montarRodape();
+    
+    if (!(window.LUZ && window.LUZ.novo)) {
+      aplicarCores(DADOS.config);
+      montarTopo();
+      montarRodape();
+    }
     registrarOuvintes();
     iniciarRoteador();
   }
@@ -859,10 +1924,15 @@
     slug: slug,
     normalizar: normalizar,
     registrarView: registrarView,
+    obterView: function (id) { return VIEWS[id]; },
+    rotaAtual: function () { return rotaAtual; },
     navegar: function (caminho) { if (/^[a-z0-9-]{1,40}(\/[a-z0-9-]{1,80})?$/.test(caminho)) navegar(caminho); },
     lampada: lampada,
     fecharMenu: fecharMenu,
     config: function () { return DADOS ? DADOS.config : {}; },
+     
+    dadosInicio: function () { return DADOS && DADOS.home ? DADOS.home : {}; },
+    figuraBase: function () { return DADOS ? figuraBase(DADOS.base) : null; },
     iniciar: iniciar
   };
 })();
@@ -2292,7 +3362,7 @@
         laco('url(#' + id + ')') },
       infinito: { bg: '#121633', svg:
         '<defs><linearGradient id="' + id + '" x1="10" y1="0" x2="54" y2="0" gradientUnits="userSpaceOnUse">' +
-        '<stop offset="0" stop-color="#E04A3F"/><stop offset=".25" stop-color="#F28A2E"/><stop offset=".45" stop-color="#FFC83D"/><stop offset=".65" stop-color="#2E9A6B"/><stop offset=".85" stop-color="#2448B8"/><stop offset="1" stop-color="#8E44AD"/></linearGradient></defs>' +
+        '<stop offset="0" stop-color="#E04A3F"/><stop offset=".2" stop-color="#E04A3F"/><stop offset=".2" stop-color="#FFC83D"/><stop offset=".4" stop-color="#FFC83D"/><stop offset=".4" stop-color="#2E9A6B"/><stop offset=".6" stop-color="#2E9A6B"/><stop offset=".6" stop-color="#2448B8"/><stop offset=".8" stop-color="#2448B8"/><stop offset=".8" stop-color="#8E44AD"/><stop offset="1" stop-color="#8E44AD"/></linearGradient></defs>' +
         '<path d="M12 32C12 21 25 21 32 32C39 43 52 43 52 32C52 21 39 21 32 32C25 43 12 43 12 32Z" fill="none" stroke="url(#' + id + ')" stroke-width="7" stroke-linejoin="round"/>' },
       'laco-down': { bg: 'var(--creme-2, #F4EAD5)', svg:
         '<defs><linearGradient id="' + id + '" x1="18" y1="0" x2="46" y2="0" gradientUnits="userSpaceOnUse">' +
@@ -3746,7 +4816,7 @@
     const v = function (nome, padrao) { const x = (st.getPropertyValue('--' + nome) || '').trim(); return /^#[0-9a-f]{3,8}$/i.test(x) ? x : padrao; };
     return {
       azul: v('azul', '#2448B8'), noite: v('noite', '#0F1B4C'), amarelo: v('amarelo', '#FFC83D'),
-      vermelho: v('vermelho', '#E04A3F'), verde: v('verde', '#2E9A6B'), laranja: v('laranja', '#F28A2E'),
+      vermelho: v('vermelho', '#E04A3F'), verde: v('verde', '#2E9A6B'), violeta: v('violeta', '#8A5CD6'),
       creme: v('creme', '#FAF5EA'), tinta: v('tinta', '#121633')
     };
   }
@@ -3829,7 +4899,7 @@
    
   function desenhar(dados) {
     const p = paleta();
-    const cor = p[dados.cor] || p.azul;
+    const cor = p[dados.cor === 'laranja' ? 'violeta' : dados.cor] || p.azul; 
     const c = Object.assign({}, dados, { paleta: p });
     const canvas = document.createElement('canvas');
     canvas.width = W;
@@ -3851,7 +4921,7 @@
     ctx.fillRect(0, 0, W, H);
 
     
-    const faixa = [p.azul, p.amarelo, p.vermelho, p.verde, p.laranja];
+    const faixa = [p.azul, p.amarelo, p.vermelho, p.verde, p.violeta];
     faixa.forEach(function (f, i) {
       ctx.fillStyle = f;
       ctx.fillRect(i * W / 5, 0, W / 5 + 1, 16);
@@ -5035,5 +6105,729 @@
     } catch (erro) {   }
   };
 })(window.LUZ);
+
+;
+/* Portal */
+
+
+
+(function (L) {
+  'use strict';
+  if (!L) return;
+  var d = document, raiz = d.documentElement;
+  var PRE = /[?&]prerender=1(&|$)/.test(location.search);
+  raiz.classList.add('js');
+  function um(s, e) { return (e || d).querySelector(s); }
+  function todos(s, e) { return Array.prototype.slice.call((e || d).querySelectorAll(s)); }
+  function reduz() { return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); }
+  function temRun() { return !PRE && typeof google !== 'undefined' && google.script && google.script.run; }
+  var memoria = {};
+  function ler(k) { try { return JSON.parse(window.localStorage.getItem(k) || 'null'); } catch (e) { return memoria[k] || null; } }
+  function gravar(k, v) { memoria[k] = v; try { window.localStorage.setItem(k, JSON.stringify(v)); } catch (e) {   } }
+   
+  function esc(t) { return String(t === undefined || t === null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function cssVal(t) { return window.CSS && CSS.escape ? CSS.escape(String(t)) : String(t).replace(/["\\]/g, '\\$&'); }
+
+   
+  var CASCA = { A: 1, HEADER: 1, MAIN: 1, FOOTER: 1, SCRIPT: 1, STYLE: 1, LINK: 1, NOSCRIPT: 1, TEMPLATE: 1 };
+  function marcarLegado(n) {
+    if (n.nodeType !== 1 || CASCA[n.tagName] || n.hasAttribute('data-novo') || n.hasAttribute('vw') || n.classList.contains('faixa-cores')) return;
+    n.classList.add('legado');
+  }
+  function vigiarCorpo() {
+    Array.prototype.forEach.call(d.body.children, marcarLegado);
+    new MutationObserver(function (ms) { ms.forEach(function (m) { Array.prototype.forEach.call(m.addedNodes, marcarLegado); }); })
+      .observe(d.body, { childList: true });
+  }
+  if (d.body) vigiarCorpo(); else d.addEventListener('DOMContentLoaded', vigiarCorpo);
+
+   
+  var aoSair = [];
+  function ouvir(alvo, ev, fn, op) { alvo.addEventListener(ev, fn, op); aoSair.push(function () { alvo.removeEventListener(ev, fn, op); }); }
+  function sair() { while (aoSair.length) { try { aoSair.pop()(); } catch (e) {   } } }
+
+   
+  var tudo = null, gatilho = null;
+  function montarTudo(html) {
+    if (tudo) { try { if (tudo.open) tudo.close(); } catch (e) {   } tudo.remove(); tudo = null; }
+    if (!html) return;
+    var t = d.createElement('template');
+    t.innerHTML = String(html).trim();
+    var dlg = t.content.firstElementChild;
+    if (!dlg || dlg.tagName !== 'DIALOG') return;
+    dlg.setAttribute('data-novo', '');
+    d.body.appendChild(dlg);
+    tudo = dlg;
+    if (!dlg.showModal) return;
+    var x = um('[data-fechar]', dlg);
+    if (x) x.addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', function () {
+      var foco = d.activeElement;
+      if (gatilho && gatilho.isConnected && gatilho.offsetParent && (!foco || foco === d.body || dlg.contains(foco))) gatilho.focus();
+    });
+  }
+  function botoesTudo(area) {
+    if (!tudo || !tudo.showModal) return;
+    todos('a[data-tudo]', area).forEach(function (a) {
+      var b = d.createElement('button');
+      b.type = 'button'; b.className = a.className; b.innerHTML = a.innerHTML;
+      b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('data-tudo', '');
+      if (a.hasAttribute('aria-label')) b.setAttribute('aria-label', a.getAttribute('aria-label'));
+      a.replaceWith(b);
+    });
+  }
+  function fecharTudo() { if (tudo && tudo.open) tudo.close(); }
+
+   
+  function vigiarFechamento(painel, origem) {
+    var mo = new MutationObserver(function () {
+      if (!painel.hidden) return;
+      mo.disconnect();
+      var foco = d.activeElement;
+      
+
+      var alvo = origem && origem.isConnected && origem.offsetParent ? origem
+        : todos('#topo [data-a11y], #topo [data-tudo]').filter(function (x) { return !!x.offsetParent; })[0];
+      if (alvo && (!foco || foco === d.body || !foco.offsetParent)) alvo.focus();
+    });
+    mo.observe(painel, { attributes: true, attributeFilter: ['hidden'] });
+  }
+  function abrirA11y(origem) {
+    fecharTudo();
+    var b = um('.a11y-botao');
+    if (!b) return;
+    b.click();
+    var painel = d.getElementById('a11y-painel');
+    if (painel && !painel.hidden) vigiarFechamento(painel, origem);
+  }
+  function avaliar() { fecharTudo(); var b = um('.aval-botao'); if (b) b.click(); }
+  function buscar() { fecharTudo(); if (L.abrirBusca) L.abrirBusca(); }
+  function irPara(alvo) {
+    alvo.scrollIntoView({ block: 'start', behavior: reduz() ? 'auto' : 'smooth' });
+    if (!alvo.hasAttribute('tabindex') && !/^(A|BUTTON|INPUT|SELECT|TEXTAREA|SUMMARY)$/.test(alvo.tagName)) alvo.setAttribute('tabindex', '-1');
+    alvo.focus({ preventScroll: true });
+  }
+
+   
+  var antes = 0, segura = 0;
+  function topoEl() { return d.getElementById('topo'); }
+  function esconder(sim) { var t = topoEl(); if (!t) return; t.classList.toggle('topo--some', sim); raiz.classList.toggle('com-topo', !sim && window.scrollY > 160); }
+
+  var globalLigado = false;
+  function ligarGlobal() {
+    if (globalLigado) return;
+    globalLigado = true;
+    antes = window.scrollY;
+    window.addEventListener('scroll', function () {
+      var y = Math.max(0, window.scrollY), dif = y - antes;
+      if (y <= 160) { antes = y; esconder(false); return; }
+      if (Math.abs(dif) < 10) return;
+      antes = y; esconder(dif > 0 || Date.now() < segura);
+    }, { passive: true });
+    d.addEventListener('focusin', function (e) {
+      var t = topoEl();
+      if (!t || !e.target.closest || e.target.closest('dialog, body > .legado')) return;  
+      if (t.contains(e.target)) { esconder(false); return; }
+      if (window.scrollY > 160) { segura = Date.now() + 1500; esconder(true); return; }
+      requestAnimationFrame(function () { if (window.scrollY <= 160 && e.target.getBoundingClientRect().top < t.offsetHeight) window.scrollTo(0, 0); });
+    });
+    d.addEventListener('click', function (e) {
+      var el = e.target && e.target.closest ? e.target : null;
+      if (!el) return;
+      if (el.closest('a[href^="#"]')) segura = Date.now() + 1500;
+      var b;
+      if ((b = el.closest('button[data-tudo]'))) {
+        if (tudo && tudo.showModal) {
+          gatilho = b; tudo.showModal();
+           
+          var ini = um('.tudo__a11y', tudo);
+          if (ini) ini.focus();
+        }
+        return;
+      }
+      if ((b = el.closest('[data-buscar]'))) { e.preventDefault(); buscar(); return; }
+      if ((b = el.closest('[data-a11y]'))) { e.preventDefault(); abrirA11y(b); return; }
+      
+
+      if ((b = el.closest('.luz-topo__a11y'))) { var pa = d.getElementById('a11y-painel'); if (pa && !pa.hidden) vigiarFechamento(pa, b); return; }
+      if ((b = el.closest('[data-avaliar]'))) { e.preventDefault(); avaliar(); return; }
+       
+      var a = el.closest('a[href^="#"]');
+      if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var h = a.getAttribute('href');
+      if (h.charAt(1) === '/') { e.preventDefault(); fecharTudo(); L.navegar(h.slice(2).replace(/\/+$/, '') || 'inicio'); return; }
+      var alvo = h.length > 1 ? d.getElementById(decodeURIComponent(h.slice(1))) : null;
+      if (alvo) { e.preventDefault(); if (tudo && tudo.contains(a)) fecharTudo(); irPara(alvo); }
+    });
+    window.addEventListener('load', function () { if (window.scrollY > 160) { antes = window.scrollY; esconder(true); } });
+  }
+
+   
+  var semAcento = function (t) { return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u00ad]/g, ''); };
+  function aplicaLista(lista, area) {
+    var v = lista.getAttribute('data-cat') || '', q = semAcento((lista.getAttribute('data-q') || '').trim()), n = 0;
+    todos('[data-filtro]', lista).forEach(function (li) {
+      var ok = (!v || li.getAttribute('data-filtro').split('|').indexOf(v) > -1) && (!q || semAcento(li.textContent).indexOf(q) > -1);
+      li.hidden = !ok; if (ok) n++;
+    });
+    todos('[data-grupo]', lista).forEach(function (g) {
+      g.hidden = !um('[data-filtro]:not([hidden])', g);
+      var atalho = um('a[href="#' + cssVal(g.id) + '"]', area); if (atalho) atalho.parentNode.hidden = g.hidden;
+    });
+    var vazio = um('[data-vazio="' + lista.id + '"]', area); if (vazio) vazio.hidden = n > 0;
+    var conta = um('[data-conta="' + lista.id + '"]', area); if (conta) conta.textContent = n + ' ' + conta.getAttribute(n === 1 ? 'data-um' : 'data-varios');
+    return n;
+  }
+   
+  function mostrarApoio(lista, area, q) {
+    var caixa = um('.lista-apoio[data-de="' + cssVal(lista.id) + '"]', area), t = String(q || '').trim();
+    var crise = !!(t.length > 1 && L.ehCrise && L.cartaoAcolhimento && L.ehCrise(t));
+    if (!crise) { if (caixa) caixa.parentNode.removeChild(caixa); return; }
+    var vazio = um('[data-vazio="' + cssVal(lista.id) + '"]', area); if (vazio) vazio.hidden = true;
+    if (caixa) return;
+    caixa = d.createElement('div');
+    caixa.className = 'legado lista-apoio'; caixa.setAttribute('data-de', lista.id); caixa.setAttribute('role', 'status');
+    caixa.appendChild(L.cartaoAcolhimento({ compacto: true }));
+    lista.parentNode.insertBefore(caixa, lista);
+  }
+  function ligarListas(area) {
+    todos('.filtro', area).forEach(function (f) {
+      var lista = d.getElementById(f.getAttribute('data-lista')), status = f.nextElementSibling;
+      if (!lista) return;
+      f.hidden = false;
+      todos('button', f).forEach(function (b) {
+        b.addEventListener('click', function () {
+          var v = b.getAttribute('data-valor');
+          todos('button', f).forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+          lista.setAttribute('data-cat', v);
+          var n = aplicaLista(lista, area);
+          if (status && status.hasAttribute('data-filtro-status')) status.textContent = (v ? v + ': ' : '') + n + ' ' + f.getAttribute(n === 1 ? 'data-um' : 'data-varios');
+        });
+      });
+    });
+    todos('[data-filtrar]', area).forEach(function (a) {
+      a.addEventListener('click', function () {
+        var v = a.getAttribute('data-valor');
+        todos('.filtro[data-lista="' + a.getAttribute('data-filtrar') + '"] button', area).forEach(function (b) { if (b.getAttribute('data-valor') === v) b.click(); });
+      });
+    });
+    todos('[data-busca-lista]', area).forEach(function (campo) {
+      var lista = d.getElementById(campo.getAttribute('data-busca-lista')), espera;
+      if (!lista) return;
+      var busca = function () {
+        clearTimeout(espera); lista.setAttribute('data-q', campo.value);
+        aplicaLista(lista, area);
+        mostrarApoio(lista, area, campo.value);  
+      };
+      campo.addEventListener('input', function () { clearTimeout(espera); espera = setTimeout(busca, 150); });
+      campo.addEventListener('search', busca);
+      campo.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter') return; e.preventDefault(); busca();
+        var ir = d.getElementById(campo.getAttribute('data-busca-ir')); if (ir) ir.focus();
+      });
+      todos('[data-limpar="' + lista.id + '"]', area).forEach(function (b) {
+        b.addEventListener('click', function () {
+          campo.value = ''; lista.setAttribute('data-q', ''); mostrarApoio(lista, area, '');
+          var tudoBtn = um('.filtro[data-lista="' + lista.id + '"] button[data-valor=""]', area);
+          if (tudoBtn) tudoBtn.click(); else aplicaLista(lista, area);
+          campo.focus();
+        });
+      });
+    });
+  }
+
+   
+  function ligarCalendario(area) {
+    var cal = um('[data-cal]', area);
+    if (!cal) return;
+    var MESES = JSON.parse(cal.getAttribute('data-meses')), SEMANA = JSON.parse(cal.getAttribute('data-semana')), SEMANA_LONGA = JSON.parse(cal.getAttribute('data-semana-longa'));
+    var grade = um('.cal__grade', cal), avisoMes = um('[data-cal-status]', cal), anoLista = um('#ano', area);
+    var hoje = new Date(), mesHoje = hoje.getMonth() + 1, mesCal = mesHoje;
+    var anoDe = function (m) { return m < mesHoje ? hoje.getFullYear() + 1 : hoje.getFullYear(); };
+    var secaoDe = function (m) { return um('#mes-' + m, cal); };
+    var montaGrade = function (m) {
+      var ano = anoDe(m), primeiro = new Date(ano, m - 1, 1).getDay(), total = new Date(ano, m, 0).getDate(), h = '', i, dia, ev, ehHoje;
+      var itens = todos('.cal-item', secaoDe(m));
+      var dias = itens.filter(function (a) { return a.hasAttribute('data-dia'); }), campanhas = itens.filter(function (a) { return a.hasAttribute('data-cor'); });
+      var emDia = function (x) { return dias.filter(function (a) { var ini = Number(a.getAttribute('data-dia')), fim = Number(a.getAttribute('data-fim') || ini); return x >= ini && x <= fim; }); };
+      if (campanhas.length) {
+        h += '<div class="cal__faixas">' + campanhas.map(function (a) {
+          var id = esc(a.getAttribute('data-cal-data'));
+          return '<a class="cal-faixa cal-faixa--' + esc(a.getAttribute('data-cor')) + '" href="#data-' + id + '" tabindex="-1" data-cal-data="' + id + '" data-ids="' + id + '">' + um('.cal-item__titulo', a).innerHTML + '</a>';
+        }).join('') + '</div>';
+      }
+      h += SEMANA.map(function (s, k) { return '<span class="cal__semana" title="' + SEMANA_LONGA[k] + '">' + s + '</span>'; }).join('');
+      for (i = 0; i < primeiro; i++) h += '<span class="cal__vazio"></span>';
+      for (dia = 1; dia <= total; dia++) {
+        ev = emDia(dia); ehHoje = dia === hoje.getDate() && m === mesHoje ? ' cal-dia--hoje' : '';
+        h += ev.length
+          ? '<a class="cal-dia cal-dia--evento' + ehHoje + '" href="#data-' + esc(ev[0].getAttribute('data-cal-data')) + '" tabindex="-1" data-cal-data="' + esc(ev[0].getAttribute('data-cal-data')) + '" data-ids="' + esc(ev.map(function (a) { return a.getAttribute('data-cal-data'); }).join(',')) + '">' + dia + '</a>'
+          : '<span class="cal-dia' + ehHoje + '">' + dia + '</span>';
+      }
+      grade.innerHTML = h;
+    };
+    var marca = function (id, focar) {
+      var sec = secaoDe(mesCal), t;
+      todos('.cal-det', sec).forEach(function (a) { a.hidden = a.id !== 'data-' + id; });
+      todos('.cal-item', sec).forEach(function (a) { if (a.getAttribute('data-cal-data') === id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      todos('[data-ids]', grade).forEach(function (a) { a.classList.toggle('marcado', a.getAttribute('data-ids').split(',').indexOf(id) > -1); });
+      if (focar && (t = um('#data-' + id + '-t', area))) t.focus();
+    };
+    var irMes = function (m, id, focar, anunciar) {
+      mesCal = ((m - 1 + 12) % 12) + 1;
+      todos('.cal-mes', cal).forEach(function (s) { s.hidden = s.getAttribute('data-mes') !== String(mesCal); });
+      var sec = secaoDe(mesCal), nome = um('.cal-mes__nome', sec), itens = todos('.cal-item', sec), dias, prox;
+      nome.textContent = MESES[mesCal - 1] + ' de ' + anoDe(mesCal);
+      avisoMes.textContent = anunciar ? nome.textContent + (itens.length ? ', ' + itens.length + (itens.length === 1 ? ' data' : ' datas') : ', sem datas') : '';
+      montaGrade(mesCal);
+      if (!id && itens.length) {
+        dias = itens.filter(function (a) { return a.hasAttribute('data-dia'); });
+        prox = mesCal === mesHoje ? dias.filter(function (a) { return Number(a.getAttribute('data-fim') || a.getAttribute('data-dia')) >= hoje.getDate(); })[0] : null;
+        id = (prox || dias[0] || itens[0]).getAttribute('data-cal-data');
+      }
+      if (id) marca(id, focar);
+      todos('[data-cal-mes]', area).forEach(function (a) { if (a.getAttribute('data-cal-mes') === String(mesCal)) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    };
+    cal.classList.add('cal--js');
+    cal.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('[data-cal-data]');
+      if (!a || !cal.contains(a)) return;
+      e.preventDefault(); marca(a.getAttribute('data-cal-data'), true);
+    });
+    todos('[data-cal-ir]', cal).forEach(function (b) { b.addEventListener('click', function () { irMes(mesCal + Number(b.getAttribute('data-cal-ir')), null, false, true); }); });
+    todos('[data-cal-mes]', area).forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault(); irMes(Number(a.getAttribute('data-cal-mes')), null, false, false);
+        cal.scrollIntoView({ behavior: reduz() ? 'auto' : 'smooth', block: 'start' });
+        um('.cal-mes__nome', secaoDe(mesCal)).focus({ preventScroll: true });
+      });
+    });
+    if (anoLista) {
+      todos('[data-cal-data]', anoLista).forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          var id = a.getAttribute('data-cal-data'), art = um('#data-' + id, area);
+          if (!art) return;
+          e.preventDefault(); irMes(Number(art.closest('.cal-mes').getAttribute('data-mes')), id, true, false);
+        });
+      });
+      todos('[data-cal-ano]', area).forEach(function (a) { a.addEventListener('click', function () { anoLista.open = true; }); });
+    }
+    irMes(mesHoje, null, false, false);
+  }
+
+   
+  var barraEl = null;
+  function barra(sim) {
+    if (sim && !barraEl) {
+      barraEl = d.createElement('div');
+      barraEl.className = 'progresso'; barraEl.setAttribute('aria-hidden', 'true'); barraEl.setAttribute('data-novo', '');
+      var pular = um('body > .pular');
+      if (pular) pular.after(barraEl); else d.body.insertBefore(barraEl, d.body.firstChild);
+    }
+    if (barraEl) { barraEl.hidden = !sim; barraEl.style.transform = 'scaleX(0)'; }
+    return sim ? barraEl : null;
+  }
+  function ligarGuia(area, comBarra) {
+    var texto = um('.texto', area), b = barra(!!(comBarra && texto));
+    if (b && texto) {
+      var partes = todos('.texto [data-parte]', area), links = todos('.sumario-pc a', area), luz = um('.luz-anda', area), atual = -1, espera = false;
+      var marcar = function () {
+        espera = false;
+        if (!texto.isConnected) return;
+        var y = window.scrollY, alto = window.innerHeight;
+        var ini = texto.getBoundingClientRect().top + y, fim = (um('.texto .aviso', area) || texto).getBoundingClientRect().bottom + y - alto;
+        b.style.transform = 'scaleX(' + Math.max(0, Math.min(1, (y - ini + alto * 0.5) / Math.max(1, fim - ini + alto * 0.5))).toFixed(4) + ')';
+        var i = 0;
+        partes.forEach(function (p, n) { if (p.getBoundingClientRect().top < alto * 0.3) i = n; });
+        if (y + alto >= raiz.scrollHeight - 4) i = Math.max(i, atual);
+        if (i !== atual && links[i]) {
+          if (links[atual]) links[atual].removeAttribute('aria-current');
+          links[i].setAttribute('aria-current', 'true');
+          atual = i;
+        }
+        if (links[atual] && luz) {
+          var a = links[atual], lista = a.closest('ol');
+          luz.style.transform = 'translateY(' + (a.getBoundingClientRect().top - lista.getBoundingClientRect().top + (a.offsetHeight - 32) / 2).toFixed(1) + 'px)';
+          var nav = um('.sumario-pc', area), dif = a.offsetTop - nav.clientHeight + 88;
+          if (nav.scrollHeight > nav.clientHeight + 2) nav.scrollTop = Math.max(0, dif);
+        }
+      };
+      var pedir = function () { if (!espera) { espera = true; requestAnimationFrame(marcar); } };
+      ouvir(window, 'scroll', pedir, { passive: true });
+      ouvir(window, 'resize', pedir);
+      if (d.fonts && d.fonts.ready) d.fonts.ready.then(marcar);
+      marcar();
+    }
+    var caixa = um('.sumario-cel', area);
+    if (caixa) todos('a', caixa).forEach(function (a) { a.addEventListener('click', function () { caixa.open = false; }); });
+    todos('.util', area).forEach(function (u) {
+      var rota = u.getAttribute('data-util') || '', chave = 'luz_util_' + rota, criado = Date.now(), enviando = false;
+      var status = um('.util__status', u), botoes = todos('.util__botoes button', u);
+      botoes.forEach(function (bt, i) {
+        bt.addEventListener('click', function () {
+          botoes.forEach(function (o) { o.setAttribute('aria-pressed', String(o === bt)); });
+          if (enviando) return;
+          if (ler(chave)) { if (status) status.textContent = u.getAttribute('data-obrigado'); return; }  
+          if (!temRun()) { if (status) status.textContent = 'Não foi possível enviar agora.'; return; }
+          enviando = true;
+          google.script.run
+            .withSuccessHandler(function (r) {
+              enviando = false;
+              if (r && r.ok) { gravar(chave, { em: Date.now() }); if (status) status.textContent = u.getAttribute('data-obrigado'); }
+              else if (status) status.textContent = (r && r.message) || 'Não foi possível enviar agora.';
+            })
+            .withFailureHandler(function () { enviando = false; if (status) status.textContent = 'Não foi possível enviar agora.'; })
+            .enviarAvaliacao({ tipo: 'conteudo', pagina: rota, util: i === 0, comentario: '', tempo: Date.now() - criado });
+        });
+      });
+    });
+  }
+
+   
+  function ligarChecklist(area) {
+    var form = um('.ck-form', area);
+    if (!form) return;
+    var areas = todos('.area', form), total = todos('input', form).length, res = um('#resultado', area), ferramenta = um('#checklist', area), n = 0;
+    var voltar = um('[data-voltar]', area), seguir = um('[data-seguir]', area);
+    var pedacos = todos('.pedacos i', area), menu = todos('.ck__areas button', area), luzCk = um('.ck__areas .luz-anda', area);
+    var niveis = JSON.parse(um('#niveis', area).textContent), resultado = null;
+    var feitos = function (a) { return todos('input:checked', a || form).length; };
+    var contar = function () {
+      um('[data-contador]', area).textContent = feitos() + ' de ' + total + ' marcados';
+      menu.forEach(function (b, i) { um('span:last-child', b).textContent = feitos(areas[i]) + ' de ' + todos('input', areas[i]).length; });
+    };
+    var luzAnda = function () {
+      var b = menu[n]; if (!b || !luzCk || !b.offsetHeight) return;
+      luzCk.style.transform = 'translateY(' + (b.closest('li').offsetTop + (b.offsetHeight - 32) / 2) + 'px)';
+    };
+    var mostrar = function (i, focar) {
+      n = Math.max(0, Math.min(areas.length - 1, i));
+      ferramenta.hidden = false; res.hidden = true;
+      areas.forEach(function (a, k) { a.hidden = k !== n; });
+      um('[data-area]', area).textContent = 'Área ' + (n + 1) + ' de ' + areas.length;
+      pedacos.forEach(function (p, k) { p.classList.toggle('feito', k <= n); });
+      menu.forEach(function (b, k) { if (k === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+      voltar.hidden = n === 0;
+      seguir.textContent = n === areas.length - 1 ? 'Ver meu resultado' : 'Continuar';
+      contar(); luzAnda();
+      if (focar) { um('.ck__passo', area).scrollIntoView({ block: 'start', behavior: 'instant' }); um('.area__titulo', areas[n]).focus({ preventScroll: true }); }
+    };
+    var no = function (tag, classe, txt) { var e = d.createElement(tag); if (classe) e.className = classe; if (txt !== undefined) e.textContent = txt; return e; };
+    var junto = function (e, txt) {
+      txt.split(/(\S+-(?:l?[ao]s?|n[ao]s?|me|te|se|nos|lhes?)(?![\wÀ-ÿ-]))/).forEach(function (p, i) { e.append(i % 2 ? no('span', 'junto', p) : p); });
+      return e;
+    };
+    var verResultado = function (focar) {
+      ferramenta.hidden = true; res.hidden = false;
+      var f = feitos(), pct = Math.round(f * 100 / total), k = 0;
+      while (k < niveis.length - 1 && pct > niveis[k].ate) k++;
+      resultado = { feitos: f, pct: pct, titulo: niveis[k].titulo };
+      um('#res-titulo', area).textContent = niveis[k].titulo;
+      um('[data-res-conta]', area).textContent = f + ' de ' + total + ' práticas de inclusão';
+      um('[data-res-texto]', area).textContent = ' já fazem parte da sua igreja. ' + niveis[k].texto;
+      todos('.res__luz circle[class*="onda"]', area).forEach(function (c) { var o = Number(c.getAttribute('data-onda')); c.classList.toggle('acesa', f > 0 && o <= Math.min(3, k)); });
+      var lista = um('.areas-lista', area); lista.replaceChildren();
+      var ordem = areas.map(function (a, i) { var t = todos('input', a).length, q = feitos(a); return { a: a, i: i, q: q, t: t, pct: q / t }; });
+      ordem.forEach(function (x) {
+        var li = no('li'); li.append(no('span', '', x.a.getAttribute('data-nome')), no('span', '', x.q + ' de ' + x.t));
+        var tr = no('span', 'trilho'); tr.setAttribute('aria-hidden', 'true'); var i = no('i'); i.style.width = Math.round(x.pct * 100) + '%'; tr.append(i); li.append(tr); lista.append(li);
+      });
+      var faltam = [];
+      ordem.slice().sort(function (a, b) { return a.pct - b.pct; }).forEach(function (x) { todos('input:not(:checked)', x.a).forEach(function (c) { faltam.push({ c: c, area: x.a.getAttribute('data-nome') }); }); });
+      var ol = um('.passos', area); ol.replaceChildren();
+      faltam.slice(0, 6).forEach(function (p, i) {
+        var li = no('li', 'passo'), num = no('span', 'passo__n', String(i + 1)), c = no('div'); num.setAttribute('aria-hidden', 'true');
+        c.append(no('p', 'passo__area', p.area), no('p', 'passo__item', p.c.getAttribute('data-texto')), junto(no('p', 'passo__dica'), p.c.getAttribute('data-dica')));
+        if (p.c.getAttribute('data-link')) { var a = no('a', 'link-seta', 'Saiba mais'); a.href = p.c.getAttribute('data-link'); a.append(um('#seta', area).content.cloneNode(true)); c.append(a); }
+        li.append(num, c); ol.append(li);
+      });
+      um('.res__passos', area).hidden = !faltam.length;
+      var mais = um('.res__mais', area), r = faltam.length - 6; mais.hidden = r <= 0;
+      if (r > 0) mais.textContent = 'E mais ' + r + (r === 1 ? ' ponto' : ' pontos') + ' para depois. Um passo de cada vez.';
+      if (focar) { res.scrollIntoView({ block: 'start', behavior: 'instant' }); um('#res-titulo', area).focus({ preventScroll: true }); }
+    };
+    form.addEventListener('change', contar);
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    seguir.addEventListener('click', function () { if (n < areas.length - 1) mostrar(n + 1, true); else verResultado(true); });
+    voltar.addEventListener('click', function () { mostrar(n - 1, true); });
+    menu.forEach(function (b, i) { b.addEventListener('click', function () { mostrar(i, true); }); });
+    um('[data-recomecar]', area).addEventListener('click', function () { form.reset(); mostrar(0, true); });
+    var salvar = um('[data-salvar-resultado]', area);
+    if (salvar) {
+      if (!L.compartilharImagem || !window.HTMLCanvasElement) salvar.hidden = true;
+      else salvar.addEventListener('click', function () {
+        if (!resultado) return;
+        L.compartilharImagem({
+          etiqueta: 'Minha igreja é inclusiva?', destaque: resultado.pct + '%', titulo: resultado.titulo,
+          texto: resultado.feitos + ' de ' + total + ' práticas de inclusão já fazem parte da nossa igreja. Em que ponto do caminho a sua está?',
+          cor: 'verde', nomeArquivo: 'checklist-igreja', chamada: 'Faça o checklist no portal: link na bio'
+        });
+      });
+    }
+    ouvir(window, 'resize', luzAnda);
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(luzAnda);
+    mostrar(0, false);
+  }
+
+   
+  function ligarPedido(area) {
+    var pedido = um('[data-pedido]', area);
+    if (!pedido) return;
+    var criado = Date.now();
+    todos('[data-pedir]', area).forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var tema = um('#f-tema', area), alvo = um('#solicitar', area), nome = um('#f-nome', area);
+        if (!tema || !alvo || !nome) return;
+        e.preventDefault();
+        tema.value = a.getAttribute('data-pedir');
+        alvo.scrollIntoView({ behavior: reduz() ? 'auto' : 'smooth', block: 'start' });
+        nome.focus({ preventScroll: true });
+      });
+    });
+    var regra = {
+      'f-nome': function (c) { return c.value.trim().length >= 2; },
+      'f-contato': function (c) { var t = c.value.trim(), n = t.replace(/\D/g, '').length; return t.indexOf('@') > -1 ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(t) : n >= 10 && n <= 13; },
+      'f-instituicao': function (c) { return c.value.trim().length >= 2; },
+      'f-consentimento': function (c) { return c.checked; }
+    };
+    var MAPA_SERVIDOR = { nome: 'f-nome', contato: 'f-contato', instituicao: 'f-instituicao', dataDesejada: 'f-data', consentimento: 'f-consentimento' };
+    var estado = um('.form__status', pedido), enviar = um('[type="submit"]', pedido), rotuloEnviar = enviar ? enviar.innerHTML : '';
+    var erro = function (id, msg) {
+      var c = d.getElementById(id), p = d.getElementById(id + '-erro');
+      if (!c || !p) return;
+      um('span', p).textContent = msg || ''; p.hidden = !msg;
+      if (msg) c.setAttribute('aria-invalid', 'true'); else c.removeAttribute('aria-invalid');
+    };
+    var valor = function (id) { var c = d.getElementById(id); return c ? c.value : ''; };
+    pedido.addEventListener('submit', function (e) {
+      e.preventDefault(); estado.textContent = '';
+      var primeiro = null;
+      todos('[data-erro]', pedido).forEach(function (c) {
+        var ok = regra[c.id] ? regra[c.id](c) : true;
+        erro(c.id, ok ? '' : c.getAttribute('data-erro'));
+        if (!ok) primeiro = primeiro || c;
+      });
+      if (primeiro) { estado.textContent = pedido.getAttribute('data-erro-geral'); primeiro.focus(); return; }
+      if (!temRun()) { estado.textContent = 'Envio disponível apenas no portal publicado.'; return; }
+      var consentimento = d.getElementById('f-consentimento'), isca = d.getElementById('f-site');
+      var dados = {
+        tipoPedido: 'Palestra', nome: valor('f-nome'), contato: valor('f-contato'), instituicao: valor('f-instituicao'), cidade: valor('f-cidade'),
+        dataDesejada: valor('f-data'), tema: valor('f-tema'), mensagem: valor('f-mensagem'), consentimento: !!(consentimento && consentimento.checked === true),
+        site: isca ? isca.value : '', tempo: Date.now() - criado
+      };
+      var liberar = function () { if (enviar) { enviar.disabled = false; enviar.innerHTML = rotuloEnviar; } };
+      if (enviar) { enviar.disabled = true; enviar.textContent = 'Enviando…'; }
+      google.script.run
+        .withSuccessHandler(function (r) {
+          if (r && r.ok) {
+            var caixa = d.createElement('div'), titulo = d.createElement('h3'), texto = d.createElement('p'), outro = d.createElement('button');
+            caixa.className = 'form__ok'; caixa.setAttribute('role', 'status');
+            titulo.className = 'form__ok-titulo'; titulo.tabIndex = -1; titulo.textContent = 'Pedido enviado!';
+            texto.textContent = 'Obrigado pelo convite. Vamos entrar em contato pelo WhatsApp ou e-mail que você informou.';
+            outro.type = 'button'; outro.className = 'botao botao--contorno'; outro.textContent = 'Enviar outro pedido';
+            outro.addEventListener('click', function () { pedido.reset(); liberar(); criado = Date.now(); caixa.replaceWith(pedido); um('#f-nome', area).focus(); });
+            caixa.append(titulo, texto, outro);
+            pedido.replaceWith(caixa);
+            titulo.focus();
+            return;
+          }
+          liberar();
+          estado.textContent = (r && r.message) || 'Não foi possível enviar agora. Tente de novo em alguns instantes.';
+          if (r && r.campos) {
+            var p1 = null;
+            Object.keys(r.campos).forEach(function (k) { var id = MAPA_SERVIDOR[k]; if (id) { erro(id, r.campos[k]); if (!p1) p1 = id; } });
+            if (p1) d.getElementById(p1).focus();
+          }
+        })
+        .withFailureHandler(function () { liberar(); estado.textContent = 'Não foi possível enviar agora. Verifique sua conexão e tente de novo.'; })
+        .enviarSolicitacao(dados);
+    });
+  }
+
+   
+  
+
+  var vigiaTopo = null;
+  function medirTopo() {
+    var t = topoEl();
+    if (!t) return;
+    var por = function () { raiz.style.setProperty('--altura-topo', t.offsetHeight + 'px'); };
+    por();
+    if (!vigiaTopo && window.ResizeObserver) { vigiaTopo = new ResizeObserver(por); vigiaTopo.observe(t); }
+  }
+
+   
+  function ligarStories(area) {
+    todos('[data-stories]', area).forEach(function (b) {
+      if (!L.compartilharImagem || !window.HTMLCanvasElement) { b.hidden = true; return; }
+      b.addEventListener('click', function () {
+        var dados;
+        try { dados = JSON.parse(b.getAttribute('data-stories')); } catch (e) { return; }
+        L.compartilharImagem(dados);
+      });
+    });
+  }
+
+   
+   
+  function ligarCasca(m, trocar) {
+    if (trocar) {
+      var topo = topoEl(), rodape = d.getElementById('rodape');
+      if (topo && m.topo !== undefined) topo.innerHTML = m.topo;
+      if (rodape && m.rodape !== undefined) rodape.innerHTML = m.rodape;
+    }
+    if (PRE) return;
+    ligarGlobal();
+    medirTopo();
+    montarTudo(m.tudo);
+    botoesTudo(topoEl());
+    botoesTudo(d.getElementById('rodape'));
+  }
+  function ligarPagina(area, opcoes) {
+    sair();
+    if (PRE) return;
+    opcoes = opcoes || {};
+    var nova = !!opcoes.nova;
+    barra(false);
+    if (!nova || !area) return;
+    var etapas = [ligarListas, ligarCalendario, function (a) { ligarGuia(a, opcoes.barra); }, ligarChecklist, ligarPedido, ligarStories];
+    etapas.forEach(function (f) { try { f(area); } catch (e) {   } });
+  }
+
+  L.ligarCasca = ligarCasca;
+  L.ligarPagina = ligarPagina;
+})(window.LUZ);
+
+
+;
+/* Paginas */
+
+
+
+(function (L, M) {
+  'use strict';
+  if (!L || !M || !L.registrarView) return;
+  var d = document;
+  var P = M.paginas;
+  var AMB = ['na-igreja', 'na-familia', 'na-escola', 'no-trabalho', 'acolher-pessoas'];
+  var SITE = window.__SITE__;
+  var PRE = /[?&]prerender=1(&|$)/.test(location.search);
+  var cfg = function () { return L.config() || {}; };
+  var existe = function (x) { if (!x) throw new Error('sem dados'); return x; };
+
+   
+  function pagina(o, rota) {
+    var m = M.montar(o, rota, cfg());
+    var t = d.createElement('template');
+    t.innerHTML = m.main;
+    var f = t.content;
+    f.__montagem = m;
+    return f;
+  }
+   
+  var configurar = function () { M.configurar(cfg()); };
+  function comDados(fn, arg, montar) {
+    return (arg === undefined ? L.api(fn) : L.api(fn, arg)).then(function (x) { configurar(); return montar(existe(x)); });
+  }
+  var simples = function (fn, molde, rota) { return function () { return comDados(fn, undefined, function (x) { return pagina(P[molde](x), rota); }); }; };
+  
+
+  var naoAchou = function (tipo, lista, rota) { return pagina(P.naoEncontrado(tipo, lista), rota); };
+  function umItem(fn, arg, montar, tipo, lista, rota) {
+    return L.api(fn, arg).then(function (x) { configurar(); return x ? montar(x) : naoAchou(tipo, lista, rota); });
+  }
+
+  var VISTAS = {
+    
+
+    inicio: function () {
+      var fig = L.figuraBase ? L.figuraBase() : null;
+      var home = (L.dadosInicio && L.dadosInicio()) || {};
+      var f = pagina(P.inicio({ temas: home.temas || [], versiculo: !!fig }), 'inicio');
+      var vaga = f.querySelector('[data-versiculo]');
+      if (vaga && fig) vaga.appendChild(fig);
+      return f;
+    },
+    entenda: function (sub) {
+      if (!sub) return comDados('getEntenda', undefined, function (x) { return pagina(P.entenda(x), 'entenda'); });
+      return umItem('getConteudo', sub, function (c) { return pagina(P.texto(c), 'entenda/' + sub); }, 'conteudo', 'entenda', 'entenda/' + sub);
+    },
+    'na-pratica': function (sub) {
+      if (!sub) return comDados('getPratica', undefined, function (x) { return pagina(P.pratica(x), 'na-pratica'); });
+      if (AMB.indexOf(sub) > -1) return comDados('getPratica', undefined, function (x) { var o = P.ambiente(x, sub); return o ? pagina(o, 'na-pratica/' + sub) : naoAchou('conteudo', 'na-pratica', 'na-pratica/' + sub); });
+      return umItem('getConteudo', sub, function (c) { return pagina(P.texto(c), 'na-pratica/' + sub); }, 'conteudo', 'na-pratica', 'na-pratica/' + sub);
+    },
+    glossario: function (sub) {
+      if (!sub) return comDados('getGlossario', undefined, function (x) { return pagina(P.glossario(x), 'glossario'); });
+      return umItem('getTermo', sub, function (t) { return pagina(P.verbete(t), 'glossario/' + sub); }, 'termo', 'glossario', 'glossario/' + sub);
+    },
+    ministracoes: function () { return pagina(P.ministracoes(), 'ministracoes'); },
+    privacidade: function () { return pagina(P.privacidade(), 'privacidade'); },
+    checklist: simples('getChecklist', 'checklist', 'checklist'),
+    historia: simples('getHistoria', 'historia', 'historia'),
+    projeto: simples('getProjeto', 'projeto', 'projeto'),
+    materiais: simples('getMateriais', 'materiais', 'materiais'),
+    palestras: simples('getPalestras', 'palestras', 'palestras'),
+    simbolos: simples('getSimbolos', 'simbolos', 'simbolos'),
+    calendario: simples('getDatas', 'calendario', 'calendario')
+  };
+  Object.keys(VISTAS).forEach(function (id) {
+    L.registrarView(id, function () { configurar(); return VISTAS[id].apply(null, arguments); });
+  });
+
+  
+
+  var embrulhar = function (no) { var caixa = d.createElement('div'); caixa.className = 'legado'; if (no) caixa.appendChild(no); return caixa; };
+  ['fe-e-inclusao', 'pergunte'].forEach(function (rota) {
+    var antiga = L.obterView && L.obterView(rota);
+    if (!antiga) return;
+    L.registrarView(rota, function (sub, id) {
+      var r = antiga(sub, id);
+      return r && typeof r.then === 'function' ? r.then(embrulhar) : embrulhar(r);
+    });
+  });
+
+   
+  var MENU = { inicio: 'inicio', entenda: 'entenda', glossario: 'entenda', 'na-pratica': 'pratica', 'fe-e-inclusao': 'fe', palestras: 'palestras' };
+  function casca(rota) {
+    var id = String(rota || 'inicio').split('/')[0];
+    return M.montar({ titulo: '', resumo: '', atual: MENU[id] || '', aqui: M.aquiDaRota(rota), corpo: '', cru: true }, rota, cfg());
+  }
+  function marcarRota(rota) { d.documentElement.setAttribute('data-rota', String(rota || 'inicio').split('/')[0] === 'inicio' ? 'inicio' : rota); }
+  var ehNova = function (rota) { return Object.prototype.hasOwnProperty.call(VISTAS, String(rota || '').split('/')[0]); };
+
+   
+  L.novo = {
+    ehNova: ehNova,
+    antes: function (no, rota, main, carregando) {
+      var nova = !!(no && no.__montagem);
+      if (!carregando) marcarRota(rota);
+      main.classList.toggle('legado', !nova);
+      return nova ? no.__montagem : null;
+    },
+    depois: function (m, rota, main, carregando) {
+      if (carregando) return;
+      ['topo', 'rodape'].forEach(function (id) { var el = d.getElementById(id); if (el) el.classList.remove('legado'); });
+      var nova = !!m;
+      L.ligarCasca(m || casca(rota), true);
+      L.ligarPagina(main, { nova: nova, barra: !!(m && m.barra) });
+    },
+     
+    jaMontada: function (rota) {
+      var main = d.getElementById('conteudo');
+      return !!(SITE && !PRE && ehNova(rota) && main && main.firstElementChild && !main.querySelector('.estado[role="status"]'));
+    },
+    ligarMontada: function (rota) {
+      var main = d.getElementById('conteudo');
+      marcarRota(rota);
+      main.classList.remove('legado');
+      L.ligarCasca(casca(rota), false);
+      L.ligarPagina(main, { nova: true, barra: !!main.querySelector('.texto') });
+    },
+    erro: function () { ['topo', 'conteudo', 'rodape'].forEach(function (id) { var el = d.getElementById(id); if (el) el.classList.add('legado'); }); }
+  };
+})(window.LUZ, window.LUZ_MOLDES);
+
 
 ;window.LUZ && window.LUZ.iniciar();
