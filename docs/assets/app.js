@@ -3843,11 +3843,11 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     { g: ['convulsao', 'convulsionou', 'crise convulsiva', 'crise epileptica', 'crise de ausencia', 'ataque epileptico', 'epilepsia', 'desmaiou', 'se debatendo', 'ficou roxo'], a: ['convulsao'], d: ['r:glossario/epilepsia'], so: true },
     { g: ['se bate', 'se morde', 'bate a cabeca', 'bateu a cabeca', 'se machuca', 'se arranha', 'arranca o cabelo'], a: ['machuca', 'perigo'], d: ['r:glossario/crise-meltdown', 'boc'], so: true },
     
-    { g: ['crise', 'crianca em crise', 'crise do meu neto', 'crise nervosa', 'ataque de nervos', 'ataque', 'descontrole', 'explosao', 'surto', 'surtou', 'surtando'], d: ['r:glossario/crise-meltdown', 'boc', 'm:Termômetro das emoções', 'r:na-pratica/sobrecarga-sensorial', 'r:entenda/tea', 'luz', 'r:glossario/epilepsia|É convulsão? Veja o que fazer'], so: true },
+    { g: ['crise', 'crianca em crise', 'crise do meu neto', 'crise nervosa', 'ataque de nervos', 'ataque', 'descontrole', 'explosao', 'surto', 'surtou', 'surtando'], d: ['r:glossario/crise-meltdown', 'boc', 'm:Termômetro das emoções', 'r:na-pratica/sobrecarga-sensorial', 'r:entenda/tea', 'luz', 'r:glossario/epilepsia|É convulsão? Veja o que fazer', 'm:Crise na sala: quem faz o quê'], so: true },
     { g: ['birra', 'meu filho faz birra', 'material birra', 'birra no mercado', 'pirraca', '=manha', 'chilique', 'escandalo', 'piti', 'se joga no chao'], d: ['boc', 'm:Termômetro das emoções', 'm:Quadro primeiro / depois', 'r:glossario/crise-meltdown|Quando não é birra: o que é crise e o que fazer', 'luz'], so: true },
     { g: ['crianca gritando', 'grita muito', 'berra', 'chora sem parar'], a: ['grito'], d: ['boc', 'm:Termômetro das emoções', 'r:glossario/crise-meltdown', 'luz'], so: true },
     { g: ['bebe chorando', 'bebe chora muito'], a: ['grito'], d: ['luz'], so: true },
-    { g: ['crise na sala', 'aluno em crise', 'aluno agressivo', 'aluno bateu', 'aluno mordeu'], d: ['r:glossario/crise-meltdown', 'm:Termômetro das emoções', 'r:na-pratica/na-escola', 'boc'], so: true },
+    { g: ['crise na sala', 'aluno em crise', 'aluno agressivo', 'aluno bateu', 'aluno mordeu'], d: ['r:glossario/crise-meltdown', 'm:Termômetro das emoções', 'r:na-pratica/na-escola', 'boc', 'm:Crise na sala: quem faz o quê'], so: true },
     
 
     { id: 'n4', g: ['bate', 'bateu', 'batem', 'batendo', 'agride', 'agridem', 'morde', 'chuta', 'belisca', 'agressivo', 'agressiva', 'agressividade'], d: ['boc', 'r:glossario/crise-meltdown', 'm:Termômetro das emoções', 'luz'], so: true },
