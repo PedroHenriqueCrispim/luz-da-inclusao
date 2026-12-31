@@ -1,19 +1,25 @@
 # Bio do Instagram e página de materiais (/links/ e /links/materiais/)
 
-Visual "Gente na luz" (27/12/2026). As duas páginas saem do gerador (`gerador/montar-links.mjs`, veja `gerador-links.md`):
-o que fica entre as marcas `<!-- ... -->` é refeito por ele; o resto é feito à mão.
+A bio segue o visual "A luz acende" (29/12/2026, `bio-nova.css`); a página de materiais, o "Gente na luz" (27/12/2026,
+`pessoas.css`). As duas páginas saem do gerador (`gerador/montar-links.mjs`, veja `gerador-links.md`): o que fica entre
+as marcas `<!-- ... -->` é refeito por ele; o resto é feito à mão.
 
 ## Arquivos (`extras/links/`)
 - `index.html`: a bio. O gerador preenche a lista de materiais (`BIO-MATERIAIS`) e o símbolo (`SIMBOLO`).
 - `materiais/index.html`: a página de materiais. O gerador preenche as abas (`ABAS`), os cartões (`MATERIAIS`), a busca
   (`BUSCA`) e o símbolo. As duas cenas (a pequena até 959 px e a grande a partir de 960 px) são feitas à mão.
-- `bio.css`: a base das duas páginas. `pessoas.css`: o visual "Gente na luz" (cena, cartões, faixa e pilha de folhas).
+- `bio.css`: a base das duas páginas. `bio-nova.css`: o visual da bio. `pessoas.css`: o visual da página de materiais
+  (cena, cartões, faixa e pilha de folhas).
 - `links.js`: acessibilidade, abas e busca (sem biblioteca e sem rastreador; sem JavaScript, a lista aparece inteira).
   `busca.js`: as regras da busca, o mesmo arquivo que o gerador usa. `materiais.json`: a lista pública dos PDFs (só os
   campos públicos).
 - `imagem-compartilhamento.png` (na bio e em `materiais/`): a imagem do link no WhatsApp e nas redes, feita pelo gerador.
-- `figuras/`: `cena-esq`, `cena-dir`, `kids`, `materiais`, `pergunte`, `portal` e `pontes` são do upklyak, no Magnific.
-  O crédito fica no rodapé das duas páginas. `pedro-rosto` é o rosto do Pedro no "Fale comigo" da bio.
+- `figuras/`: `cena-esq`, `cena-dir`, `kids`, `materiais`, `pergunte`, `portal` e `pontes` são do upklyak, no Magnific, e
+  só a página de materiais as usa (crédito no rodapé dela). `pedro-rosto` é o rosto do Pedro no "Fale comigo" da bio.
+- `ia/menino-portal.webp`: o menino do cartão do Portal, gerado com IA (FLUX.1 [schnell]); crédito no rodapé da bio.
+- O passarinho do cartão do Luz Kids não tem cópia aqui: a bio aponta para o arquivo publicado do Kids
+  (`/kids/img/passarinho-biblia.webp`), inteiro, sem corte nem filtro. Crédito obrigatório no rodapé da bio, com os 2
+  links: "Passarinho: imagens de pch.vector no Magnific · Designed by Magnific (magnific.com)", em 16 px.
 - `capas/`: `_folha.svg` (a folha neutra) e as 12 capas conferidas. Nenhuma outra miniatura sobe.
 
 ## A cena da bio
@@ -27,14 +33,14 @@ o que fica entre as marcas `<!-- ... -->` é refeito por ele; o resto é feito �
 - Faixa de 5 cores: cada cor cobre 1 px da anterior, para não abrir fresta em larguras quebradas.
 
 ## Os destinos da bio
-- O Portal e o Luz Kids são os 2 destinos principais e usam o mesmo cartão:
-  - papel colorido com lábio de tinta: azul no Portal e verde-escuro no Kids, com a letra branca acima de 4,5:1;
-  - a capa no alto, com as ondas no tom do papel e a pessoa saindo pelo alto;
-  - o título e a seta.
-- No computador, os dois ficam lado a lado, nas 2 colunas da página, logo abaixo do título e da cena. No celular e no
-  tablet, ficam um embaixo do outro.
-- Embaixo deles ficam os cartões de capa clara: "Materiais gratuitos", que abre a lista (também sem JavaScript), e
-  "Pergunte à Luz".
+- A página é uma coluna só (até 520 px), no azul, também no computador.
+- O Portal e o Luz Kids são os 2 destinos principais e usam o mesmo cartão branco, com as mesmas medidas: a barra de
+  endereço no alto (`projetoluzdainclusao.com.br` e `…/kids`), o título, a frase, o botão azul e, à direita, a figura no
+  círculo azul-claro (o menino no Portal e o passarinho no Kids). O Kids vem logo depois do Portal.
+- Com letra grande, quando o cartão fica estreito, a figura sai e o texto ganha a largura toda.
+- Na barra de endereço, quando o `/kids` não cabe (celular de 360 px), ele some e fica só o domínio, como no navegador
+  do celular; se nem o domínio couber (320 px), ele termina com reticências.
+- Embaixo deles fica o cartão "Materiais gratuitos", com as capas em leque, que abre a lista (também sem JavaScript).
 
 ## A página de materiais
 - 4 abas por público (Pais e cuidadores, Professores e voluntários, Igreja e líderes, Luz Kids), cada uma na cor do seu
@@ -60,4 +66,8 @@ o que fica entre as marcas `<!-- ... -->` é refeito por ele; o resto é feito �
   `atualizar-materiais.bat`).
 - **Uma capa nova:** rode o gerador; o aviso mostra o md5 da capa. Abra a imagem, confira (sem laranja e sem texto
   bíblico) e ponha o nome e o md5 em `CAPAS_CONFERIDAS`.
-- **O visual:** `pessoas.css`. Confira em 360 e 1440 px, com a "Letra maior" e com a letra em 200%.
+- **O visual:** `bio-nova.css` (bio) e `pessoas.css` (materiais). Confira em 360 e 1440 px, com a "Letra maior" e com a
+  letra em 200%.
+- **Outra pose do passarinho:** troque só o arquivo no `index.html` da bio (um dos `passarinho-*.webp` publicados em
+  `/kids/img/`). O 1º link do crédito aponta para a página do conjunto de onde a pose veio, no Magnific (a da bíblia
+  e a do presente são do conjunto 29081833); trocou de pose, confira o conjunto dela e troque o link junto.
