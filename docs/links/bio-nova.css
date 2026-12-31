@@ -46,8 +46,9 @@ a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0
 .porta__sub { display: block; margin-top: 4px; font-size: 1rem; line-height: 1.45; color: var(--suave); text-wrap: pretty; }
 .porta__ondas { position: absolute; overflow: visible; }
 
-/* Portal: uma janela de site, com a barra do endereço; o menino sai da janela acenando */
-.porta--portal { container: portal / inline-size; }
+/* Portal: uma janela de site, com a barra do endereço; o menino sai da janela acenando.
+   O Luz Kids usa o mesmo cartão (mesmas medidas), com o passarinho no círculo azul-claro. */
+.porta--portal, .porta--kids { container: portal / inline-size; }
 .janela { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 12px 0 16px; border-radius: 24px 24px 0 0; background: #E8EDFB; }
 .janela__bolas { display: flex; gap: 6px; flex: none; }
 .janela__bolas i { width: 10px; height: 10px; border-radius: 50%; background: var(--f-vermelho); }
@@ -55,14 +56,19 @@ a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0
 .janela__url { display: flex; align-items: center; gap: 6px; min-width: 0; height: 28px; padding: 0 12px 0 10px; border-radius: 999px;
   background: #FFFFFF; color: #3E4366; font-size: 14px; font-weight: 700; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 /* (o endereço é enfeite, escondido do leitor de tela: fica com 14 px também na letra grande, para caber inteiro) */
+/* Domínio e caminho em uma linha só: quando o "/kids" não cabe, ele desce para a 2ª linha e some (como no navegador do
+   celular, que mostra só o domínio); se nem o domínio couber, ele termina com reticências. */
+.janela__end { display: flex; flex-wrap: wrap; min-width: 0; height: 18px; line-height: 18px; overflow: hidden; }
+.janela__dom { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.janela__resto { flex: none; }
 .janela__url .ico { width: 14px; height: 14px; stroke-width: 2.4; color: var(--f-verde); }
-.porta--portal .porta__corpo { display: block; padding: 18px 20px 20px; }
-.porta--portal .porta__txt { display: block; min-height: 152px; padding-right: 124px; }
-.porta--portal .porta__sub { margin-top: 10px; font-size: 1.0625rem; color: #3E4366; }
+.porta--portal .porta__corpo, .porta--kids .porta__corpo { display: block; padding: 18px 20px 20px; }
+.porta--portal .porta__txt, .porta--kids .porta__txt { display: block; min-height: 152px; padding-right: 124px; }
+.porta--portal .porta__sub, .porta--kids .porta__sub { margin-top: 10px; font-size: 1.0625rem; color: #3E4366; }
 /* as 3 partes do portal, uma por linha (nomes inteiros) */
 .porta__partes > span:not(.porta__sep):not(.sr-only) { display: block; white-space: nowrap; }
 .porta__sep { display: none; } /* uma parte por linha, sem ponto sobrando no fim; o .sr-only lê com vírgula */
-.porta--portal .porta__tit { font-size: 2.375rem; line-height: .95; letter-spacing: -.025em; }
+.porta--portal .porta__tit, .porta--kids .porta__tit { font-size: 2.375rem; line-height: .95; letter-spacing: -.025em; }
 .porta--portal .porta__tit .nome { display: block; margin-top: 6px; font-size: 1.375rem; line-height: 1.1; letter-spacing: -.01em; color: var(--azul); white-space: nowrap; }
 @container portal (max-width: 20em) { .porta--portal .porta__tit .nome { font-size: 1.25rem; } }
 .porta__secoes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
@@ -71,10 +77,18 @@ a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0
   border-radius: 16px; background: var(--azul); color: #FFFFFF; font-weight: 700; font-size: 1.125rem; line-height: 1.2; }
 .porta__bt .ico { width: 24px; height: 24px; stroke-width: 2.4; transition: transform .18s var(--curva); }
 @media (hover: hover) { a.porta:hover .porta__bt .ico { transform: translateX(3px); } }
+.porta--kids .porta__bt { background: #DF1126; } /* o botão do Kids no vermelho da marca (4,9:1 com o branco) */
+html:not(.a11y-contraste) a.porta--kids:active .porta__bt { background: #BD0E20; } /* toque: 6,5:1 com o branco */
+@media (hover: hover) { html:not(.a11y-contraste) a.porta--kids:hover .porta__bt { background: #BD0E20; } }
 .porta__palco { position: absolute; z-index: 1; top: 30px; right: -8px; width: 140px; height: 186px; pointer-events: none; }
 .porta__palco .porta__ondas { left: 6px; top: 40px; width: 132px; height: 132px; }
-.porta--portal .o1 { fill: #C6D3F6; } .porta--portal .o2 { fill: #D9E2FA; } .porta--portal .o3 { fill: #E8EDFB; }
+.porta--portal .o1, .porta--kids .o1 { fill: #C6D3F6; } .porta--portal .o2 { fill: #D9E2FA; } .porta--portal .o3 { fill: #E8EDFB; }
+/* no Kids, o círculo é mais azul, para o contorno branco do passarinho aparecer */
+.porta--kids .o2 { fill: #B8CBFA; } .porta--kids .o3 { fill: #CBD9FF; }
 .porta__menino { position: absolute; right: 0; bottom: 0; width: 140px; height: auto; }
+/* o passarinho: na mesma caixa do menino (140 x 186), sempre inteiro (contain, sem corte nem filtro); o azul-claro é o
+   fundo, atrás dele. Outra pose da pasta do Kids entra só trocando o arquivo no HTML (e o crédito, se for do 2º conjunto). */
+.porta__passarinho { position: absolute; right: 0; bottom: 0; width: 140px; height: 186px; object-fit: contain; object-position: 50% 100%; }
 
 /* Materiais: as capas de verdade em leque, saindo pelo alto do cartão, com o selo "Grátis" */
 .porta-det { border-radius: 24px; background: #FFFFFF; box-shadow: 0 6px 0 0 #142B78; }
@@ -138,7 +152,10 @@ a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0
 .b3-rodape .rodape__faixa { display: none; }
 .b3-rodape .selo { background: var(--noite); box-shadow: 0 0 0 3px #2A4FBF; }
 .b3-rodape a { color: #FFFFFF; }
-.b3-rodape .rodape__cred { margin-top: 14px; font-size: .9375rem; color: #C9D6FF; }
+.b3-rodape .rodape__cred { margin-top: 14px; font-size: 1rem; color: #C9D6FF; text-wrap: pretty; }
+.b3-rodape .rodape__cred + .rodape__cred { margin-top: 6px; }
+/* os links do crédito ficam no meio da frase: sublinhados e sem o recuo de botão dos outros links do rodapé */
+.b3-rodape .rodape__cred a { display: inline; padding: 4px 0; font-weight: 700; color: #FFFFFF; }
 
 /* ---------- entrada: a luz acende (o bio.css anima a lâmpada) e as portas sobem; o menino chega rodando ---------- */
 @media (prefers-reduced-motion: no-preference) {
@@ -148,6 +165,7 @@ a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0
   html.js:not(.a11y-sem-animacao) .b3-portas > :nth-child(3) { animation-delay: .32s; }
   html.js:not(.a11y-sem-animacao) .b3-portas > :nth-child(4) { animation-delay: .4s; }
   html.js:not(.a11y-sem-animacao) .porta__menino { animation: chega .6s var(--curva) .55s both; }
+  html.js:not(.a11y-sem-animacao) .porta__passarinho { animation: chega .6s var(--curva) .65s both; }
   html.js:not(.a11y-sem-animacao) .leque img { animation: leque .5s var(--curva) .6s both; }
 }
 @keyframes chega { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
@@ -155,7 +173,7 @@ a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0
 
 /* ---------- letra grande: o texto ganha espaço, a figura e o leque descem ou saem ---------- */
 @container portal (max-width: 18.5em) {
-  .porta--portal .porta__txt { padding-right: 0; min-height: 0; }
+  .porta--portal .porta__txt, .porta--kids .porta__txt { padding-right: 0; min-height: 0; }
   .porta__palco { display: none; }
 }
 @media (max-width: 340px) {
@@ -220,22 +238,5 @@ html.a11y-contraste .porta-det .pdf__bloco, html.a11y-contraste .porta-det .pdf_
 /* tela estreita (até 375 px): a lâmpada um pouco menor, para a base não encostar na frase */
 @media (max-width: 375px) { .b3-topo__luz { width: 124px; top: 50px; } .b3-tit { max-width: calc(100% - 122px); } }
 
-/* ---------- Luz Kids em destaque: cartão grande, logo depois do Portal ---------- */
-.porta--kidsg { background: #1D7350; color: #FFFFFF; container: kidsg / inline-size; }
-.porta--kidsg .porta__corpo { display: block; padding: 22px 20px 20px; }
-.porta--kidsg .porta__txt { display: block; min-height: 156px; padding-right: 140px; }
-.porta--kidsg .porta__tit { font-size: 2.375rem; line-height: .95; letter-spacing: -.025em; color: #FFFFFF; }
-.porta--kidsg .porta__sub { margin-top: 10px; font-size: 1.0625rem; color: #E2F3EB; }
-.porta__bt--kids { background: #FFFFFF; color: #1D7350; }
-.kidsg-arte { position: absolute; z-index: 1; top: 14px; right: 8px; width: 150px; height: 170px; pointer-events: none; forced-color-adjust: none; }
-.kidsg-arte svg { display: block; width: 100%; height: 100%; overflow: visible; }
-@media (prefers-reduced-motion: no-preference) {
-  html.js:not(.a11y-sem-animacao) .kidsg-arte { animation: chega .6s var(--curva) .6s both; }
-}
-@container kidsg (max-width: 18.5em) {
-  .porta--kidsg .porta__txt { padding-right: 0; min-height: 0; }
-  .kidsg-arte { display: none; }
-}
-html.a11y-contraste .porta--kidsg .porta__tit, html.a11y-contraste .porta--kidsg .porta__sub { color: #000000; }
-html.a11y-contraste .kidsg-arte { display: none; }
-html.a11y-contraste .porta--kidsg .porta__txt { padding-right: 0; min-height: 0; }
+/* ---------- Luz Kids em destaque: o mesmo cartão do Portal (regras acima), logo depois dele ---------- */
+/* o botão usa o azul da ação principal, como o do Portal */
