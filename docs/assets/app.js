@@ -1,7 +1,7 @@
 /* MoldesTextos */
 
  
-window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpath d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/\u003e","olho":"\u003cpath d=\"M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0\"/\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\"/\u003e","coracao":"\u003cpath d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"/\u003e","pessoas":"\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\"/\u003e\u003cpath d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/\u003e\u003cpath d=\"M16 3.13a4 4 0 0 1 0 7.75\"/\u003e","peca":"\u003cpath d=\"M15.39 4.39a1 1 0 0 0 1.68-.47 2.5 2.5 0 1 1 3.01 3.01 1 1 0 0 0-.47 1.68l1.68 1.68a2.41 2.41 0 0 1 0 3.42l-1.68 1.68a1 1 0 0 1-1.68-.47 2.5 2.5 0 1 0-3.01 3.01 1 1 0 0 1 .47 1.68l-1.68 1.68a2.41 2.41 0 0 1-3.42 0l-1.68-1.68a1 1 0 0 0-1.68.47 2.5 2.5 0 1 1-3.01-3.01 1 1 0 0 0 .47-1.68l-1.68-1.68a2.41 2.41 0 0 1 0-3.42l1.68-1.68a1 1 0 0 1 1.68.47 2.5 2.5 0 1 0 3.01-3.01 1 1 0 0 1-.47-1.68l1.68-1.68a2.41 2.41 0 0 1 3.42 0z\"/\u003e","cruz":"\u003cpath d=\"M12 3v18\"/\u003e\u003cpath d=\"M7 8.5h10\"/\u003e","microfone":"\u003cpath d=\"M12 19v3\"/\u003e\u003cpath d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/\u003e\u003crect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/\u003e","lupa":"\u003ccircle cx=\"11\" cy=\"11\" r=\"8\"/\u003e\u003cpath d=\"m21 21-4.3-4.3\"/\u003e","luz":"\u003cpath d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\"/\u003e\u003cpath d=\"M9 18h6\"/\u003e\u003cpath d=\"M10 22h4\"/\u003e","instagram":"\u003crect width=\"20\" height=\"20\" x=\"2\" y=\"2\" rx=\"5\"/\u003e\u003cpath d=\"M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z\"/\u003e\u003cpath d=\"M17.5 6.5h.01\"/\u003e","email":"\u003crect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/\u003e\u003cpath d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/\u003e","menu":"\u003cpath d=\"M4 6h16\"/\u003e\u003cpath d=\"M4 12h16\"/\u003e\u003cpath d=\"M4 18h16\"/\u003e","fechar":"\u003cpath d=\"M18 6 6 18\"/\u003e\u003cpath d=\"m6 6 12 12\"/\u003e","info":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"M12 16v-4\"/\u003e\u003cpath d=\"M12 8h.01\"/\u003e","casa":"\u003cpath d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/\u003e","maleta":"\u003cpath d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/\u003e\u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/\u003e","igreja":"\u003cpath d=\"M10 9h4\"/\u003e\u003cpath d=\"M12 7v5\"/\u003e\u003cpath d=\"M14 22v-4a2 2 0 0 0-4 0v4\"/\u003e\u003cpath d=\"M18 22V5.62a1 1 0 0 0-.55-.9l-4.56-2.27a2 2 0 0 0-1.78 0L6.55 4.72a1 1 0 0 0-.55.9V22\"/\u003e\u003cpath d=\"m18 7 3.45 1.72a1 1 0 0 1 .55.9V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9.38a1 1 0 0 1 .55-.9L6 7\"/\u003e","escola":"\u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/\u003e\u003cpath d=\"M18 5v16\"/\u003e\u003cpath d=\"m4 6 7.1-3.79a2 2 0 0 1 1.8 0L20 6\"/\u003e\u003cpath d=\"m6 11-3.52 2.15a1 1 0 0 0-.48.85V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.85L18 11\"/\u003e\u003cpath d=\"M6 5v16\"/\u003e\u003ccircle cx=\"12\" cy=\"9\" r=\"2\"/\u003e","familia":"\u003cpath d=\"M8.62 13.8A2.25 2.25 0 1 1 12 10.84a2.25 2.25 0 1 1 3.38 2.96l-2.63 2.86a1 1 0 0 1-1.5 0z\"/\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/\u003e","impressora":"\u003cpath d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"/\u003e\u003cpath d=\"M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6\"/\u003e\u003crect x=\"6\" y=\"14\" width=\"12\" height=\"8\" rx=\"1\"/\u003e","formas":"\u003cpath d=\"M8.3 10a.7.7 0 0 1-.63-1.08L11.4 3a.7.7 0 0 1 1.2-.04L16.3 8.9a.7.7 0 0 1-.57 1.1Z\"/\u003e\u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/\u003e\u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\"/\u003e","pergunta":"\u003cpath d=\"M2.99 16.34a2 2 0 0 1 .1 1.17l-1.07 3.29a1 1 0 0 0 1.24 1.17l3.41-1a2 2 0 0 1 1.1.09 10 10 0 1 0-4.78-4.72\"/\u003e\u003cpath d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"/\u003e\u003cpath d=\"M12 17h.01\"/\u003e","a11y":"\u003ccircle cx=\"12\" cy=\"5\" r=\"1\"/\u003e\u003cpath d=\"m9 20 3-6 3 6\"/\u003e\u003cpath d=\"m6 8 6 2 6-2\"/\u003e\u003cpath d=\"M12 10v4\"/\u003e","cerebro":"\u003cpath d=\"M12 18V5\"/\u003e\u003cpath d=\"M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4\"/\u003e\u003cpath d=\"M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294\"/\u003e\u003cpath d=\"M17.996 5.125a4 4 0 0 1 2.526 5.77\"/\u003e\u003cpath d=\"M18 18a4 4 0 0 0 2-7.465\"/\u003e\u003cpath d=\"M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517\"/\u003e\u003cpath d=\"M6 18a4 4 0 0 1-2-7.465\"/\u003e\u003cpath d=\"M6.004 5.125a4 4 0 0 0-2.526 5.77\"/\u003e","conversa":"\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/\u003e","balanca":"\u003cpath d=\"M12 3v18\"/\u003e\u003cpath d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\"/\u003e\u003cpath d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\"/\u003e\u003cpath d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\"/\u003e\u003cpath d=\"M7 21h10\"/\u003e","cuidado":"\u003cpath d=\"M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\"/\u003e\u003cpath d=\"m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95\"/\u003e\u003cpath d=\"m2 15 6 6\"/\u003e\u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91\"/\u003e","cadeado":"\u003crect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\"/\u003e\u003cpath d=\"M7 11V7a5 5 0 0 1 10 0v4\"/\u003e","certo":"\u003cpath d=\"M20 6 9 17l-5-5\"/\u003e","nao":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"m4.9 4.9 14.2 14.2\"/\u003e","seta":"\u003cpath d=\"M5 12h14\"/\u003e\u003cpath d=\"m12 5 7 7-7 7\"/\u003e","seta-dir":"\u003cpath d=\"m9 18 6-6-6-6\"/\u003e","seta-fora":"\u003cpath d=\"M7 7h10v10\"/\u003e\u003cpath d=\"M7 17 17 7\"/\u003e","relogio":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"M12 6v6l4 2\"/\u003e","infinito":"\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\"/\u003e","raio":"\u003cpath d=\"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z\"/\u003e","ouvido":"\u003cpath d=\"M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0\"/\u003e\u003cpath d=\"M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4\"/\u003e","letras":"\u003cpath d=\"m15 16 2.54-7.33a1.02 1.02 0 0 1 1.92 0L22 16\"/\u003e\u003cpath d=\"M15.7 14h5.6\"/\u003e\u003cpath d=\"m2 16 4.04-9.69a.5.5 0 0 1 .92 0L11 16\"/\u003e\u003cpath d=\"M3.3 13h6.4\"/\u003e","estrela":"\u003cpath d=\"M11.53 2.3a.53.53 0 0 1 .95 0l2.31 4.68a2.12 2.12 0 0 0 1.6 1.16l5.16.76a.53.53 0 0 1 .3.9l-3.74 3.64a2.12 2.12 0 0 0-.61 1.88l.88 5.14a.53.53 0 0 1-.77.56l-4.62-2.43a2.12 2.12 0 0 0-1.97 0L6.4 21.01a.53.53 0 0 1-.77-.56l.88-5.14a2.12 2.12 0 0 0-.61-1.88L2.16 9.8a.53.53 0 0 1 .3-.9l5.16-.76a2.12 2.12 0 0 0 1.6-1.16z\"/\u003e","acessivel":"\u003ccircle cx=\"16\" cy=\"4\" r=\"1\"/\u003e\u003cpath d=\"m18 19 1-7-6 1\"/\u003e\u003cpath d=\"m5 8 3-3 5.5 3-2.36 3.5\"/\u003e\u003cpath d=\"M4.24 14.5a5 5 0 0 0 6.88 6\"/\u003e\u003cpath d=\"M13.76 17.5a5 5 0 0 0-6.88-6\"/\u003e","aspas":"\u003cpath d=\"M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/\u003e\u003cpath d=\"M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/\u003e","baixar":"\u003cpath d=\"M12 15V3\"/\u003e\u003cpath d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/\u003e\u003cpath d=\"m7 10 5 5 5-5\"/\u003e","l-apple":"\u003cpath d=\"M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z\" /\u003e\u003cpath d=\"M10 2c1 .5 2 2 2 5\" /\u003e","l-arrow-left":"\u003cpath d=\"m12 19-7-7 7-7\" /\u003e\u003cpath d=\"M19 12H5\" /\u003e","l-baby":"\u003cpath d=\"M9 12h.01\" /\u003e\u003cpath d=\"M15 12h.01\" /\u003e\u003cpath d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\" /\u003e\u003cpath d=\"M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\" /\u003e","l-book-open":"\u003cpath d=\"M12 7v14\" /\u003e\u003cpath d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\" /\u003e","l-calendar-days":"\u003cpath d=\"M8 2v4\" /\u003e\u003cpath d=\"M16 2v4\" /\u003e\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\" /\u003e\u003cpath d=\"M3 10h18\" /\u003e\u003cpath d=\"M8 14h.01\" /\u003e\u003cpath d=\"M12 14h.01\" /\u003e\u003cpath d=\"M16 14h.01\" /\u003e\u003cpath d=\"M8 18h.01\" /\u003e\u003cpath d=\"M12 18h.01\" /\u003e\u003cpath d=\"M16 18h.01\" /\u003e","l-check":"\u003cpath d=\"M20 6 9 17l-5-5\" /\u003e","l-chevron-down":"\u003cpath d=\"m6 9 6 6 6-6\" /\u003e","l-chevron-right":"\u003cpath d=\"m9 18 6-6-6-6\" /\u003e","l-circle-check":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\" /\u003e\u003cpath d=\"m9 12 2 2 4-4\" /\u003e","l-circle-help":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\" /\u003e\u003cpath d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\" /\u003e\u003cpath d=\"M12 17h.01\" /\u003e","l-clipboard-check":"\u003crect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\" /\u003e\u003cpath d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\" /\u003e\u003cpath d=\"m9 14 2 2 4-4\" /\u003e","l-door-open":"\u003cpath d=\"M13 4h3a2 2 0 0 1 2 2v14\" /\u003e\u003cpath d=\"M2 20h3\" /\u003e\u003cpath d=\"M13 20h9\" /\u003e\u003cpath d=\"M10 12v.01\" /\u003e\u003cpath d=\"M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z\" /\u003e","l-external-link":"\u003cpath d=\"M15 3h6v6\" /\u003e\u003cpath d=\"M10 14 21 3\" /\u003e\u003cpath d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\" /\u003e","l-eye":"\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e","l-file-text":"\u003cpath d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\" /\u003e\u003cpath d=\"M14 2v4a2 2 0 0 0 2 2h4\" /\u003e\u003cpath d=\"M10 9H8\" /\u003e\u003cpath d=\"M16 13H8\" /\u003e\u003cpath d=\"M16 17H8\" /\u003e","l-flag":"\u003cpath d=\"M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z\" /\u003e\u003cline x1=\"4\" x2=\"4\" y1=\"22\" y2=\"15\" /\u003e","l-footprints":"\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /\u003e\u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /\u003e\u003cpath d=\"M16 17h4\" /\u003e\u003cpath d=\"M4 13h4\" /\u003e","l-hand-heart":"\u003cpath d=\"M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\" /\u003e\u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9\" /\u003e\u003cpath d=\"m2 15 6 6\" /\u003e\u003cpath d=\"M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z\" /\u003e","l-heart-handshake":"\u003cpath d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\" /\u003e\u003cpath d=\"M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66\" /\u003e\u003cpath d=\"m18 15-2-2\" /\u003e\u003cpath d=\"m15 18-2-2\" /\u003e","l-house":"\u003cpath d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /\u003e","l-image":"\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\" /\u003e\u003ccircle cx=\"9\" cy=\"9\" r=\"2\" /\u003e\u003cpath d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\" /\u003e","l-leaf":"\u003cpath d=\"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z\" /\u003e\u003cpath d=\"M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12\" /\u003e","l-lightbulb":"\u003cpath d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\" /\u003e\u003cpath d=\"M9 18h6\" /\u003e\u003cpath d=\"M10 22h4\" /\u003e","l-list":"\u003cpath d=\"M3 12h.01\" /\u003e\u003cpath d=\"M3 18h.01\" /\u003e\u003cpath d=\"M3 6h.01\" /\u003e\u003cpath d=\"M8 12h13\" /\u003e\u003cpath d=\"M8 18h13\" /\u003e\u003cpath d=\"M8 6h13\" /\u003e","l-map-pin":"\u003cpath d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /\u003e\u003ccircle cx=\"12\" cy=\"10\" r=\"3\" /\u003e","l-megaphone":"\u003cpath d=\"m3 11 18-5v12L3 14v-3z\" /\u003e\u003cpath d=\"M11.6 16.8a3 3 0 1 1-5.8-1.6\" /\u003e","l-mountain":"\u003cpath d=\"m8 3 4 8 5-5 5 15H2L8 3z\" /\u003e","l-rotate-ccw":"\u003cpath d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /\u003e\u003cpath d=\"M3 3v5h5\" /\u003e","l-route":"\u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003cpath d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /\u003e\u003ccircle cx=\"18\" cy=\"5\" r=\"3\" /\u003e","l-share-2":"\u003ccircle cx=\"18\" cy=\"5\" r=\"3\" /\u003e\u003ccircle cx=\"6\" cy=\"12\" r=\"3\" /\u003e\u003ccircle cx=\"18\" cy=\"19\" r=\"3\" /\u003e\u003cline x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\" /\u003e\u003cline x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\" /\u003e","l-shield":"\u003cpath d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /\u003e","l-signpost":"\u003cpath d=\"M12 13v8\" /\u003e\u003cpath d=\"M12 3v3\" /\u003e\u003cpath d=\"M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z\" /\u003e","l-sparkles":"\u003cpath d=\"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z\" /\u003e\u003cpath d=\"M20 3v4\" /\u003e\u003cpath d=\"M22 5h-4\" /\u003e\u003cpath d=\"M4 17v2\" /\u003e\u003cpath d=\"M5 18H3\" /\u003e","l-sprout":"\u003cpath d=\"M7 20h10\" /\u003e\u003cpath d=\"M10 20c5.5-2.5.8-6.4 3-10\" /\u003e\u003cpath d=\"M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z\" /\u003e\u003cpath d=\"M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z\" /\u003e","l-stethoscope":"\u003cpath d=\"M11 2v2\" /\u003e\u003cpath d=\"M5 2v2\" /\u003e\u003cpath d=\"M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1\" /\u003e\u003cpath d=\"M8 15a6 6 0 0 0 12 0v-3\" /\u003e\u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e","l-thumbs-down":"\u003cpath d=\"M17 14V2\" /\u003e\u003cpath d=\"M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z\" /\u003e","l-thumbs-up":"\u003cpath d=\"M7 10v12\" /\u003e\u003cpath d=\"M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z\" /\u003e","l-volume-2":"\u003cpath d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /\u003e\u003cpath d=\"M16 9a5 5 0 0 1 0 6\" /\u003e\u003cpath d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" /\u003e","l-x":"\u003cpath d=\"M18 6 6 18\" /\u003e\u003cpath d=\"m6 6 12 12\" /\u003e","b-luz":"\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e","b-lupa":"\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"/\u003e\u003cpath d=\"M20 20l-4-4\"/\u003e","b-a11y":"\u003ccircle cx=\"12\" cy=\"4.5\" r=\"1.6\"/\u003e\u003cpath d=\"M5 8.5l7 1.8 7-1.8M12 10.3V15M9 21l3-6 3 6\"/\u003e","b-menu":"\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e","b-seta":"\u003cpath d=\"M5 12h14M13 6l6 6-6 6\"/\u003e","whats":"\u003cpath d=\"M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z\"/\u003e\u003cpath d=\"M9 9.5c0 3 2.5 5.5 5.5 5.5\"/\u003e","l-mountain-snow":"\u003cpath d=\"m8 3 4 8 5-5 5 15H2L8 3z\" /\u003e \u003cpath d=\"M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19\" /\u003e","l-play":"\u003cpolygon points=\"6 3 20 12 6 21 6 3\"/\u003e","l-pointer":"\u003cpath d=\"M22 14a8 8 0 0 1-8 8\" /\u003e\u003cpath d=\"M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2\" /\u003e\u003cpath d=\"M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1\" /\u003e\u003cpath d=\"M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10\" /\u003e\u003cpath d=\"M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\" /\u003e","l-thermometer":"\u003cpath d=\"M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z\" /\u003e","l-columns-2":"\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" /\u003e\u003cpath d=\"M12 3v18\" /\u003e","l-id-card":"\u003cpath d=\"M16 10h2\" /\u003e\u003cpath d=\"M16 14h2\" /\u003e\u003cpath d=\"M6.17 15a3 3 0 0 1 5.66 0\" /\u003e\u003ccircle cx=\"9\" cy=\"11\" r=\"2\" /\u003e\u003crect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\" /\u003e","l-backpack":"\u003cpath d=\"M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\" /\u003e\u003cpath d=\"M8 10h8\" /\u003e\u003cpath d=\"M8 18h8\" /\u003e\u003cpath d=\"M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6\" /\u003e\u003cpath d=\"M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2\" /\u003e","l-scissors":"\u003ccircle cx=\"6\" cy=\"6\" r=\"3\" /\u003e\u003cpath d=\"M8.12 8.12 12 12\" /\u003e\u003cpath d=\"M20 4 8.12 15.88\" /\u003e\u003ccircle cx=\"6\" cy=\"18\" r=\"3\" /\u003e\u003cpath d=\"M14.8 14.8 20 20\" /\u003e","l-gamepad-2":"\u003cline x1=\"6\" x2=\"10\" y1=\"11\" y2=\"11\" /\u003e\u003cline x1=\"8\" x2=\"8\" y1=\"9\" y2=\"13\" /\u003e\u003cline x1=\"15\" x2=\"15.01\" y1=\"12\" y2=\"12\" /\u003e\u003cline x1=\"18\" x2=\"18.01\" y1=\"10\" y2=\"10\" /\u003e\u003cpath d=\"M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z\" /\u003e"},"ar":{"entenda":{"resumo":"Neurodiversidade, Síndrome de Down, deficiências e inclusão explicadas de forma simples e responsável.","principio":"Inclusão é enxergar a pessoa antes do diagnóstico.","mosaicoTitulo":"Temas","mosaico":[{"href":"/entenda/tea/","arte":"\u003cpath d=\"M10 32C10 20 24 20 32 32C40 44 54 44 54 32C54 20 40 20 32 32C24 44 10 44 10 32Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\"/\u003e","nome":"Autismo (TEA)","tempo":"5 min"},{"href":"/entenda/sindrome-de-down/","arte":"\u003cg fill=\"currentColor\"\u003e\u003crect x=\"10\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 14.5 32)\"/\u003e\u003crect x=\"10\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 14.5 32)\"/\u003e\u003crect x=\"27.5\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 32 32)\"/\u003e\u003crect x=\"27.5\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 32 32)\"/\u003e\u003crect x=\"45\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 49.5 32)\"/\u003e\u003crect x=\"45\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 49.5 32)\"/\u003e\u003c/g\u003e","nome":"Síndrome de Down","tempo":"3 min"},{"href":"/entenda/tdah/","arte":"\u003cpath d=\"M36 8L16 36h14l-4 20 22-30H34z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/\u003e","nome":"TDAH","tempo":"3 min"},{"href":"/entenda/neurodiversidade/","arte":"\u003ccircle cx=\"22\" cy=\"24\" r=\"9\" class=\"m-1\"/\u003e\u003ccircle cx=\"42\" cy=\"22\" r=\"7\" class=\"m-2\"/\u003e\u003ccircle cx=\"30\" cy=\"42\" r=\"10\" class=\"m-3\"/\u003e\u003ccircle cx=\"48\" cy=\"40\" r=\"6\" class=\"m-4\"/\u003e","nome":"Neurodiversidade","tempo":"1 min"},{"href":"/entenda/tpac/","arte":"\u003cpath d=\"M38 22c0-7-5-12-12-12s-12 5-12 12c0 6 4 8 6 12s-1 9 4 12c4 2 8-1 8-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"round\"/\u003e\u003cpath d=\"M44 20c3 4 3 12 0 16M50 14c6 7 6 21 0 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/\u003e","nome":"TPAC","tempo":"1 min"},{"href":"/entenda/dislexia/","arte":"\u003ctext x=\"32\" y=\"44\" text-anchor=\"middle\" class=\"m-letra\" font-weight=\"700\" font-size=\"30\" fill=\"currentColor\"\u003eb d\u003c/text\u003e","nome":"Dislexia","tempo":"1 min"},{"href":"/entenda/altas-habilidades/","arte":"\u003cpath d=\"M32 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/\u003e","nome":"Altas habilidades","tempo":"1 min"},{"href":"/entenda/paralisia-cerebral/","arte":"\u003ccircle cx=\"34\" cy=\"12\" r=\"5\" fill=\"currentColor\"/\u003e\u003cg fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M33 20L31 37H44L48 51\"/\u003e\u003cpath d=\"M31 27H42\"/\u003e\u003cpath d=\"M23 31A13 13 0 1 0 44 45\"/\u003e\u003c/g\u003e","nome":"Paralisia cerebral","tempo":"1 min"},{"href":"#cat-deficiencias","arte":"\u003cpath d=\"M8 32s9-14 24-14 24 14 24 14-9 14-24 14S8 32 8 32z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\"/\u003e\u003ccircle cx=\"32\" cy=\"32\" r=\"6\" fill=\"currentColor\"/\u003e","nome":"Deficiências","tempo":""}],"comece":{"titulo":"Comece por aqui","texto":"Nunca leu sobre o assunto? Siga estes 3 passos.","passos":[{"href":"/entenda/inclusao-e-acessibilidade/","num":"01","titulo":"O que é inclusão","texto":"O ponto de partida: inclusão e acessibilidade."},{"href":"/entenda/neurodiversidade/","num":"02","titulo":"Neurodiversidade","texto":"Por que cada cérebro funciona de um jeito."},{"href":"/na-pratica/inclusao-no-cotidiano/","num":"03","titulo":"Na prática","texto":"Pequenas atitudes para começar hoje."}]},"todosTitulo":"Todos os temas","exploreTitulo":"Explore também","explore":[{"href":"/simbolos/","titulo":"Símbolos e cores","texto":"O que significam o girassol, o infinito, o laço azul e amarelo e outros."},{"href":"/calendario/","titulo":"Calendário da inclusão","texto":"As datas importantes do ano, com explicação de cada uma."},{"href":"/historia/","titulo":"História da inclusão","texto":"Da exclusão à inclusão: os marcos que mudaram tudo."},{"href":"/materiais/","titulo":"Materiais para baixar","texto":"Rotina visual, prancha de comunicação, checklist e mais."}],"pontes":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"},{"titulo":"Entendeu? Agora é hora de agir.","texto":"Veja atitudes simples para acolher pessoas e famílias na igreja, na escola e no dia a dia.","href":"/na-pratica/","botao":"Ver inclusão na prática"}]},"pergunte":{"nome":"Luz","ponto":"Assistente do Projeto Luz da Inclusão","titulo":"Olá! Eu sou a Luz.","texto":"Sobre o que você quer conversar hoje? Escreva do seu jeito ou comece por um tema.","temas":[{"nome":"Entender","perguntas":["O que é TEA?","O que é neurodiversidade?"]},{"nome":"Na igreja","perguntas":["Como acolher uma criança autista no culto?","Como deixar o ministério infantil mais inclusivo?"]},{"nome":"Família e escola","perguntas":["O que é sobrecarga sensorial?","Como apoiar uma criança com TDAH?"]},{"nome":"Fé e inclusão","perguntas":["O que a Bíblia fala sobre inclusão?","Deficiência é castigo de Deus?"]}],"credito":["Os versículos das respostas vêm de uma tradução da Bíblia, a ONBV.","Versículos (ONBV): Biblica® Open Nova Bíblia Viva™ © 2007, 2010 Biblica, Inc. · Licença CC BY-SA 4.0 · Original grátis em www.biblica.com e open.bible"],"rotulo":"Sua pergunta para a Luz","placeholder":"Escreva sua pergunta…","maximo":500,"enviar":"Enviar pergunta","dicas":["Sem dados pessoais","Precisa conversar? CVV 188"],"comoTitulo":"Como a Luz funciona","como":[{"titulo":"Com base no portal","html":"quando o assunto está no portal, a Luz responde com base nele e mostra onde ler mais."},{"titulo":"Resposta geral","html":"quando não está, mas é dos temas do projeto, ela dá uma resposta geral, sempre marcada."},{"titulo":"Privacidade","html":"não escreva nomes, telefones, e-mails, documentos ou detalhes de saúde de alguém. As perguntas são processadas pelo Google Gemini e não ficam guardadas no portal. \u003ca href=\"/privacidade/\"\u003eSaiba mais\u003c/a\u003e."},{"titulo":"Conversa","html":"até 10 perguntas por visita (\"oi\" e \"obrigado\" não contam). Tudo some ao recarregar ou clicar em \"Nova conversa\"."},{"titulo":"Limites","html":"a Luz pode errar e não substitui profissionais. Só profissionais de saúde avaliam e diagnosticam."},{"titulo":"Precisa conversar agora?","html":"O CVV atende de graça, 24 horas: ligue \u003ca href=\"tel:188\"\u003e188\u003c/a\u003e."}],"creditosTitulo":"Créditos completos","creditos":[{"lang":"","html":"Biblica® Open Nova Bíblia Viva™"},{"lang":"","html":"Copyright © 2007, 2010 by Biblica, Inc."},{"lang":"","html":"“Biblica” é uma marca registrada na Oficina de Patentes e Marcas dos Estados Unidos por Biblica, Inc. Usado com permissão."},{"lang":"en","html":"“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission."},{"lang":"","html":"Licença Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0): \u003ca href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\"\u003ecreativecommons.org/licenses/by-sa/4.0\u003c/a\u003e"},{"lang":"","html":"O original, dos detentores dos direitos, está disponível de graça em \u003ca href=\"https://www.biblica.com\" target=\"_blank\" rel=\"noopener noreferrer\"\u003ewww.biblica.com\u003c/a\u003e e \u003ca href=\"https://open.bible\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eopen.bible\u003c/a\u003e. Versículos citados sem alteração."}]},"verbete":{"rotulos":["Em palavras simples","Definição técnica","Exemplo prático"],"posicao":"Termo {n} de {total} no glossário","compartilhar":"Este termo pode ajudar alguém?","subtitulos":["Termos relacionados","Conteúdos que falam sobre isso"],"anterior":"Termo anterior","proximo":"Próximo termo","todos":"Ver todos os termos","ler":"Ler conteúdo"}},"ministracoes":{"itens":[{"titulo":"Pode ou não pode?","frase":"Nem tudo o que podemos fazer convém para quem decidiu seguir Jesus.","refs":"Lucas 9:23; João 13:35; Gálatas 2:20; 1 Coríntios 6:12; Romanos 12:2","temas":["Identidade cristã","Discipulado","Amor","Domínio próprio","Santidade","Escolhas","Viver para Cristo"]},{"titulo":"Pare de viver na beira do precipício","frase":"Não devemos descobrir até onde podemos chegar perto do pecado; devemos nos afastar dele e nos aproximar de Deus.","refs":"Gênesis 13:12; Gênesis 19; Juízes 16; Provérbios 4:14-15; Gênesis 39:12; Tiago 4:8; Hebreus 12:1-2; João 15:5","temas":["Pecado","Tentação","Santidade","Limites","Ló","Sansão","José","Permanecer em Cristo"]},{"titulo":"Relacionamento com Deus: permanecer, confiar e voltar","frase":"Relacionamento com Deus não é apenas um momento; envolve permanecer nele, confiar mesmo quando não entendemos e voltar quando nos afastamos.","refs":"","temas":["Relacionamento com Deus","Permanência","Confiança","Arrependimento","Fé","Intimidade"]},{"titulo":"O pecado dos outros","frase":"Uma palavra sobre parar de viver julgando os erros dos outros e olhar primeiro para a nossa própria vida diante de Deus.","refs":"","temas":["Julgamento","Hipocrisia","Graça","Arrependimento","Autoavaliação","Amor ao próximo"]},{"titulo":"Jesus preparou um lugar para mim","frase":"Jesus nos chama a confiar nele e promete um lugar preparado junto do Pai. Ele é o caminho, a verdade e a vida.","refs":"João 14:1-6","temas":["Futuro","Confiança","Esperança","Jesus","Caminho","Vida eterna"]},{"titulo":"Com Jesus, eu enfrento o medo","frase":"Elias enfrentou medo, cansaço e desânimo mesmo depois de grandes experiências com Deus. Deus cuidou dele e mostrou que ele não estava sozinho.","refs":"1 Reis 17–19, especialmente 1 Reis 19","temas":["Medo","Coragem","Cansaço","Desânimo","Cuidado de Deus","Confiança","Não estar sozinho"]},{"titulo":"Um encontro com Jesus","frase":"Um encontro com Jesus é mais do que uma emoção forte; é o início de uma transformação. Paulo e Zaqueu mostram diferentes formas de encontro com Cristo.","refs":"Atos 9; Lucas 19; João 15:4","temas":["Encontro com Jesus","Transformação","Paulo","Zaqueu","Relacionamento","Permanecer em Cristo"]},{"titulo":"O fruto mostra o que está acontecendo","frase":"O que acontece dentro de nós começa a aparecer na nossa vida. O fruto revela aquilo que está acontecendo no relacionamento com Jesus.","refs":"Mateus 7:16; Romanos 8:29","temas":["Fruto","Transformação","Caráter","Santificação","Evidências da fé","Vida com Jesus"]}],"bio":["Criador e responsável pelo Projeto Luz da Inclusão.","Há cerca de três anos, a causa da inclusão de crianças neurodivergentes e de pessoas com deficiência começou a crescer fortemente em seu coração. Hoje leva informação, conscientização e acolhimento por meio de conteúdos, palestras e pregações para crianças, adolescentes e jovens."]},"niveis":[{"ate":24,"titulo":"Começando a caminhada","texto":"Todo caminho começa com um passo. Escolha um dos próximos passos abaixo e comece por ele: pequenas atitudes já fazem muita diferença."},{"ate":49,"titulo":"Primeiros passos dados","texto":"A sua igreja já começou a abrir portas. Os próximos passos abaixo ajudam a transformar boa vontade em prática."},{"ate":74,"titulo":"No caminho da inclusão","texto":"Muita coisa já faz parte da rotina da sua igreja. Agora é hora de cuidar dos pontos que ainda ficaram em branco."},{"ate":99,"titulo":"Caminhando bem","texto":"A sua igreja já acolhe de muitas formas. Os detalhes que faltam podem fazer toda a diferença para alguém."},{"ate":100,"titulo":"Igreja que acolhe","texto":"Que alegria! Continue ouvindo as famílias e refaça este checklist pelo menos uma vez por ano."}],"avisoLuz":["Não escreva nome, idade, escola nem dados de saúde da criança (nem de ninguém).","Sua pergunta vai para o Google Gemini e pode ser lida por pessoas do Google. A Luz é para adultos (18 anos ou mais)."],"privacidade":{"titulo":"Privacidade","blocos":[{"titulo":"Subtítulo do topo","resto":"","itens":[{"li":false,"t":"\"O que o portal registra (pouca coisa), para que serve e o que ele nunca faz.\""}]},{"titulo":"Em resumo","resto":"(muda: volta a linha da Luz que a v45 tinha)","itens":[{"li":true,"t":"Não usamos cookies, anúncios nem rastreamento."},{"li":true,"t":"A busca funciona só no seu aparelho: o que você digita nela não é enviado nem guardado."},{"li":true,"t":"Não pedimos cadastro. Só sabemos quem você é se mandar um pedido de palestra ou pregação."},{"li":true,"t":"Nunca vendemos dados. Só os serviços da lista abaixo recebem o necessário para o portal funcionar."}]},{"titulo":"Quem cuida dos seus dados","resto":"","itens":[{"li":false,"t":"O Projeto Luz da Inclusão é um projeto social, sem fins lucrativos e sem empresa por trás. O responsável pelos dados (o controlador, como diz a LGPD) é Pedro Henrique Crispim, criador do projeto. Contato de privacidade: [e-mail de contato]. Respondemos em até 15 dias."}]},{"titulo":"O que registramos","resto":"(muda)","itens":[{"li":true,"t":"**Visitas:** só quantas vezes cada página foi aberta por dia, sem identificar ninguém."},{"li":true,"t":"**Busca:** funciona só no seu aparelho. O que você digita não é enviado nem guardado. Até esta atualização da página, quando uma busca não achava nada, o texto pesquisado era guardado. Esses registros antigos se apagam em até 90 dias na planilha e em até 3 meses nas cópias de segurança. No resumo mensal por e-mail e nas versões antigas da planilha, eles ficam até o responsável apagar."},{"li":true,"t":"**Avaliações e \"Este conteúdo foi útil?\":** são anônimas, sem nome e sem saber quem avaliou. Guardamos a página, a resposta ou a nota e o comentário, se você escrever um. O comentário não é apagado sozinho: fica guardado até você pedir para apagar. Não escreva nome, contato nem dados de saúde de ninguém."},{"li":true,"t":"**Pedidos de palestra ou pregação:** nome, contato, instituição, cidade, data, tema e mensagem, usados só para responder ao seu pedido. Ficam numa planilha privada e também chegam por e-mail ao responsável. Se o pedido já estiver encerrado (palestra feita ou pedido arquivado), o nome e o contato são apagados da planilha 12 meses depois do envio. O resto do pedido, as anotações do atendimento e o e-mail ficam guardados até você pedir para apagar. Se a resposta seguir por e-mail ou WhatsApp, a conversa também fica nesses aplicativos até você pedir para apagar. Você pode retirar a sua autorização quando quiser: escreva para [e-mail de contato], e nós apagamos tudo do nosso lado, inclusive o e-mail e a conversa. Nas cópias de segurança, isso some em até 3 meses."},{"li":true,"t":"**Cópias de segurança:** toda semana, a planilha é copiada para uma pasta privada no Google Drive do responsável. Cada cópia é apagada sozinha em até 3 meses. Por isso, o que sai da planilha ainda pode ficar nas cópias por esse tempo."}]},{"titulo":"Assistente \"Pergunte à Luz\"","resto":"(muda)","itens":[{"li":true,"t":"A Pergunte à Luz está desligada. Enquanto estiver, nada do que você escreve no portal vai para inteligência artificial."},{"li":true,"t":"Se você usou a Luz antes, a sua pergunta foi enviada ao Google Gemini. No plano que usávamos, o Google pode usar perguntas e respostas para melhorar os serviços dele, e pessoas da equipe do Google podem lê-las. Nós não guardamos as perguntas."}]},{"titulo":"No seu aparelho","resto":"(muda)","itens":[{"li":false,"t":"As preferências de acessibilidade, o checklist, as imagens para stories e a lembrança de que você já avaliou (para não perguntar de novo) ficam só no seu navegador e nunca são enviados. Se você usou a Luz, o número sorteado dela não é mais enviado e é apagado do seu navegador na próxima visita."}]},{"titulo":"Crianças","resto":"","itens":[{"li":false,"t":"O portal é para adultos: pais, professores e líderes. O Luz Kids, a área das crianças, não tem cadastro e não pede nenhum dado da criança. O progresso fica só no aparelho. Para abrir um link para fora do Kids, é preciso um adulto. A Luz não existe no Kids."}]},{"titulo":"Serviços usados","resto":"(muda)","itens":[{"li":true,"t":"**GitHub:** hospeda o site."},{"li":true,"t":"**Google:** o Apps Script e as Planilhas guardam os pedidos e as contagens, o Drive guarda as cópias de segurança, e o Gmail recebe o aviso de cada pedido e os e-mails de contato."},{"li":true,"t":"**VLibras, do Governo Federal:** o tradutor de Libras, que só carrega quando você o liga."},{"li":true,"t":"**YouTube, no modo de privacidade:** os vídeos do Luz Kids."},{"li":true,"t":"**WhatsApp:** só se você pedir a resposta do seu pedido por lá."},{"li":false,"t":"Esses serviços podem registrar dados técnicos de acesso, como o endereço IP. O Google, o GitHub e o WhatsApp podem guardar e processar dados em outros países, como os Estados Unidos."}]},{"titulo":"Seus direitos","resto":"","itens":[{"li":false,"t":"Pela LGPD, você pode pedir para saber se temos dados seus e quais são, corrigir, apagar, deixar anônimos ou bloquear, receber uma cópia do que enviou, saber com quem compartilhamos, saber o que acontece se não autorizar e retirar a sua autorização. Escreva para [e-mail de contato]. Como as avaliações são anônimas, para apagar um comentário diga a página, o dia e o texto. Se não respondermos em 15 dias, ou se você não ficar satisfeito com a resposta, pode reclamar na ANPD, a agência do governo que fiscaliza a LGPD (gov.br/anpd)."}]},{"titulo":"Se algo der errado","resto":"","itens":[{"li":false,"t":"Se houver um vazamento de dados que possa prejudicar alguém, avisamos as pessoas afetadas e a ANPD."}]},{"titulo":"Data","resto":"\"Última atualização: 30 de dezembro de 2026.\"","itens":[]}]},"historia":{"titulo":"História da inclusão","resumo":"Da exclusão à inclusão: os marcos que mudaram a forma como enxergamos as pessoas com deficiência.","T1":"Quatro formas de enxergar a deficiência","NOTA":"Nos desenhos, os pontos cinza são pessoas sem deficiência e os coloridos, pessoas com deficiência.","T2":"Linha do tempo","ROT":"Filtrar marcos","TODOS":"Todos","semDef":"pessoas sem deficiência","comDef":"pessoas com deficiência"},"projeto":{"titulo":"Projeto","resumo":"Quem somos, por que existimos e as ações que levam o projeto para além do digital.","T":["Quem somos","Quem está à frente","Nossa identidade","Projeto em ação"],"introId":"O que cada elemento da nossa marca quer dizer.","introAcao":"O Projeto Luz da Inclusão não existe apenas no digital. Aqui você acompanha ações, iniciativas e histórias de quem está sendo alcançado.","lema":"Inclusão é enxergar a pessoa antes do diagnóstico.","fotoAlt":"Pedro Henrique Crispim sorrindo","nome":"Pedro Henrique Crispim","bio":["Criador e responsável pelo Projeto Luz da Inclusão.","Há cerca de três anos, a causa da inclusão de crianças neurodivergentes e de pessoas com deficiência começou a crescer fortemente em seu coração. Hoje leva informação, conscientização e acolhimento por meio de conteúdos, palestras e pregações para crianças, adolescentes e jovens."],"insta":"https://www.instagram.com/pedro_crispiim","instaTexto":"Instagram de Pedro","pecaD":"M 3.67 7.43 L 7.77 7.43 C 8.21 7.43 8.51 7.14 8.36 6.55 A 2.2 2.2 0 1 1 10.7 6.55 C 10.56 7.14 10.85 7.43 11.29 7.43 L 15.39 7.43 A 1.17 1.17 0 0 1 16.56 8.6 L 16.56 12.7 C 16.56 13.14 16.86 13.44 17.44 13.29 A 2.2 2.2 0 1 1 17.44 15.63 C 16.86 15.49 16.56 15.78 16.56 16.22 L 16.56 20.32 A 1.17 1.17 0 0 1 15.39 21.49 L 11.29 21.49 C 10.85 21.49 10.56 21.2 10.7 20.61 A 2.2 2.2 0 1 0 8.36 20.61 C 8.51 21.2 8.21 21.49 7.77 21.49 L 3.67 21.49 A 1.17 1.17 0 0 1 2.5 20.32 L 2.5 16.22 C 2.5 15.78 2.79 15.49 3.38 15.63 A 2.2 2.2 0 1 0 3.38 13.29 C 2.79 13.44 2.5 13.14 2.5 12.7 L 2.5 8.6 A 1.17 1.17 0 0 1 3.67 7.43Z","rotFiltro":"Filtrar ações por categoria","botoes":[["","Todas"],["Evangelismo","Evangelismo"],["Ação social","Ação social"]]},"pratica":{"titulo":"Inclusão na prática","resumo":"Na igreja, na família, na escola e no trabalho: como transformar informação em atitude.","princ":"Conhecer um conceito não basta. Inclusão acontece quando a informação vira atitude.","tPortas":"Onde você quer praticar?","tTodos":"Todos os conteúdos","tExp":"Explore também","explore":[{"href":"/simbolos/","titulo":"Símbolos e cores","texto":"O que significam o girassol, o infinito, o laço azul e amarelo e outros."},{"href":"/calendario/","titulo":"Calendário da inclusão","texto":"As datas importantes do ano, com explicação de cada uma."},{"href":"/historia/","titulo":"História da inclusão","texto":"Da exclusão à inclusão: os marcos que mudaram tudo."},{"href":"/materiais/","titulo":"Materiais para baixar","texto":"Rotina visual, prancha de comunicação, checklist e mais."}],"pontes":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"},{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}]},"ambientes":{"tOutros":"Outros ambientes","tGeral":"Vale em qualquer lugar","pontes":{"na-igreja":[],"na-familia":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"}],"na-escola":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}],"no-trabalho":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"},{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}]},"outros":{"na-igreja":"Outros ambientes","na-familia":"Outros ambientes","na-escola":"Outros ambientes","no-trabalho":"Outros ambientes"},"titulos":{"na-igreja":"Inclusão na igreja","na-familia":"Inclusão na família","na-escola":"Inclusão na escola","no-trabalho":"Inclusão no trabalho"},"ck":{"titulo":"Sua igreja está no caminho da inclusão?","texto":"Faça o checklist interativo em poucos minutos e descubra os próximos passos. Nada do que você marcar é guardado.","href":"/checklist/","botao":"Fazer o checklist"}},"glossario":{"titulo":"Glossário","resumo":"Termos técnicos explicados de forma simples, com exemplos práticos.","rotBusca":"Buscar no glossário","dica":"Digite um termo...","rotFiltro":"Filtrar por categoria","todosT":"Todos","palavra":"termos","vazioT":"Nenhum termo encontrado.","vazioX":"Tente outra palavra ou limpe a busca para ver todos os termos.","limpar":"Limpar busca"},"materiais":{"titulo":"Materiais para baixar","resumo":"Recursos gratuitos para imprimir e usar em casa, na igreja e na escola.","princ":"Recursos gratuitos para imprimir e usar. Pode compartilhar à vontade.","nota":"Os materiais abrem em uma nova aba. Para imprimir, use a opção de impressão do navegador ou do leitor de PDF.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rot":["Para que serve","Como usar"],"dts":["Para quem","Formato"],"baixar":"Baixar PDF","cats":[{"id":"pais","nome":"Pais e cuidadores","icone":"casa"},{"id":"professores","nome":"Professores e voluntários","icone":"livro"},{"id":"igreja","nome":"Igreja e líderes","icone":"cruz"}],"todosM":"Todos os materiais","rotAbas":"Materiais por público","publicos":{"rotina-visual":["pais","professores"],"quadro-primeiro-depois":["pais","professores"],"termometro-das-emocoes":["pais","professores"],"prancha-comunicacao":["pais","professores","igreja"],"cartao-como-me-ajudar":["pais"],"conheca-o-aluno":["pais","professores"],"ficha-de-acolhimento":["pais","professores","igreja"],"guia-voluntarios-ministerio-infantil":["professores","igreja"],"checklist-sala-inclusiva":["professores"],"kids/plano-aula-um-lugar-a-mesa":["professores","igreja"],"kids/trilha-4-semanas-inclusao":["professores","igreja"],"checklist-igreja-inclusiva":["igreja"],"roteiro-visual-do-culto":["igreja","pais"],"cartoes-comunicacao-culto":["igreja","pais"],"placas-inclusao":["igreja","professores"],"cartaz-como-falar":["igreja","professores"],"kids/colorir-arca-de-noe":["kids"],"kids/livrinho-b01":["kids"],"kids/labirinto-ovelha-perdida":["kids"],"kids/caca-palavras-historias-da-biblia":["kids"],"kids/livrinho-b02":["kids"],"kids/livrinho-b03":["kids"],"kids/livrinho-b04":["kids"],"kids/livrinho-b05":["kids"],"kids/livrinho-b06":["kids"],"kids/livrinho-b07":["kids"],"kids/livrinho-b08":["kids"],"kids/livrinho-b09":["kids"],"kids/livrinho-b10":["kids"],"kids/livrinho-b11":["kids"],"kids/livrinho-b12":["kids"],"kids/livrinho-b13":["kids"],"kids/livrinho-b14":["kids"],"kids/livrinho-b15":["kids"],"kids/livrinho-b16":["kids"],"kids/livrinho-b17":["kids"],"kids/livrinho-b18":["kids"],"kids/livrinho-b19":["kids"],"kids/livrinho-b20":["kids"],"kids/livrinho-b21":["kids"],"kids/livrinho-b22":["kids"],"kids/livrinho-b23":["kids"],"kids/livrinho-b24":["kids"],"kids/livrinho-b25":["kids"],"kids/colorir-ovelha-perdida":["kids"],"kids/colorir-paes-e-peixes":["kids"],"kids/colorir-luz-do-mundo":["kids"],"kids/colorir-tunica-de-jose":["kids"],"kids/colorir-rute-no-campo":["kids"],"kids/colorir-daniel-e-os-leoes":["kids"],"kids/colorir-barco-no-lago":["kids"],"kids/colorir-estrela-de-belem":["kids"],"kids/ordene-a-historia-de-noe":["kids"],"kids/quem-e-meu-proximo":["kids"],"kids/ligue-os-pontos-estrela":["kids"],"kids/labirinto-rute-e-noemi":["kids"],"kids/caca-palavras-daniel-e-jose":["kids"],"kids/termometro-da-calma":["kids"],"kids/rotina-visual-kids":["kids"],"kids/massinha-ovelhinha":["kids"]}},"palestras":{"titulo":"Palestras","resumo":"Palestras sobre inclusão, 100% voluntárias, para escolas, igrejas, empresas e grupos.","h2":["Objetivo","Para quem","Como funciona","Quem apresenta","Temas das palestras","Onde já estivemos","Solicite uma palestra"],"bSol":"Solicitar uma palestra","bTemas":"Conhecer os temas","dts":["Para quem","Temas"],"pedir":"Pedir esta palestra","instaTexto":"Instagram de Pedro","ponte":[{"titulo":"Procurando pregações?","texto":"As mensagens bíblicas para crianças, adolescentes e jovens estão na página Ministrações.","href":"/ministracoes/","botao":"Ver ministrações"}],"responsavel":"Pedro Henrique Crispim"},"simbolos":{"titulo":"Símbolos e cores","resumo":"O que significam os símbolos e as cores da inclusão, de onde vieram e como usar com respeito.","princ":"Símbolos ajudam a identificar, conscientizar e acolher. Conhecer o significado de cada um é um jeito simples de praticar a inclusão.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rotNav":"Grupos de símbolos","saiba":["Saiba mais"],"dts":["História","No dia a dia","Atenção"],"ponte":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}],"desenhos":{"acesso":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2448B8\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003ccircle cx=\"34\" cy=\"12\" r=\"5\" fill=\"#fff\"/\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M33 20L31 37H44L48 51\"/\u003e\u003cpath d=\"M31 27H42\"/\u003e\u003cpath d=\"M23 31A13 13 0 1 0 44 45\"/\u003e\u003c/g\u003e\u003c/g\u003e","girassol":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2E9A6B\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(0 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(30 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(60 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(90 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(120 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(150 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(180 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(210 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(240 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(270 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(300 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(330 32 32)\"/\u003e\u003ccircle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#6B3E1F\"/\u003e\u003ccircle cx=\"29\" cy=\"30\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003ccircle cx=\"35\" cy=\"31\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003ccircle cx=\"31\" cy=\"36\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003c/g\u003e","quebra-cabeca":"\u003cg transform=\"translate(5 17.5) scale(0.84)\"\u003e\u003cpath fill=\"#2448B8\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e","fita-quebra-cabeca":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"10\" y1=\"0\" x2=\"54\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\"0\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".25\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".25\" stop-color=\"var(--amarelo)\"/\u003e\u003cstop offset=\".5\" stop-color=\"var(--amarelo)\"/\u003e\u003cstop offset=\".5\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".75\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".75\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\"1\" stop-color=\"#2E9A6B\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cg fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","infinito":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"9\" y1=\"0\" x2=\"55\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\"0\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".2\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".2\" stop-color=\"#FFC83D\"/\u003e\u003cstop offset=\".4\" stop-color=\"#FFC83D\"/\u003e\u003cstop offset=\".4\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\".6\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\".6\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".8\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".8\" stop-color=\"#8E44AD\"/\u003e\u003cstop offset=\"1\" stop-color=\"#8E44AD\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cpath d=\"M12 32C12 21 25 21 32 32C39 43 52 43 52 32C52 21 39 21 32 32C25 43 12 43 12 32Z\" fill=\"none\" stroke=\"#121633\" stroke-width=\"10.5\" stroke-linejoin=\"round\"/\u003e\u003cpath d=\"M12 32C12 21 25 21 32 32C39 43 52 43 52 32C52 21 39 21 32 32C25 43 12 43 12 32Z\" fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"6.5\" stroke-linejoin=\"round\"/\u003e","laco-down":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"18\" y1=\"0\" x2=\"46\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\".5\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".5\" stop-color=\"var(--amarelo)\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cg fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","meias":"\u003cg\u003e\u003cpath d=\"M14 8H25V36C25 44 20 48 14 48H8C3 48 3 40 8 40H14Z\" fill=\"var(--amarelo)\"/\u003e\u003crect x=\"14\" y=\"14\" width=\"11\" height=\"4\" fill=\"#E04A3F\"/\u003e\u003crect x=\"14\" y=\"24\" width=\"11\" height=\"4\" fill=\"#E04A3F\"/\u003e\u003c/g\u003e\u003cg transform=\"translate(26 6)\"\u003e\u003cpath d=\"M14 8H25V36C25 44 20 48 14 48H8C3 48 3 40 8 40H14Z\" fill=\"#2448B8\"/\u003e\u003ccircle cx=\"18\" cy=\"16\" r=\"2\" fill=\"#fff\"/\u003e\u003ccircle cx=\"21\" cy=\"25\" r=\"2\" fill=\"#fff\"/\u003e\u003ccircle cx=\"17\" cy=\"33\" r=\"2\" fill=\"#fff\"/\u003e\u003c/g\u003e","surdez":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2448B8\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M42 22C42 14 36 9 29 9C21 9 17 15 17 22C17 29 22 31 24 36C26 41 23 46 28 49C32 51 36 48 36 44\"/\u003e\u003cpath d=\"M26 23C26 18 33 17 34 22C35 27 29 28 29 32\"/\u003e\u003cpath d=\"M12 54L52 12\"/\u003e\u003c/g\u003e\u003c/g\u003e","libras":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#0F1B4C\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cpath d=\"M22 50V30C22 27 26 27 26 30V20C26 17 30 17 30 20V18C30 15 34 15 34 18V20C34 17 38 17 38 20V35L41 31C43 28 47 30 45 34L38 46C36 50 33 52 29 52H24C23 52 22 51 22 50Z\" fill=\"#fff\"/\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\"\u003e\u003cpath d=\"M13 18C9 23 9 31 13 36\"/\u003e\u003cpath d=\"M51 16C55 21 55 29 51 34\"/\u003e\u003c/g\u003e\u003c/g\u003e","bengala":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#121633\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\"\u003e\u003cpath d=\"M20 12C17 6 10 7 10 13\" stroke=\"#fff\"/\u003e\u003cpath d=\"M20 12L39 47\" stroke=\"#fff\"/\u003e\u003cpath d=\"M39 47L43 55\" stroke=\"#E04A3F\"/\u003e\u003c/g\u003e\u003c/g\u003e","pata":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#FFC83D\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"#121633\"\u003e\u003cellipse cx=\"32\" cy=\"40\" rx=\"12\" ry=\"10\"/\u003e\u003ccircle cx=\"18\" cy=\"27\" r=\"5.5\"/\u003e\u003ccircle cx=\"27\" cy=\"18\" r=\"5.5\"/\u003e\u003ccircle cx=\"37\" cy=\"18\" r=\"5.5\"/\u003e\u003ccircle cx=\"46\" cy=\"27\" r=\"5.5\"/\u003e\u003c/g\u003e\u003c/g\u003e","laco-azul":"\u003cg fill=\"none\" stroke=\"#2448B8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","laco-verde":"\u003cg fill=\"none\" stroke=\"#2E9A6B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","laco-azul-escuro":"\u003cg fill=\"none\" stroke=\"#1B2A6B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e"},"legendaTdah":"laço laranja"},"calendario":{"titulo":"Calendário da inclusão","resumo":"As datas mais importantes do ano. Toque em uma data para saber o que ela significa.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rotMes":"Escolher mês","setas":["mês anterior","próximo mês"],"tLista":"Datas deste mês","tAno":"Ver todas as datas do ano em lista","tStories":"Imagem para stories","nota":"Dica: o calendário também é um ótimo planejamento de conteúdos e ações para o ano todo.","tComo":"Como participar:","tRef":"Referência:","MESES":["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"],"SEMANA":["D","S","T","Q","Q","S","S"],"SEMANA_LONGA":["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"],"SEM":"Nenhuma data cadastrada neste mês.","TODO":"Todo o mês de "},"inicio":{"topo":"\u003cdiv class=\"container topo__barra\"\u003e\n    \u003ca class=\"marca\" href=\"#/inicio\" aria-label=\"Projeto Luz da Inclusão, página inicial\"\u003e\n      \u003cspan class=\"selo\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"44 40 152 222\"\u003e\u003cpath class=\"lamp-vidro\" d=\"M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z\"/\u003e\u003cg transform=\"translate(84.34 98.86) scale(1.1)\"\u003e\u003cpath class=\"lamp-peca\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e\u003crect class=\"lamp-base\" x=\"84\" y=\"212\" width=\"72\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base\" x=\"90\" y=\"230\" width=\"60\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base\" x=\"104\" y=\"248\" width=\"32\" height=\"10\" rx=\"5\"/\u003e\u003c/svg\u003e\u003c/span\u003e\n      \u003cspan class=\"marca__texto\"\u003e\u003cspan class=\"marca__pre\"\u003eProjeto\u003c/span\u003e \u003cspan class=\"marca__nome\"\u003eLuz da Inclusão\u003c/span\u003e\u003c/span\u003e\n    \u003c/a\u003e\n    \u003cnav class=\"topo__nav\" aria-label=\"Principal\"\u003e\u003cul\u003e\n      \u003cli\u003e\u003ca href=\"#/inicio\" aria-current=\"page\"\u003eInício\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/entenda\"\u003eEntenda\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/na-pratica\"\u003eInclusão na prática\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/fe-e-inclusao\"\u003eFé e inclusão\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/palestras\"\u003ePalestras\u003c/a\u003e\u003c/li\u003e\n    \u003c/ul\u003e\u003c/nav\u003e\n    \u003cdiv class=\"topo__acoes\"\u003e\n      \u003ca class=\"btn-pergunte so-pc\" href=\"#/pergunte\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003ePergunte à Luz\u003c/a\u003e\n      \u003ca class=\"btn-ico btn-ico--luz\" href=\"#/pergunte\" aria-label=\"Pergunte à Luz, a assistente do portal\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003e\u003c/a\u003e\n      \u003cbutton class=\"btn-ico\" type=\"button\" aria-label=\"Buscar no portal\" data-buscar\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"/\u003e\u003cpath d=\"M20 20l-4-4\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-ico so-pc\" type=\"button\" aria-label=\"Acessibilidade\" data-a11y\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"12\" cy=\"4.5\" r=\"1.6\"/\u003e\u003cpath d=\"M5 8.5l7 1.8 7-1.8M12 10.3V15M9 21l3-6 3 6\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-ico btn-menu-cel\" type=\"button\" data-tudo aria-label=\"Tudo: ver todas as páginas e Acessibilidade\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-tudo\" type=\"button\" data-tudo\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e\u003c/svg\u003eTudo\u003cspan class=\"sr-only\"\u003e: ver todas as páginas\u003c/span\u003e\u003c/button\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e","main":"\u003csection class=\"hero\" aria-labelledby=\"hero-titulo\"\u003e\n    \u003cdiv class=\"container hero__grade\"\u003e\n      \u003cdiv class=\"hero__conteudo\"\u003e\n        \u003ch1 id=\"hero-titulo\" class=\"hero__titulo\"\u003eUm projeto que nasceu do propósito de \u003cspan class=\"grifo\"\u003eamar, acolher e&nbsp;incluir.\u003c/span\u003e\u003c/h1\u003e\n        \u003cp class=\"hero__texto\"\u003eInformação e acolhimento sobre inclusão, neurodiversidade e&nbsp;deficiência\u003cspan class=\"fe-cel\"\u003e, com a&nbsp;fé&nbsp;cristã como&nbsp;base\u003c/span\u003e.\u003c/p\u003e\n        \u003cdiv class=\"hero__acoes\"\u003e\n          \u003ca class=\"botao botao--luz\" href=\"#/projeto\"\u003eConheça o projeto\u003c/a\u003e\n          \u003ca class=\"link-seta\" href=\"#/entenda\"\u003eEntenda a inclusão\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M5 12h14M13 6l6 6-6 6\"/\u003e\u003c/svg\u003e\u003c/a\u003e\n        \u003c/div\u003e\n      \u003c/div\u003e\n\n      \u003cdiv class=\"noite hero__arte\"\u003e\n        \u003cdiv class=\"noite__cartao\"\u003e\n          \u003csvg viewBox=\"0 0 240 270\" aria-hidden=\"true\" class=\"noite__ondas\"\u003e\u003ccircle class=\"onda-3\" cx=\"120\" cy=\"118\" r=\"262\"/\u003e\u003ccircle class=\"onda-2\" cx=\"120\" cy=\"118\" r=\"200\"/\u003e\u003ccircle class=\"onda-1\" cx=\"120\" cy=\"118\" r=\"146\"/\u003e\u003c/svg\u003e\n          \u003csvg viewBox=\"0 0 240 270\" aria-hidden=\"true\" class=\"noite__lamp\"\u003e\n            \u003cdefs\u003e\u003cradialGradient id=\"brilho\" cx=\"50%\" cy=\"50%\" r=\"50%\"\u003e\u003cstop offset=\"0%\" class=\"lamp-stop1\"/\u003e\u003cstop offset=\"100%\" class=\"lamp-stop2\"/\u003e\u003c/radialGradient\u003e\u003c/defs\u003e\n            \u003ccircle class=\"lamp-brilho\" cx=\"120\" cy=\"118\" r=\"118\" fill=\"url(#brilho)\"/\u003e\n            \u003cg class=\"lamp-raios\"\u003e\n              \u003cline x1=\"32\" y1=\"118\" x2=\"14\" y2=\"118\" pathLength=\"1\"/\u003e\u003cline x1=\"43.8\" y1=\"74\" x2=\"28.2\" y2=\"65\" pathLength=\"1\"/\u003e\u003cline x1=\"76\" y1=\"41.8\" x2=\"67\" y2=\"26.2\" pathLength=\"1\"/\u003e\u003cline x1=\"120\" y1=\"30\" x2=\"120\" y2=\"12\" pathLength=\"1\"/\u003e\u003cline x1=\"164\" y1=\"41.8\" x2=\"173\" y2=\"26.2\" pathLength=\"1\"/\u003e\u003cline x1=\"196.2\" y1=\"74\" x2=\"211.8\" y2=\"65\" pathLength=\"1\"/\u003e\u003cline x1=\"208\" y1=\"118\" x2=\"226\" y2=\"118\" pathLength=\"1\"/\u003e\n            \u003c/g\u003e\n            \u003cpath class=\"lamp-vidro\" d=\"M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z\"/\u003e\n            \u003cg transform=\"translate(84.34 98.86) scale(1.1)\"\u003e\u003cpath class=\"lamp-peca\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e\n            \u003crect class=\"lamp-base\" x=\"84\" y=\"212\" width=\"72\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base lamp-base--2\" x=\"90\" y=\"230\" width=\"60\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base lamp-base--3\" x=\"104\" y=\"248\" width=\"32\" height=\"10\" rx=\"5\"/\u003e\n          \u003c/svg\u003e\n        \u003c/div\u003e\n        \u003cdiv class=\"noite__faixa\" aria-hidden=\"true\"\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003c/div\u003e\n        \u003cdiv class=\"selo-f selo-f--fe\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M12 3v18M6.5 8.5h11\"/\u003e\u003c/svg\u003e\u003c/span\u003eFé cristã como base\u003c/div\u003e\n        \u003cdiv class=\"balao\"\u003e\n          \u003cdiv class=\"balao__quem\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003e\u003c/span\u003ePergunte à Luz\u003cspan class=\"sr-only\"\u003e, por exemplo:\u003c/span\u003e\u003c/div\u003e\n          \u003cp class=\"balao__frase\"\u003eComo acolher uma criança autista no culto?\u003c/p\u003e\n        \u003c/div\u003e\n      \u003c/div\u003e\n    \u003c/div\u003e\n  \u003c/section\u003e\n\n  \u003csection class=\"pilares\" aria-labelledby=\"pilares-titulo\"\u003e\n    \u003csvg viewBox=\"0 0 1440 80\" preserveAspectRatio=\"none\" class=\"onda\" aria-hidden=\"true\"\u003e\u003cpath d=\"M0 48C240 80 480 80 720 56S1200 8 1440 32V80H0Z\"/\u003e\u003c/svg\u003e\n    \u003cdiv class=\"container\"\u003e\n      \u003ch2 id=\"pilares-titulo\" class=\"titulo-secao\"\u003eInformar, conscientizar, acolher e servir\u003c/h2\u003e\n      \u003cul role=\"list\"\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14\"/\u003e\u003cpath d=\"M8 7h8\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eInformar\u003c/h3\u003e\u003cp\u003eConteúdo claro e responsável para quem quer entender inclusão, neurodiversidade e deficiência.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z\"/\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eConscientizar\u003c/h3\u003e\u003cp\u003eCombater preconceitos com informação e respeito às diferenças.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M12 20s-7-4.4-9.2-8.6C1.2 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.4 3.7 3.8 6.9C19 15.6 12 20 12 20z\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eAcolher\u003c/h3\u003e\u003cp\u003eTornar igrejas, escolas e outros ambientes lugares onde cada pessoa e cada família se sintam recebidas.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\"/\u003e\u003cpath d=\"M2 21v-1.5A4.5 4.5 0 0 1 6.5 15h5a4.5 4.5 0 0 1 4.5 4.5V21\"/\u003e\u003cpath d=\"M16 3.3a4 4 0 0 1 0 7.4M22 21v-1.5a4.5 4.5 0 0 0-3-4.2\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eServir\u003c/h3\u003e\u003cp\u003eTransformar amor em atitude, com ações que alcançam pessoas de verdade.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n      \u003c/ul\u003e\n    \u003c/div\u003e\n  \u003c/section\u003e","titulo":"Um projeto que nasceu do propósito de amar, acolher e incluir.","resumo":"Informação e acolhimento sobre inclusão, neurodiversidade e deficiência, com a fé cristã como base."},"caixinhas":{"icones":{"infinity":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\" /\u003e\u003c/g\u003e","zap":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\" /\u003e\u003c/g\u003e","brain":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12 18V5\" /\u003e \u003cpath d=\"M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4\" /\u003e \u003cpath d=\"M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294\" /\u003e \u003cpath d=\"M17.996 5.125a4 4 0 0 1 2.526 5.77\" /\u003e \u003cpath d=\"M18 18a4 4 0 0 0 2-7.465\" /\u003e \u003cpath d=\"M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517\" /\u003e \u003cpath d=\"M6 18a4 4 0 0 1-2-7.465\" /\u003e \u003cpath d=\"M6.004 5.125a4 4 0 0 0-2.526 5.77\" /\u003e\u003c/g\u003e","audio-lines":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2 10v3\" /\u003e \u003cpath d=\"M6 6v11\" /\u003e \u003cpath d=\"M10 3v18\" /\u003e \u003cpath d=\"M14 8v7\" /\u003e \u003cpath d=\"M18 5v13\" /\u003e \u003cpath d=\"M22 10v3\" /\u003e\u003c/g\u003e","book-a":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\" /\u003e \u003cpath d=\"m8 13 4-7 4 7\" /\u003e \u003cpath d=\"M9.1 11h5.7\" /\u003e\u003c/g\u003e","telescope":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z\" /\u003e \u003ccircle cx=\"12\" cy=\"13\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44\" /\u003e \u003cpath d=\"m13.56 11.747 4.332-.924\" /\u003e \u003cpath d=\"m16 21-3.105-6.21\" /\u003e \u003cpath d=\"M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z\" /\u003e \u003cpath d=\"m6.158 8.633 1.114 4.456\" /\u003e \u003cpath d=\"m8 21 3.105-6.21\" /\u003e \u003ccircle cx=\"12\" cy=\"13\" r=\"2\" /\u003e\u003c/g\u003e","dna":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m10 16 1.5 1.5\" /\u003e \u003cpath d=\"m14 8-1.5-1.5\" /\u003e \u003cpath d=\"M15 2c-1.798 1.998-2.518 3.995-2.807 5.993\" /\u003e \u003cpath d=\"m16.5 10.5 1 1\" /\u003e \u003cpath d=\"m17 6-2.891-2.891\" /\u003e \u003cpath d=\"M2 15c6.667-6 13.333 0 20-6\" /\u003e \u003cpath d=\"m20 9 .891.891\" /\u003e \u003cpath d=\"M3.109 14.109 4 15\" /\u003e \u003cpath d=\"m6.5 12.5 1 1\" /\u003e \u003cpath d=\"m7 18 2.891 2.891\" /\u003e \u003cpath d=\"M9 22c1.798-1.998 2.518-3.995 2.807-5.993\" /\u003e\u003c/g\u003e","blocks":"\u003cg class=\"cx-du\"\u003e\u003crect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2\" /\u003e \u003crect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\" /\u003e\u003c/g\u003e","accessibility":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"16\" cy=\"4\" r=\"1\" fill=\"currentColor\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M13.76 17.5a5 5 0 0 0-6.88-6\" /\u003e \u003cpath d=\"M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13\" /\u003e \u003cpath d=\"M4.24 14.5a5 5 0 0 0 6.88 6\" /\u003e \u003cpath d=\"m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5\" /\u003e \u003ccircle cx=\"16\" cy=\"4\" r=\"1\" fill=\"currentColor\" /\u003e\u003c/g\u003e","eye":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e \u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e \u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e\u003c/g\u003e","ear":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0\" /\u003e \u003cpath d=\"M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4\" /\u003e\u003c/g\u003e","footprints":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\" /\u003e \u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\" /\u003e \u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\" /\u003e \u003cpath d=\"M16 17h4\" /\u003e \u003cpath d=\"M4 13h4\" /\u003e\u003c/g\u003e","door-open":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M14 12h.01\" /\u003e \u003cpath d=\"M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 21H2\" /\u003e \u003cpath d=\"M10 3H7a2 2 0 0 0-2 2v16\" /\u003e \u003cpath d=\"M14 12h.01\" /\u003e \u003cpath d=\"M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z\" /\u003e \u003cpath d=\"M22 21h-3\" /\u003e\u003c/g\u003e","scale":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12 3v18\" /\u003e \u003cpath d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\" /\u003e \u003cpath d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\" /\u003e \u003cpath d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\" /\u003e \u003cpath d=\"M7 21h10\" /\u003e\u003c/g\u003e","messages-square":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z\" /\u003e \u003cpath d=\"M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1\" /\u003e\u003c/g\u003e","layers":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\" /\u003e \u003cpath d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\" /\u003e \u003cpath d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\" /\u003e\u003c/g\u003e","landmark":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 18v-7\" /\u003e \u003cpath d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\" /\u003e \u003cpath d=\"M14 18v-7\" /\u003e \u003cpath d=\"M18 18v-7\" /\u003e \u003cpath d=\"M3 22h18\" /\u003e \u003cpath d=\"M6 18v-7\" /\u003e\u003c/g\u003e","church":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 9h4\" /\u003e \u003cpath d=\"M12 7v5\" /\u003e \u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\" /\u003e \u003cpath d=\"m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9\" /\u003e \u003cpath d=\"M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14\" /\u003e\u003c/g\u003e","shapes":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z\" /\u003e \u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\" /\u003e \u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z\" /\u003e \u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\" /\u003e \u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\" /\u003e\u003c/g\u003e","music":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"18\" cy=\"16\" r=\"3\" /\u003e \u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19\" /\u003e \u003ccircle cx=\"18\" cy=\"16\" r=\"3\" /\u003e \u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003c/g\u003e","hand-heart":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\" /\u003e \u003cpath d=\"m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95\" /\u003e \u003cpath d=\"m2 15 6 6\" /\u003e \u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91\" /\u003e\u003c/g\u003e","stethoscope":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 2v2\" /\u003e \u003cpath d=\"M5 2v2\" /\u003e \u003cpath d=\"M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1\" /\u003e \u003cpath d=\"M8 15a6 6 0 0 0 12 0v-3\" /\u003e \u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e\u003c/g\u003e","users":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /\u003e \u003cpath d=\"M16 3.128a4 4 0 0 1 0 7.744\" /\u003e \u003cpath d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /\u003e \u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e","coffee":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 2v2\" /\u003e \u003cpath d=\"M14 2v2\" /\u003e \u003cpath d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\" /\u003e \u003cpath d=\"M6 2v2\" /\u003e\u003c/g\u003e","message-circle-question":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\" /\u003e \u003cpath d=\"M12 17h.01\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\" /\u003e \u003cpath d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\" /\u003e \u003cpath d=\"M12 17h.01\" /\u003e\u003c/g\u003e","school":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"12\" cy=\"9\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\" /\u003e \u003cpath d=\"M18 4.933V21\" /\u003e \u003cpath d=\"m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6\" /\u003e \u003cpath d=\"m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11\" /\u003e \u003cpath d=\"M6 4.933V21\" /\u003e \u003ccircle cx=\"12\" cy=\"9\" r=\"2\" /\u003e\u003c/g\u003e","handshake":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m11 17 2 2a1 1 0 1 0 3-3\" /\u003e \u003cpath d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\" /\u003e \u003cpath d=\"m21 3 1 11h-2\" /\u003e \u003cpath d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\" /\u003e \u003cpath d=\"M3 4h8\" /\u003e\u003c/g\u003e","user-plus":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /\u003e \u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e \u003cline x1=\"19\" x2=\"19\" y1=\"8\" y2=\"14\" /\u003e \u003cline x1=\"22\" x2=\"16\" y1=\"11\" y2=\"11\" /\u003e\u003c/g\u003e","briefcase":"\u003cg class=\"cx-du\"\u003e\u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\" /\u003e \u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\" /\u003e\u003c/g\u003e","headphones":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" /\u003e\u003c/g\u003e","volume-x":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z\" /\u003e \u003cpath d=\"m16.5 14.5 5-5\" /\u003e \u003cpath d=\"m16.5 9.5 5 5\" /\u003e\u003c/g\u003e","message-square-x":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" /\u003e \u003cpath d=\"m14.5 8.5-5 5\" /\u003e \u003cpath d=\"m9.5 8.5 5 5\" /\u003e\u003c/g\u003e","bus":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"7\" cy=\"18\" r=\"2\" /\u003e \u003ccircle cx=\"16\" cy=\"18\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M8 6v6\" /\u003e \u003cpath d=\"M15 6v6\" /\u003e \u003cpath d=\"M2 12h19.6\" /\u003e \u003cpath d=\"M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3\" /\u003e \u003ccircle cx=\"7\" cy=\"18\" r=\"2\" /\u003e \u003cpath d=\"M9 18h5\" /\u003e \u003ccircle cx=\"16\" cy=\"18\" r=\"2\" /\u003e\u003c/g\u003e","hand":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2\" /\u003e \u003cpath d=\"M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2\" /\u003e \u003cpath d=\"M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8\" /\u003e \u003cpath d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\" /\u003e\u003c/g\u003e","calendar-heart":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125\" /\u003e \u003cpath d=\"M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z\" /\u003e \u003cpath d=\"M16 2v3\" /\u003e \u003cpath d=\"M3 9h18\" /\u003e \u003cpath d=\"M8 2v3\" /\u003e\u003c/g\u003e","users-round":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"10\" cy=\"8\" r=\"5\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M18 21a8 8 0 0 0-16 0\" /\u003e \u003ccircle cx=\"10\" cy=\"8\" r=\"5\" /\u003e \u003cpath d=\"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3\" /\u003e\u003c/g\u003e","sprout":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3\" /\u003e \u003cpath d=\"M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\" /\u003e \u003cpath d=\"M5 21h14\" /\u003e\u003c/g\u003e"},"conteudo":{"entenda/tea":"infinity","entenda/tdah":"zap","entenda/neurodiversidade":"brain","entenda/tpac":"audio-lines","entenda/dislexia":"book-a","entenda/altas-habilidades":"telescope","entenda/sindrome-de-down":"dna","entenda/deficiencia-intelectual":"blocks","entenda/deficiencia-fisica":"accessibility","entenda/deficiencia-visual":"eye","entenda/deficiencia-auditiva":"ear","entenda/paralisia-cerebral":"footprints","entenda/inclusao-e-acessibilidade":"door-open","entenda/capacitismo":"scale","entenda/comunicacao-alternativa":"messages-square","entenda/comorbidade":"layers","entenda/leis-da-inclusao":"landmark","na-pratica/igreja-inclusiva":"church","na-pratica/ministerio-infantil-inclusivo":"shapes","na-pratica/culto-para-todos":"music","na-pratica/apoiar-familias-atipicas":"hand-heart","na-pratica/recebi-um-diagnostico":"stethoscope","na-pratica/conversar-com-familias":"messages-square","na-pratica/irmaos":"users","na-pratica/cuidar-de-quem-cuida":"coffee","na-pratica/falar-com-criancas":"message-circle-question","na-pratica/olhares-e-comentarios":"eye","na-pratica/escola-inclusiva":"school","na-pratica/direitos-na-escola":"scale","na-pratica/familia-e-escola":"handshake","na-pratica/direitos-no-trabalho":"scale","na-pratica/receber-colega":"user-plus","na-pratica/neurodivergentes-no-trabalho":"briefcase","na-pratica/acolher-crianca-autista":"headphones","na-pratica/sobrecarga-sensorial":"volume-x","na-pratica/ambientes-acessiveis":"accessibility","na-pratica/o-que-evitar-falar":"message-square-x","na-pratica/inclusao-no-cotidiano":"bus","na-pratica/formas-de-comunicacao":"hand"},"categoria":{"Apoio e cuidado":{"ico":"hand-heart","tema":"vermelho"},"Sensorial e comunicação":{"ico":"ear","tema":"azul"},"Campanhas e datas":{"ico":"calendar-heart","tema":"verde"},"Inclusão":{"ico":"users-round","tema":"verde"},"Escola e direitos":{"ico":"school","tema":"amarelo"},"Neurodiversidade":{"ico":"infinity","tema":"violeta"},"Desenvolvimento":{"ico":"sprout","tema":"violeta"},"Deficiência":{"ico":"accessibility","tema":"azul"},"Leis e direitos":{"ico":"scale","tema":"amarelo"}},"secao":{"neurodiversidade":"violeta","sindrome-de-down":"vermelho","deficiencias":"azul","inclusao":"verde","na-igreja":"violeta","na-familia":"verde","na-escola":"amarelo","no-trabalho":"azul","acolher-pessoas":"vermelho"},"figuras":{"na-pratica/escola-inclusiva":{"fig":"cadeira","arquivo":"escola-cadeira.webp","w":394,"h":400},"na-pratica/direitos-na-escola":{"fig":"muletas","arquivo":"escola-muletas.webp","w":263,"h":400},"na-pratica/familia-e-escola":{"fig":"andador","arquivo":"escola-andador.webp","w":535,"h":400}},"semSimbolo":true}};
+window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpath d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/\u003e","olho":"\u003cpath d=\"M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0\"/\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\"/\u003e","coracao":"\u003cpath d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"/\u003e","pessoas":"\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\"/\u003e\u003cpath d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/\u003e\u003cpath d=\"M16 3.13a4 4 0 0 1 0 7.75\"/\u003e","peca":"\u003cpath d=\"M15.39 4.39a1 1 0 0 0 1.68-.47 2.5 2.5 0 1 1 3.01 3.01 1 1 0 0 0-.47 1.68l1.68 1.68a2.41 2.41 0 0 1 0 3.42l-1.68 1.68a1 1 0 0 1-1.68-.47 2.5 2.5 0 1 0-3.01 3.01 1 1 0 0 1 .47 1.68l-1.68 1.68a2.41 2.41 0 0 1-3.42 0l-1.68-1.68a1 1 0 0 0-1.68.47 2.5 2.5 0 1 1-3.01-3.01 1 1 0 0 0 .47-1.68l-1.68-1.68a2.41 2.41 0 0 1 0-3.42l1.68-1.68a1 1 0 0 1 1.68.47 2.5 2.5 0 1 0 3.01-3.01 1 1 0 0 1-.47-1.68l1.68-1.68a2.41 2.41 0 0 1 3.42 0z\"/\u003e","cruz":"\u003cpath d=\"M12 3v18\"/\u003e\u003cpath d=\"M7 8.5h10\"/\u003e","microfone":"\u003cpath d=\"M12 19v3\"/\u003e\u003cpath d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/\u003e\u003crect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/\u003e","lupa":"\u003ccircle cx=\"11\" cy=\"11\" r=\"8\"/\u003e\u003cpath d=\"m21 21-4.3-4.3\"/\u003e","luz":"\u003cpath d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\"/\u003e\u003cpath d=\"M9 18h6\"/\u003e\u003cpath d=\"M10 22h4\"/\u003e","instagram":"\u003crect width=\"20\" height=\"20\" x=\"2\" y=\"2\" rx=\"5\"/\u003e\u003cpath d=\"M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z\"/\u003e\u003cpath d=\"M17.5 6.5h.01\"/\u003e","email":"\u003crect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/\u003e\u003cpath d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/\u003e","menu":"\u003cpath d=\"M4 6h16\"/\u003e\u003cpath d=\"M4 12h16\"/\u003e\u003cpath d=\"M4 18h16\"/\u003e","fechar":"\u003cpath d=\"M18 6 6 18\"/\u003e\u003cpath d=\"m6 6 12 12\"/\u003e","info":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"M12 16v-4\"/\u003e\u003cpath d=\"M12 8h.01\"/\u003e","casa":"\u003cpath d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/\u003e","maleta":"\u003cpath d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/\u003e\u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/\u003e","igreja":"\u003cpath d=\"M10 9h4\"/\u003e\u003cpath d=\"M12 7v5\"/\u003e\u003cpath d=\"M14 22v-4a2 2 0 0 0-4 0v4\"/\u003e\u003cpath d=\"M18 22V5.62a1 1 0 0 0-.55-.9l-4.56-2.27a2 2 0 0 0-1.78 0L6.55 4.72a1 1 0 0 0-.55.9V22\"/\u003e\u003cpath d=\"m18 7 3.45 1.72a1 1 0 0 1 .55.9V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9.38a1 1 0 0 1 .55-.9L6 7\"/\u003e","escola":"\u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/\u003e\u003cpath d=\"M18 5v16\"/\u003e\u003cpath d=\"m4 6 7.1-3.79a2 2 0 0 1 1.8 0L20 6\"/\u003e\u003cpath d=\"m6 11-3.52 2.15a1 1 0 0 0-.48.85V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.85L18 11\"/\u003e\u003cpath d=\"M6 5v16\"/\u003e\u003ccircle cx=\"12\" cy=\"9\" r=\"2\"/\u003e","familia":"\u003cpath d=\"M8.62 13.8A2.25 2.25 0 1 1 12 10.84a2.25 2.25 0 1 1 3.38 2.96l-2.63 2.86a1 1 0 0 1-1.5 0z\"/\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/\u003e","impressora":"\u003cpath d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"/\u003e\u003cpath d=\"M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6\"/\u003e\u003crect x=\"6\" y=\"14\" width=\"12\" height=\"8\" rx=\"1\"/\u003e","formas":"\u003cpath d=\"M8.3 10a.7.7 0 0 1-.63-1.08L11.4 3a.7.7 0 0 1 1.2-.04L16.3 8.9a.7.7 0 0 1-.57 1.1Z\"/\u003e\u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/\u003e\u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\"/\u003e","pergunta":"\u003cpath d=\"M2.99 16.34a2 2 0 0 1 .1 1.17l-1.07 3.29a1 1 0 0 0 1.24 1.17l3.41-1a2 2 0 0 1 1.1.09 10 10 0 1 0-4.78-4.72\"/\u003e\u003cpath d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"/\u003e\u003cpath d=\"M12 17h.01\"/\u003e","a11y":"\u003ccircle cx=\"12\" cy=\"5\" r=\"1\"/\u003e\u003cpath d=\"m9 20 3-6 3 6\"/\u003e\u003cpath d=\"m6 8 6 2 6-2\"/\u003e\u003cpath d=\"M12 10v4\"/\u003e","cerebro":"\u003cpath d=\"M12 18V5\"/\u003e\u003cpath d=\"M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4\"/\u003e\u003cpath d=\"M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294\"/\u003e\u003cpath d=\"M17.996 5.125a4 4 0 0 1 2.526 5.77\"/\u003e\u003cpath d=\"M18 18a4 4 0 0 0 2-7.465\"/\u003e\u003cpath d=\"M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517\"/\u003e\u003cpath d=\"M6 18a4 4 0 0 1-2-7.465\"/\u003e\u003cpath d=\"M6.004 5.125a4 4 0 0 0-2.526 5.77\"/\u003e","conversa":"\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/\u003e","balanca":"\u003cpath d=\"M12 3v18\"/\u003e\u003cpath d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\"/\u003e\u003cpath d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\"/\u003e\u003cpath d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\"/\u003e\u003cpath d=\"M7 21h10\"/\u003e","cuidado":"\u003cpath d=\"M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\"/\u003e\u003cpath d=\"m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95\"/\u003e\u003cpath d=\"m2 15 6 6\"/\u003e\u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91\"/\u003e","cadeado":"\u003crect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\"/\u003e\u003cpath d=\"M7 11V7a5 5 0 0 1 10 0v4\"/\u003e","certo":"\u003cpath d=\"M20 6 9 17l-5-5\"/\u003e","nao":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"m4.9 4.9 14.2 14.2\"/\u003e","seta":"\u003cpath d=\"M5 12h14\"/\u003e\u003cpath d=\"m12 5 7 7-7 7\"/\u003e","seta-dir":"\u003cpath d=\"m9 18 6-6-6-6\"/\u003e","seta-fora":"\u003cpath d=\"M7 7h10v10\"/\u003e\u003cpath d=\"M7 17 17 7\"/\u003e","relogio":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\"/\u003e\u003cpath d=\"M12 6v6l4 2\"/\u003e","infinito":"\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\"/\u003e","raio":"\u003cpath d=\"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z\"/\u003e","ouvido":"\u003cpath d=\"M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0\"/\u003e\u003cpath d=\"M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4\"/\u003e","letras":"\u003cpath d=\"m15 16 2.54-7.33a1.02 1.02 0 0 1 1.92 0L22 16\"/\u003e\u003cpath d=\"M15.7 14h5.6\"/\u003e\u003cpath d=\"m2 16 4.04-9.69a.5.5 0 0 1 .92 0L11 16\"/\u003e\u003cpath d=\"M3.3 13h6.4\"/\u003e","estrela":"\u003cpath d=\"M11.53 2.3a.53.53 0 0 1 .95 0l2.31 4.68a2.12 2.12 0 0 0 1.6 1.16l5.16.76a.53.53 0 0 1 .3.9l-3.74 3.64a2.12 2.12 0 0 0-.61 1.88l.88 5.14a.53.53 0 0 1-.77.56l-4.62-2.43a2.12 2.12 0 0 0-1.97 0L6.4 21.01a.53.53 0 0 1-.77-.56l.88-5.14a2.12 2.12 0 0 0-.61-1.88L2.16 9.8a.53.53 0 0 1 .3-.9l5.16-.76a2.12 2.12 0 0 0 1.6-1.16z\"/\u003e","acessivel":"\u003ccircle cx=\"16\" cy=\"4\" r=\"1\"/\u003e\u003cpath d=\"m18 19 1-7-6 1\"/\u003e\u003cpath d=\"m5 8 3-3 5.5 3-2.36 3.5\"/\u003e\u003cpath d=\"M4.24 14.5a5 5 0 0 0 6.88 6\"/\u003e\u003cpath d=\"M13.76 17.5a5 5 0 0 0-6.88-6\"/\u003e","aspas":"\u003cpath d=\"M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/\u003e\u003cpath d=\"M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/\u003e","baixar":"\u003cpath d=\"M12 15V3\"/\u003e\u003cpath d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/\u003e\u003cpath d=\"m7 10 5 5 5-5\"/\u003e","l-apple":"\u003cpath d=\"M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z\" /\u003e\u003cpath d=\"M10 2c1 .5 2 2 2 5\" /\u003e","l-arrow-left":"\u003cpath d=\"m12 19-7-7 7-7\" /\u003e\u003cpath d=\"M19 12H5\" /\u003e","l-baby":"\u003cpath d=\"M9 12h.01\" /\u003e\u003cpath d=\"M15 12h.01\" /\u003e\u003cpath d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\" /\u003e\u003cpath d=\"M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\" /\u003e","l-book-open":"\u003cpath d=\"M12 7v14\" /\u003e\u003cpath d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\" /\u003e","l-calendar-days":"\u003cpath d=\"M8 2v4\" /\u003e\u003cpath d=\"M16 2v4\" /\u003e\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\" /\u003e\u003cpath d=\"M3 10h18\" /\u003e\u003cpath d=\"M8 14h.01\" /\u003e\u003cpath d=\"M12 14h.01\" /\u003e\u003cpath d=\"M16 14h.01\" /\u003e\u003cpath d=\"M8 18h.01\" /\u003e\u003cpath d=\"M12 18h.01\" /\u003e\u003cpath d=\"M16 18h.01\" /\u003e","l-check":"\u003cpath d=\"M20 6 9 17l-5-5\" /\u003e","l-chevron-down":"\u003cpath d=\"m6 9 6 6 6-6\" /\u003e","l-chevron-right":"\u003cpath d=\"m9 18 6-6-6-6\" /\u003e","l-circle-check":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\" /\u003e\u003cpath d=\"m9 12 2 2 4-4\" /\u003e","l-circle-help":"\u003ccircle cx=\"12\" cy=\"12\" r=\"10\" /\u003e\u003cpath d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\" /\u003e\u003cpath d=\"M12 17h.01\" /\u003e","l-clipboard-check":"\u003crect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\" /\u003e\u003cpath d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\" /\u003e\u003cpath d=\"m9 14 2 2 4-4\" /\u003e","l-door-open":"\u003cpath d=\"M13 4h3a2 2 0 0 1 2 2v14\" /\u003e\u003cpath d=\"M2 20h3\" /\u003e\u003cpath d=\"M13 20h9\" /\u003e\u003cpath d=\"M10 12v.01\" /\u003e\u003cpath d=\"M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z\" /\u003e","l-external-link":"\u003cpath d=\"M15 3h6v6\" /\u003e\u003cpath d=\"M10 14 21 3\" /\u003e\u003cpath d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\" /\u003e","l-eye":"\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e","l-file-text":"\u003cpath d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\" /\u003e\u003cpath d=\"M14 2v4a2 2 0 0 0 2 2h4\" /\u003e\u003cpath d=\"M10 9H8\" /\u003e\u003cpath d=\"M16 13H8\" /\u003e\u003cpath d=\"M16 17H8\" /\u003e","l-flag":"\u003cpath d=\"M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z\" /\u003e\u003cline x1=\"4\" x2=\"4\" y1=\"22\" y2=\"15\" /\u003e","l-footprints":"\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /\u003e\u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /\u003e\u003cpath d=\"M16 17h4\" /\u003e\u003cpath d=\"M4 13h4\" /\u003e","l-hand-heart":"\u003cpath d=\"M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\" /\u003e\u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9\" /\u003e\u003cpath d=\"m2 15 6 6\" /\u003e\u003cpath d=\"M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z\" /\u003e","l-heart-handshake":"\u003cpath d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\" /\u003e\u003cpath d=\"M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66\" /\u003e\u003cpath d=\"m18 15-2-2\" /\u003e\u003cpath d=\"m15 18-2-2\" /\u003e","l-house":"\u003cpath d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /\u003e\u003cpath d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /\u003e","l-image":"\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\" /\u003e\u003ccircle cx=\"9\" cy=\"9\" r=\"2\" /\u003e\u003cpath d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\" /\u003e","l-leaf":"\u003cpath d=\"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z\" /\u003e\u003cpath d=\"M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12\" /\u003e","l-lightbulb":"\u003cpath d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\" /\u003e\u003cpath d=\"M9 18h6\" /\u003e\u003cpath d=\"M10 22h4\" /\u003e","l-list":"\u003cpath d=\"M3 12h.01\" /\u003e\u003cpath d=\"M3 18h.01\" /\u003e\u003cpath d=\"M3 6h.01\" /\u003e\u003cpath d=\"M8 12h13\" /\u003e\u003cpath d=\"M8 18h13\" /\u003e\u003cpath d=\"M8 6h13\" /\u003e","l-map-pin":"\u003cpath d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /\u003e\u003ccircle cx=\"12\" cy=\"10\" r=\"3\" /\u003e","l-megaphone":"\u003cpath d=\"m3 11 18-5v12L3 14v-3z\" /\u003e\u003cpath d=\"M11.6 16.8a3 3 0 1 1-5.8-1.6\" /\u003e","l-mountain":"\u003cpath d=\"m8 3 4 8 5-5 5 15H2L8 3z\" /\u003e","l-rotate-ccw":"\u003cpath d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /\u003e\u003cpath d=\"M3 3v5h5\" /\u003e","l-route":"\u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003cpath d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /\u003e\u003ccircle cx=\"18\" cy=\"5\" r=\"3\" /\u003e","l-share-2":"\u003ccircle cx=\"18\" cy=\"5\" r=\"3\" /\u003e\u003ccircle cx=\"6\" cy=\"12\" r=\"3\" /\u003e\u003ccircle cx=\"18\" cy=\"19\" r=\"3\" /\u003e\u003cline x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\" /\u003e\u003cline x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\" /\u003e","l-shield":"\u003cpath d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /\u003e","l-signpost":"\u003cpath d=\"M12 13v8\" /\u003e\u003cpath d=\"M12 3v3\" /\u003e\u003cpath d=\"M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z\" /\u003e","l-sparkles":"\u003cpath d=\"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z\" /\u003e\u003cpath d=\"M20 3v4\" /\u003e\u003cpath d=\"M22 5h-4\" /\u003e\u003cpath d=\"M4 17v2\" /\u003e\u003cpath d=\"M5 18H3\" /\u003e","l-sprout":"\u003cpath d=\"M7 20h10\" /\u003e\u003cpath d=\"M10 20c5.5-2.5.8-6.4 3-10\" /\u003e\u003cpath d=\"M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z\" /\u003e\u003cpath d=\"M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z\" /\u003e","l-stethoscope":"\u003cpath d=\"M11 2v2\" /\u003e\u003cpath d=\"M5 2v2\" /\u003e\u003cpath d=\"M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1\" /\u003e\u003cpath d=\"M8 15a6 6 0 0 0 12 0v-3\" /\u003e\u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e","l-thumbs-down":"\u003cpath d=\"M17 14V2\" /\u003e\u003cpath d=\"M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z\" /\u003e","l-thumbs-up":"\u003cpath d=\"M7 10v12\" /\u003e\u003cpath d=\"M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z\" /\u003e","l-volume-2":"\u003cpath d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /\u003e\u003cpath d=\"M16 9a5 5 0 0 1 0 6\" /\u003e\u003cpath d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" /\u003e","l-x":"\u003cpath d=\"M18 6 6 18\" /\u003e\u003cpath d=\"m6 6 12 12\" /\u003e","b-luz":"\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e","b-lupa":"\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"/\u003e\u003cpath d=\"M20 20l-4-4\"/\u003e","b-a11y":"\u003ccircle cx=\"12\" cy=\"4.5\" r=\"1.6\"/\u003e\u003cpath d=\"M5 8.5l7 1.8 7-1.8M12 10.3V15M9 21l3-6 3 6\"/\u003e","b-menu":"\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e","b-seta":"\u003cpath d=\"M5 12h14M13 6l6 6-6 6\"/\u003e","whats":"\u003cpath d=\"M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z\"/\u003e\u003cpath d=\"M9 9.5c0 3 2.5 5.5 5.5 5.5\"/\u003e","l-mountain-snow":"\u003cpath d=\"m8 3 4 8 5-5 5 15H2L8 3z\" /\u003e \u003cpath d=\"M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19\" /\u003e","l-play":"\u003cpolygon points=\"6 3 20 12 6 21 6 3\"/\u003e","l-pointer":"\u003cpath d=\"M22 14a8 8 0 0 1-8 8\" /\u003e\u003cpath d=\"M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2\" /\u003e\u003cpath d=\"M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1\" /\u003e\u003cpath d=\"M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10\" /\u003e\u003cpath d=\"M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\" /\u003e","l-thermometer":"\u003cpath d=\"M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z\" /\u003e","l-columns-2":"\u003crect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" /\u003e\u003cpath d=\"M12 3v18\" /\u003e","l-id-card":"\u003cpath d=\"M16 10h2\" /\u003e\u003cpath d=\"M16 14h2\" /\u003e\u003cpath d=\"M6.17 15a3 3 0 0 1 5.66 0\" /\u003e\u003ccircle cx=\"9\" cy=\"11\" r=\"2\" /\u003e\u003crect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\" /\u003e","l-backpack":"\u003cpath d=\"M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z\" /\u003e\u003cpath d=\"M8 10h8\" /\u003e\u003cpath d=\"M8 18h8\" /\u003e\u003cpath d=\"M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6\" /\u003e\u003cpath d=\"M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2\" /\u003e","l-scissors":"\u003ccircle cx=\"6\" cy=\"6\" r=\"3\" /\u003e\u003cpath d=\"M8.12 8.12 12 12\" /\u003e\u003cpath d=\"M20 4 8.12 15.88\" /\u003e\u003ccircle cx=\"6\" cy=\"18\" r=\"3\" /\u003e\u003cpath d=\"M14.8 14.8 20 20\" /\u003e","l-gamepad-2":"\u003cline x1=\"6\" x2=\"10\" y1=\"11\" y2=\"11\" /\u003e\u003cline x1=\"8\" x2=\"8\" y1=\"9\" y2=\"13\" /\u003e\u003cline x1=\"15\" x2=\"15.01\" y1=\"12\" y2=\"12\" /\u003e\u003cline x1=\"18\" x2=\"18.01\" y1=\"10\" y2=\"10\" /\u003e\u003cpath d=\"M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z\" /\u003e"},"ar":{"entenda":{"resumo":"Neurodiversidade, Síndrome de Down, deficiências e inclusão explicadas de forma simples e responsável.","principio":"Inclusão é enxergar a pessoa antes do diagnóstico.","mosaicoTitulo":"Temas","mosaico":[{"href":"/entenda/tea/","arte":"\u003cpath d=\"M10 32C10 20 24 20 32 32C40 44 54 44 54 32C54 20 40 20 32 32C24 44 10 44 10 32Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\"/\u003e","nome":"Autismo (TEA)","tempo":"5 min"},{"href":"/entenda/sindrome-de-down/","arte":"\u003cg fill=\"currentColor\"\u003e\u003crect x=\"10\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 14.5 32)\"/\u003e\u003crect x=\"10\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 14.5 32)\"/\u003e\u003crect x=\"27.5\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 32 32)\"/\u003e\u003crect x=\"27.5\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 32 32)\"/\u003e\u003crect x=\"45\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(-20 49.5 32)\"/\u003e\u003crect x=\"45\" y=\"14\" width=\"9\" height=\"36\" rx=\"4.5\" transform=\"rotate(20 49.5 32)\"/\u003e\u003c/g\u003e","nome":"Síndrome de Down","tempo":"3 min"},{"href":"/entenda/tdah/","arte":"\u003cpath d=\"M36 8L16 36h14l-4 20 22-30H34z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/\u003e","nome":"TDAH","tempo":"3 min"},{"href":"/entenda/neurodiversidade/","arte":"\u003ccircle cx=\"22\" cy=\"24\" r=\"9\" class=\"m-1\"/\u003e\u003ccircle cx=\"42\" cy=\"22\" r=\"7\" class=\"m-2\"/\u003e\u003ccircle cx=\"30\" cy=\"42\" r=\"10\" class=\"m-3\"/\u003e\u003ccircle cx=\"48\" cy=\"40\" r=\"6\" class=\"m-4\"/\u003e","nome":"Neurodiversidade","tempo":"1 min"},{"href":"/entenda/tpac/","arte":"\u003cpath d=\"M38 22c0-7-5-12-12-12s-12 5-12 12c0 6 4 8 6 12s-1 9 4 12c4 2 8-1 8-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"round\"/\u003e\u003cpath d=\"M44 20c3 4 3 12 0 16M50 14c6 7 6 21 0 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/\u003e","nome":"TPAC","tempo":"1 min"},{"href":"/entenda/dislexia/","arte":"\u003ctext x=\"32\" y=\"44\" text-anchor=\"middle\" class=\"m-letra\" font-weight=\"700\" font-size=\"30\" fill=\"currentColor\"\u003eb d\u003c/text\u003e","nome":"Dislexia","tempo":"1 min"},{"href":"/entenda/altas-habilidades/","arte":"\u003cpath d=\"M32 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/\u003e","nome":"Altas habilidades","tempo":"1 min"},{"href":"/entenda/paralisia-cerebral/","arte":"\u003ccircle cx=\"34\" cy=\"12\" r=\"5\" fill=\"currentColor\"/\u003e\u003cg fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M33 20L31 37H44L48 51\"/\u003e\u003cpath d=\"M31 27H42\"/\u003e\u003cpath d=\"M23 31A13 13 0 1 0 44 45\"/\u003e\u003c/g\u003e","nome":"Paralisia cerebral","tempo":"1 min"},{"href":"#cat-deficiencias","arte":"\u003cpath d=\"M8 32s9-14 24-14 24 14 24 14-9 14-24 14S8 32 8 32z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.5\"/\u003e\u003ccircle cx=\"32\" cy=\"32\" r=\"6\" fill=\"currentColor\"/\u003e","nome":"Deficiências","tempo":""}],"comece":{"titulo":"Comece por aqui","texto":"Nunca leu sobre o assunto? Siga estes 3 passos.","passos":[{"href":"/entenda/inclusao-e-acessibilidade/","num":"01","titulo":"O que é inclusão","texto":"O ponto de partida: inclusão e acessibilidade."},{"href":"/entenda/neurodiversidade/","num":"02","titulo":"Neurodiversidade","texto":"Por que cada cérebro funciona de um jeito."},{"href":"/na-pratica/inclusao-no-cotidiano/","num":"03","titulo":"Na prática","texto":"Pequenas atitudes para começar hoje."}]},"todosTitulo":"Todos os temas","exploreTitulo":"Explore também","explore":[{"href":"/simbolos/","titulo":"Símbolos e cores","texto":"O que significam o girassol, o infinito, o laço azul e amarelo e outros."},{"href":"/calendario/","titulo":"Calendário da inclusão","texto":"As datas importantes do ano, com explicação de cada uma."},{"href":"/historia/","titulo":"História da inclusão","texto":"Da exclusão à inclusão: os marcos que mudaram tudo."},{"href":"/materiais/","titulo":"Materiais para baixar","texto":"Rotina visual, prancha de comunicação, checklist e mais."}],"pontes":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"},{"titulo":"Entendeu? Agora é hora de agir.","texto":"Veja atitudes simples para acolher pessoas e famílias na igreja, na escola e no dia a dia.","href":"/na-pratica/","botao":"Ver inclusão na prática"}]},"pergunte":{"nome":"Luz","ponto":"Assistente do Projeto Luz da Inclusão","titulo":"Olá! Eu sou a Luz.","texto":"Sobre o que você quer conversar hoje? Escreva do seu jeito ou comece por um tema.","temas":[{"nome":"Entender","perguntas":["O que é TEA?","O que é neurodiversidade?"]},{"nome":"Na igreja","perguntas":["Como acolher uma criança autista no culto?","Como deixar o ministério infantil mais inclusivo?"]},{"nome":"Família e escola","perguntas":["O que é sobrecarga sensorial?","Como apoiar uma criança com TDAH?"]},{"nome":"Fé e inclusão","perguntas":["O que a Bíblia fala sobre inclusão?","Deficiência é castigo de Deus?"]}],"credito":["Os versículos das respostas vêm de uma tradução da Bíblia, a ONBV.","Versículos (ONBV): Biblica® Open Nova Bíblia Viva™ © 2007, 2010 Biblica, Inc. · Licença CC BY-SA 4.0 · Original grátis em www.biblica.com e open.bible"],"rotulo":"Sua pergunta para a Luz","placeholder":"Escreva sua pergunta…","maximo":500,"enviar":"Enviar pergunta","dicas":["Sem dados pessoais","Precisa conversar? CVV 188"],"comoTitulo":"Como a Luz funciona","como":[{"titulo":"Com base no portal","html":"quando o assunto está no portal, a Luz responde com base nele e mostra onde ler mais."},{"titulo":"Resposta geral","html":"quando não está, mas é dos temas do projeto, ela dá uma resposta geral, sempre marcada."},{"titulo":"Privacidade","html":"não escreva nomes, telefones, e-mails, documentos ou detalhes de saúde de alguém. As perguntas são processadas pelo Google Gemini e não ficam guardadas no portal. \u003ca href=\"/privacidade/\"\u003eSaiba mais\u003c/a\u003e."},{"titulo":"Conversa","html":"até 10 perguntas por visita (\"oi\" e \"obrigado\" não contam). Tudo some ao recarregar ou clicar em \"Nova conversa\"."},{"titulo":"Limites","html":"a Luz pode errar e não substitui profissionais. Só profissionais de saúde avaliam e diagnosticam."},{"titulo":"Precisa conversar agora?","html":"O CVV atende de graça, 24 horas: ligue \u003ca href=\"tel:188\"\u003e188\u003c/a\u003e."}],"creditosTitulo":"Créditos completos","creditos":[{"lang":"","html":"Biblica® Open Nova Bíblia Viva™"},{"lang":"","html":"Copyright © 2007, 2010 by Biblica, Inc."},{"lang":"","html":"“Biblica” é uma marca registrada na Oficina de Patentes e Marcas dos Estados Unidos por Biblica, Inc. Usado com permissão."},{"lang":"en","html":"“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission."},{"lang":"","html":"Licença Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0): \u003ca href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\"\u003ecreativecommons.org/licenses/by-sa/4.0\u003c/a\u003e"},{"lang":"","html":"O original, dos detentores dos direitos, está disponível de graça em \u003ca href=\"https://www.biblica.com\" target=\"_blank\" rel=\"noopener noreferrer\"\u003ewww.biblica.com\u003c/a\u003e e \u003ca href=\"https://open.bible\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eopen.bible\u003c/a\u003e. Versículos citados sem alteração."}]},"verbete":{"rotulos":["Em palavras simples","Definição técnica","Exemplo prático"],"posicao":"Termo {n} de {total} no glossário","compartilhar":"Este termo pode ajudar alguém?","subtitulos":["Termos relacionados","Conteúdos que falam sobre isso"],"anterior":"Termo anterior","proximo":"Próximo termo","todos":"Ver todos os termos","ler":"Ler conteúdo"}},"ministracoes":{"itens":[{"titulo":"Pode ou não pode?","frase":"Nem tudo o que podemos fazer convém para quem decidiu seguir Jesus.","refs":"Lucas 9:23; João 13:35; Gálatas 2:20; 1 Coríntios 6:12; Romanos 12:2","temas":["Identidade cristã","Discipulado","Amor","Domínio próprio","Santidade","Escolhas","Viver para Cristo"]},{"titulo":"Pare de viver na beira do precipício","frase":"Não devemos descobrir até onde podemos chegar perto do pecado; devemos nos afastar dele e nos aproximar de Deus.","refs":"Gênesis 13:12; Gênesis 19; Juízes 16; Provérbios 4:14-15; Gênesis 39:12; Tiago 4:8; Hebreus 12:1-2; João 15:5","temas":["Pecado","Tentação","Santidade","Limites","Ló","Sansão","José","Permanecer em Cristo"]},{"titulo":"Relacionamento com Deus: permanecer, confiar e voltar","frase":"Relacionamento com Deus não é apenas um momento; envolve permanecer nele, confiar mesmo quando não entendemos e voltar quando nos afastamos.","refs":"","temas":["Relacionamento com Deus","Permanência","Confiança","Arrependimento","Fé","Intimidade"]},{"titulo":"O pecado dos outros","frase":"Uma palavra sobre parar de viver julgando os erros dos outros e olhar primeiro para a nossa própria vida diante de Deus.","refs":"","temas":["Julgamento","Hipocrisia","Graça","Arrependimento","Autoavaliação","Amor ao próximo"]},{"titulo":"Jesus preparou um lugar para mim","frase":"Jesus nos chama a confiar nele e promete um lugar preparado junto do Pai. Ele é o caminho, a verdade e a vida.","refs":"João 14:1-6","temas":["Futuro","Confiança","Esperança","Jesus","Caminho","Vida eterna"]},{"titulo":"Com Jesus, eu enfrento o medo","frase":"Elias enfrentou medo, cansaço e desânimo mesmo depois de grandes experiências com Deus. Deus cuidou dele e mostrou que ele não estava sozinho.","refs":"1 Reis 17–19, especialmente 1 Reis 19","temas":["Medo","Coragem","Cansaço","Desânimo","Cuidado de Deus","Confiança","Não estar sozinho"]},{"titulo":"Um encontro com Jesus","frase":"Um encontro com Jesus é mais do que uma emoção forte; é o início de uma transformação. Paulo e Zaqueu mostram diferentes formas de encontro com Cristo.","refs":"Atos 9; Lucas 19; João 15:4","temas":["Encontro com Jesus","Transformação","Paulo","Zaqueu","Relacionamento","Permanecer em Cristo"]},{"titulo":"O fruto mostra o que está acontecendo","frase":"O que acontece dentro de nós começa a aparecer na nossa vida. O fruto revela aquilo que está acontecendo no relacionamento com Jesus.","refs":"Mateus 7:16; Romanos 8:29","temas":["Fruto","Transformação","Caráter","Santificação","Evidências da fé","Vida com Jesus"]}],"bio":["Criador e responsável pelo Projeto Luz da Inclusão.","Há cerca de três anos, a causa da inclusão de crianças neurodivergentes e de pessoas com deficiência começou a crescer fortemente em seu coração. Hoje leva informação, conscientização e acolhimento por meio de conteúdos, palestras e pregações para crianças, adolescentes e jovens."]},"niveis":[{"ate":24,"titulo":"Começando a caminhada","texto":"Todo caminho começa com um passo. Escolha um dos próximos passos abaixo e comece por ele: pequenas atitudes já fazem muita diferença."},{"ate":49,"titulo":"Primeiros passos dados","texto":"A sua igreja já começou a abrir portas. Os próximos passos abaixo ajudam a transformar boa vontade em prática."},{"ate":74,"titulo":"No caminho da inclusão","texto":"Muita coisa já faz parte da rotina da sua igreja. Agora é hora de cuidar dos pontos que ainda ficaram em branco."},{"ate":99,"titulo":"Caminhando bem","texto":"A sua igreja já acolhe de muitas formas. Os detalhes que faltam podem fazer toda a diferença para alguém."},{"ate":100,"titulo":"Igreja que acolhe","texto":"Que alegria! Continue ouvindo as famílias e refaça este checklist pelo menos uma vez por ano."}],"avisoLuz":["Não escreva nome, idade, escola nem dados de saúde da criança (nem de ninguém).","Sua pergunta vai para o Google Gemini e pode ser lida por pessoas do Google. A Luz é para adultos (18 anos ou mais)."],"privacidade":{"titulo":"Privacidade","blocos":[{"titulo":"Subtítulo do topo","resto":"","itens":[{"li":false,"t":"\"O que o portal registra (pouca coisa), para que serve e o que ele nunca faz.\""}]},{"titulo":"Em resumo","resto":"(muda: volta a linha da Luz que a v45 tinha)","itens":[{"li":true,"t":"Não usamos cookies, anúncios nem rastreamento."},{"li":true,"t":"Se você usar a Luz, o seu navegador guarda um número sorteado, só para contar as perguntas."},{"li":true,"t":"Não pedimos cadastro. Só sabemos quem você é se mandar um pedido de palestra ou pregação."},{"li":true,"t":"Nunca vendemos dados. Só os serviços da lista abaixo recebem o necessário para o portal funcionar."}]},{"titulo":"Quem cuida dos seus dados","resto":"","itens":[{"li":false,"t":"O Projeto Luz da Inclusão é um projeto social, sem fins lucrativos e sem empresa por trás. O responsável pelos dados (o controlador, como diz a LGPD) é Pedro Henrique Crispim, criador do projeto. Contato de privacidade: [e-mail de contato]. Respondemos em até 15 dias."}]},{"titulo":"O que registramos","resto":"(muda)","itens":[{"li":true,"t":"**Visitas:** só quantas vezes cada página foi aberta por dia, sem identificar ninguém."},{"li":true,"t":"**Buscas sem resultado:** quando uma busca do portal não acha nada, guardamos só o texto pesquisado, para saber quais conteúdos faltam. Ele fica na planilha por 90 dias e depois é apagado. As buscas mais feitas de cada mês também vão no resumo mensal que o responsável recebe por e-mail. Buscas com e-mail, telefone ou número de documento não são guardadas, nem as que o site reconhece como sendo sobre suicídio, automutilação, violência ou o cansaço de quem cuida. Não pesquise nomes de pessoas."},{"li":true,"t":"**Avaliações e \"Este conteúdo foi útil?\":** são anônimas, sem nome e sem saber quem avaliou. Guardamos a página, a resposta ou a nota e o comentário, se você escrever um. O comentário não é apagado sozinho: fica guardado até você pedir para apagar. Não escreva nome, contato nem dados de saúde de ninguém."},{"li":true,"t":"**Pedidos de palestra ou pregação:** nome, contato, instituição, cidade, data, tema e mensagem, usados só para responder ao seu pedido. Ficam numa planilha privada e também chegam por e-mail ao responsável. Se o pedido já estiver encerrado (palestra feita ou pedido arquivado), o nome e o contato são apagados da planilha 12 meses depois do envio. O resto do pedido, as anotações do atendimento e o e-mail ficam guardados até você pedir para apagar. Se a resposta seguir por e-mail ou WhatsApp, a conversa também fica nesses aplicativos até você pedir para apagar. Você pode retirar a sua autorização quando quiser: escreva para [e-mail de contato], e nós apagamos tudo do nosso lado, inclusive o e-mail e a conversa. Nas cópias de segurança, isso some em até 3 meses."},{"li":true,"t":"**Cópias de segurança:** toda semana, a planilha inteira é copiada para uma pasta privada no Google Drive do responsável. Cada cópia é apagada sozinha em até 3 meses. Por isso, o que sai da planilha ainda pode ficar nas cópias por esse tempo."}]},{"titulo":"Assistente \"Pergunte à Luz\"","resto":"(muda)","itens":[{"li":true,"t":"Sua pergunta vai para o Google Gemini (inteligência artificial) para gerar a resposta, junto com as 2 últimas perguntas e respostas da conversa, para a Luz entender o assunto. No plano que usamos, o Google pode usar perguntas e respostas para melhorar os serviços dele, e pessoas da equipe do Google podem lê-las."},{"li":true,"t":"Por isso, não escreva nome, idade, escola, telefone, documento nem detalhes de saúde de ninguém, principalmente de crianças. Perguntas com e-mail, telefone ou CPF são recusadas antes de sair do portal."},{"li":true,"t":"Não guardamos as perguntas. O portal conta só quantas foram feitas, sem saber de quem são."},{"li":true,"t":"Para limitar as perguntas, o seu navegador guarda um número sorteado, que não diz quem você é, e o envia junto com cada pergunta. Ele vale por 24 horas e é apagado na sua primeira visita depois disso. O servidor guarda só quantas perguntas esse número fez e apaga essa contagem em até 6 horas depois da última pergunta. Para apagar o número antes, limpe os dados de navegação."},{"li":true,"t":"Perguntas que o site reconhece como suicídio, automutilação ou violência não vão para a inteligência artificial: o site mostra na hora onde pedir ajuda."},{"li":true,"t":"A Luz é para adultos (18 anos ou mais)."},{"li":true,"t":"As respostas podem conter erros e não substituem profissionais."}]},{"titulo":"No seu aparelho","resto":"(muda)","itens":[{"li":false,"t":"As preferências de acessibilidade, o checklist, as imagens para stories e a lembrança de que você já avaliou (para não perguntar de novo) ficam só no seu navegador e nunca são enviados. O número sorteado da Luz também fica no navegador, mas vai junto com cada pergunta (veja acima)."}]},{"titulo":"Crianças","resto":"","itens":[{"li":false,"t":"O portal é para adultos: pais, professores e líderes. O Luz Kids, a área das crianças, não tem cadastro e não pede nenhum dado da criança. O progresso fica só no aparelho. Para abrir um link para fora do Kids, é preciso um adulto. A Luz não existe no Kids."}]},{"titulo":"Serviços usados","resto":"(muda)","itens":[{"li":true,"t":"**GitHub:** hospeda o site."},{"li":true,"t":"**Google:** o Apps Script e as Planilhas guardam os pedidos e as contagens, o Drive guarda as cópias de segurança, o Gmail recebe o aviso de cada pedido e os e-mails de contato, e o Gemini responde a Luz."},{"li":true,"t":"**VLibras, do Governo Federal:** o tradutor de Libras, que só carrega quando você o liga."},{"li":true,"t":"**YouTube, no modo de privacidade:** os vídeos do Luz Kids."},{"li":true,"t":"**WhatsApp:** só se você pedir a resposta do seu pedido por lá."},{"li":false,"t":"Esses serviços podem registrar dados técnicos de acesso, como o endereço IP. O Google, o GitHub e o WhatsApp podem guardar e processar dados em outros países, como os Estados Unidos."}]},{"titulo":"Seus direitos","resto":"","itens":[{"li":false,"t":"Pela LGPD, você pode pedir para saber se temos dados seus e quais são, corrigir, apagar, deixar anônimos ou bloquear, receber uma cópia do que enviou, saber com quem compartilhamos, saber o que acontece se não autorizar e retirar a sua autorização. Escreva para [e-mail de contato]. Como as avaliações são anônimas, para apagar um comentário diga a página, o dia e o texto. Se não respondermos em 15 dias, ou se você não ficar satisfeito com a resposta, pode reclamar na ANPD, a agência do governo que fiscaliza a LGPD (gov.br/anpd)."}]},{"titulo":"Se algo der errado","resto":"","itens":[{"li":false,"t":"Se houver um vazamento de dados que possa prejudicar alguém, avisamos as pessoas afetadas e a ANPD."}]},{"titulo":"Data","resto":"\"Última atualização: 25 de dezembro de 2026.\"","itens":[]}]},"historia":{"titulo":"História da inclusão","resumo":"Da exclusão à inclusão: os marcos que mudaram a forma como enxergamos as pessoas com deficiência.","T1":"Quatro formas de enxergar a deficiência","NOTA":"Nos desenhos, os pontos cinza são pessoas sem deficiência e os coloridos, pessoas com deficiência.","T2":"Linha do tempo","ROT":"Filtrar marcos","TODOS":"Todos","semDef":"pessoas sem deficiência","comDef":"pessoas com deficiência"},"projeto":{"titulo":"Projeto","resumo":"Quem somos, por que existimos e as ações que levam o projeto para além do digital.","T":["Quem somos","Quem está à frente","Nossa identidade","Projeto em ação"],"introId":"O que cada elemento da nossa marca quer dizer.","introAcao":"O Projeto Luz da Inclusão não existe apenas no digital. Aqui você acompanha ações, iniciativas e histórias de quem está sendo alcançado.","lema":"Inclusão é enxergar a pessoa antes do diagnóstico.","fotoAlt":"Pedro Henrique Crispim sorrindo","nome":"Pedro Henrique Crispim","bio":["Criador e responsável pelo Projeto Luz da Inclusão.","Há cerca de três anos, a causa da inclusão de crianças neurodivergentes e de pessoas com deficiência começou a crescer fortemente em seu coração. Hoje leva informação, conscientização e acolhimento por meio de conteúdos, palestras e pregações para crianças, adolescentes e jovens."],"insta":"https://www.instagram.com/pedro_crispiim","instaTexto":"Instagram de Pedro","pecaD":"M 3.67 7.43 L 7.77 7.43 C 8.21 7.43 8.51 7.14 8.36 6.55 A 2.2 2.2 0 1 1 10.7 6.55 C 10.56 7.14 10.85 7.43 11.29 7.43 L 15.39 7.43 A 1.17 1.17 0 0 1 16.56 8.6 L 16.56 12.7 C 16.56 13.14 16.86 13.44 17.44 13.29 A 2.2 2.2 0 1 1 17.44 15.63 C 16.86 15.49 16.56 15.78 16.56 16.22 L 16.56 20.32 A 1.17 1.17 0 0 1 15.39 21.49 L 11.29 21.49 C 10.85 21.49 10.56 21.2 10.7 20.61 A 2.2 2.2 0 1 0 8.36 20.61 C 8.51 21.2 8.21 21.49 7.77 21.49 L 3.67 21.49 A 1.17 1.17 0 0 1 2.5 20.32 L 2.5 16.22 C 2.5 15.78 2.79 15.49 3.38 15.63 A 2.2 2.2 0 1 0 3.38 13.29 C 2.79 13.44 2.5 13.14 2.5 12.7 L 2.5 8.6 A 1.17 1.17 0 0 1 3.67 7.43Z","rotFiltro":"Filtrar ações por categoria","botoes":[["","Todas"],["Evangelismo","Evangelismo"],["Ação social","Ação social"]]},"pratica":{"titulo":"Inclusão na prática","resumo":"Na igreja, na família, na escola e no trabalho: como transformar informação em atitude.","princ":"Conhecer um conceito não basta. Inclusão acontece quando a informação vira atitude.","tPortas":"Onde você quer praticar?","tTodos":"Todos os conteúdos","tExp":"Explore também","explore":[{"href":"/simbolos/","titulo":"Símbolos e cores","texto":"O que significam o girassol, o infinito, o laço azul e amarelo e outros."},{"href":"/calendario/","titulo":"Calendário da inclusão","texto":"As datas importantes do ano, com explicação de cada uma."},{"href":"/historia/","titulo":"História da inclusão","texto":"Da exclusão à inclusão: os marcos que mudaram tudo."},{"href":"/materiais/","titulo":"Materiais para baixar","texto":"Rotina visual, prancha de comunicação, checklist e mais."}],"pontes":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"},{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}]},"ambientes":{"tOutros":"Outros ambientes","tGeral":"Vale em qualquer lugar","pontes":{"na-igreja":[],"na-familia":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"}],"na-escola":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}],"no-trabalho":[{"titulo":"Quer entender melhor os conceitos?","texto":"TEA, TDAH, Síndrome de Down e deficiências explicados de forma simples e responsável.","href":"/entenda/","botao":"Ir para Entenda"},{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}]},"outros":{"na-igreja":"Outros ambientes","na-familia":"Outros ambientes","na-escola":"Outros ambientes","no-trabalho":"Outros ambientes"},"titulos":{"na-igreja":"Inclusão na igreja","na-familia":"Inclusão na família","na-escola":"Inclusão na escola","no-trabalho":"Inclusão no trabalho"},"ck":{"titulo":"Sua igreja está no caminho da inclusão?","texto":"Faça o checklist interativo em poucos minutos e descubra os próximos passos. Nada do que você marcar é guardado.","href":"/checklist/","botao":"Fazer o checklist"}},"glossario":{"titulo":"Glossário","resumo":"Termos técnicos explicados de forma simples, com exemplos práticos.","rotBusca":"Buscar no glossário","dica":"Digite um termo...","rotFiltro":"Filtrar por categoria","todosT":"Todos","palavra":"termos","vazioT":"Nenhum termo encontrado.","vazioX":"Tente outra palavra ou limpe a busca para ver todos os termos.","limpar":"Limpar busca"},"materiais":{"titulo":"Materiais para baixar","resumo":"Recursos gratuitos para imprimir e usar em casa, na igreja e na escola.","princ":"Recursos gratuitos para imprimir e usar. Pode compartilhar à vontade.","nota":"Os materiais abrem em uma nova aba. Para imprimir, use a opção de impressão do navegador ou do leitor de PDF.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rot":["Para que serve","Como usar"],"dts":["Para quem","Formato"],"baixar":"Baixar PDF","cats":[{"id":"pais","nome":"Pais e cuidadores","icone":"casa"},{"id":"professores","nome":"Professores e voluntários","icone":"livro"},{"id":"igreja","nome":"Igreja e líderes","icone":"cruz"}],"todosM":"Todos os materiais","rotAbas":"Materiais por público","publicos":{"rotina-visual":["pais","professores"],"quadro-primeiro-depois":["pais","professores"],"termometro-das-emocoes":["pais","professores"],"prancha-comunicacao":["pais","professores","igreja"],"cartao-como-me-ajudar":["pais"],"conheca-o-aluno":["pais","professores"],"ficha-de-acolhimento":["pais","professores","igreja"],"guia-voluntarios-ministerio-infantil":["professores","igreja"],"checklist-sala-inclusiva":["professores"],"kids/plano-aula-um-lugar-a-mesa":["professores","igreja"],"kids/trilha-4-semanas-inclusao":["professores","igreja"],"checklist-igreja-inclusiva":["igreja"],"roteiro-visual-do-culto":["igreja","pais"],"cartoes-comunicacao-culto":["igreja","pais"],"placas-inclusao":["igreja","professores"],"cartaz-como-falar":["igreja","professores"],"kids/colorir-arca-de-noe":["kids"],"kids/livrinho-b01":["kids"],"kids/labirinto-ovelha-perdida":["kids"],"kids/caca-palavras-historias-da-biblia":["kids"],"kids/livrinho-b02":["kids"],"kids/livrinho-b03":["kids"],"kids/livrinho-b04":["kids"],"kids/livrinho-b05":["kids"],"kids/livrinho-b06":["kids"],"kids/livrinho-b07":["kids"],"kids/livrinho-b08":["kids"],"kids/livrinho-b09":["kids"],"kids/livrinho-b10":["kids"],"kids/livrinho-b11":["kids"],"kids/livrinho-b12":["kids"],"kids/livrinho-b13":["kids"],"kids/livrinho-b14":["kids"],"kids/livrinho-b15":["kids"],"kids/livrinho-b16":["kids"],"kids/livrinho-b17":["kids"],"kids/livrinho-b18":["kids"],"kids/livrinho-b19":["kids"],"kids/livrinho-b20":["kids"],"kids/livrinho-b21":["kids"],"kids/livrinho-b22":["kids"],"kids/livrinho-b23":["kids"],"kids/livrinho-b24":["kids"],"kids/livrinho-b25":["kids"],"kids/colorir-ovelha-perdida":["kids"],"kids/colorir-paes-e-peixes":["kids"],"kids/colorir-luz-do-mundo":["kids"],"kids/colorir-tunica-de-jose":["kids"],"kids/colorir-rute-no-campo":["kids"],"kids/colorir-daniel-e-os-leoes":["kids"],"kids/colorir-barco-no-lago":["kids"],"kids/colorir-estrela-de-belem":["kids"],"kids/ordene-a-historia-de-noe":["kids"],"kids/quem-e-meu-proximo":["kids"],"kids/ligue-os-pontos-estrela":["kids"],"kids/labirinto-rute-e-noemi":["kids"],"kids/caca-palavras-daniel-e-jose":["kids"],"kids/termometro-da-calma":["kids"],"kids/rotina-visual-kids":["kids"],"kids/massinha-ovelhinha":["kids"]}},"palestras":{"titulo":"Palestras","resumo":"Palestras sobre inclusão, 100% voluntárias, para escolas, igrejas, empresas e grupos.","h2":["Objetivo","Para quem","Como funciona","Quem apresenta","Temas das palestras","Onde já estivemos","Solicite uma palestra"],"bSol":"Solicitar uma palestra","bTemas":"Conhecer os temas","dts":["Para quem","Temas"],"pedir":"Pedir esta palestra","instaTexto":"Instagram de Pedro","ponte":[{"titulo":"Procurando pregações?","texto":"As mensagens bíblicas para crianças, adolescentes e jovens estão na página Ministrações.","href":"/ministracoes/","botao":"Ver ministrações"}],"responsavel":"Pedro Henrique Crispim"},"simbolos":{"titulo":"Símbolos e cores","resumo":"O que significam os símbolos e as cores da inclusão, de onde vieram e como usar com respeito.","princ":"Símbolos ajudam a identificar, conscientizar e acolher. Conhecer o significado de cada um é um jeito simples de praticar a inclusão.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rotNav":"Grupos de símbolos","saiba":["Saiba mais"],"dts":["História","No dia a dia","Atenção"],"ponte":[{"titulo":"Encontrou uma palavra difícil?","texto":"O glossário explica termos técnicos de forma simples, com exemplos do dia a dia.","href":"/glossario/","botao":"Abrir o glossário"}],"desenhos":{"acesso":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2448B8\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003ccircle cx=\"34\" cy=\"12\" r=\"5\" fill=\"#fff\"/\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M33 20L31 37H44L48 51\"/\u003e\u003cpath d=\"M31 27H42\"/\u003e\u003cpath d=\"M23 31A13 13 0 1 0 44 45\"/\u003e\u003c/g\u003e\u003c/g\u003e","girassol":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2E9A6B\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(0 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(30 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(60 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(90 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(120 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(150 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(180 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(210 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(240 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(270 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(300 32 32)\"/\u003e\u003cellipse cx=\"32\" cy=\"15\" rx=\"5\" ry=\"10\" fill=\"#FFC83D\" transform=\"rotate(330 32 32)\"/\u003e\u003ccircle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#6B3E1F\"/\u003e\u003ccircle cx=\"29\" cy=\"30\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003ccircle cx=\"35\" cy=\"31\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003ccircle cx=\"31\" cy=\"36\" r=\"1.4\" fill=\"#3B210F\"/\u003e\u003c/g\u003e","quebra-cabeca":"\u003cg transform=\"translate(5 17.5) scale(0.84)\"\u003e\u003cpath fill=\"#2448B8\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e","fita-quebra-cabeca":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"10\" y1=\"0\" x2=\"54\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\"0\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".25\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".25\" stop-color=\"var(--amarelo)\"/\u003e\u003cstop offset=\".5\" stop-color=\"var(--amarelo)\"/\u003e\u003cstop offset=\".5\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".75\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".75\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\"1\" stop-color=\"#2E9A6B\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cg fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","infinito":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"9\" y1=\"0\" x2=\"55\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\"0\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".2\" stop-color=\"#E04A3F\"/\u003e\u003cstop offset=\".2\" stop-color=\"#FFC83D\"/\u003e\u003cstop offset=\".4\" stop-color=\"#FFC83D\"/\u003e\u003cstop offset=\".4\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\".6\" stop-color=\"#2E9A6B\"/\u003e\u003cstop offset=\".6\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".8\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".8\" stop-color=\"#8E44AD\"/\u003e\u003cstop offset=\"1\" stop-color=\"#8E44AD\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cpath d=\"M12 32C12 21 25 21 32 32C39 43 52 43 52 32C52 21 39 21 32 32C25 43 12 43 12 32Z\" fill=\"none\" stroke=\"#121633\" stroke-width=\"10.5\" stroke-linejoin=\"round\"/\u003e\u003cpath d=\"M12 32C12 21 25 21 32 32C39 43 52 43 52 32C52 21 39 21 32 32C25 43 12 43 12 32Z\" fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"6.5\" stroke-linejoin=\"round\"/\u003e","laco-down":"\u003cdefs\u003e\u003clinearGradient id=\"__ID__\" x1=\"18\" y1=\"0\" x2=\"46\" y2=\"0\" gradientUnits=\"userSpaceOnUse\"\u003e\u003cstop offset=\".5\" stop-color=\"#2448B8\"/\u003e\u003cstop offset=\".5\" stop-color=\"var(--amarelo)\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003cg fill=\"none\" stroke=\"url(#__ID__)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","meias":"\u003cg\u003e\u003cpath d=\"M14 8H25V36C25 44 20 48 14 48H8C3 48 3 40 8 40H14Z\" fill=\"var(--amarelo)\"/\u003e\u003crect x=\"14\" y=\"14\" width=\"11\" height=\"4\" fill=\"#E04A3F\"/\u003e\u003crect x=\"14\" y=\"24\" width=\"11\" height=\"4\" fill=\"#E04A3F\"/\u003e\u003c/g\u003e\u003cg transform=\"translate(26 6)\"\u003e\u003cpath d=\"M14 8H25V36C25 44 20 48 14 48H8C3 48 3 40 8 40H14Z\" fill=\"#2448B8\"/\u003e\u003ccircle cx=\"18\" cy=\"16\" r=\"2\" fill=\"#fff\"/\u003e\u003ccircle cx=\"21\" cy=\"25\" r=\"2\" fill=\"#fff\"/\u003e\u003ccircle cx=\"17\" cy=\"33\" r=\"2\" fill=\"#fff\"/\u003e\u003c/g\u003e","surdez":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#2448B8\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M42 22C42 14 36 9 29 9C21 9 17 15 17 22C17 29 22 31 24 36C26 41 23 46 28 49C32 51 36 48 36 44\"/\u003e\u003cpath d=\"M26 23C26 18 33 17 34 22C35 27 29 28 29 32\"/\u003e\u003cpath d=\"M12 54L52 12\"/\u003e\u003c/g\u003e\u003c/g\u003e","libras":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#0F1B4C\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cpath d=\"M22 50V30C22 27 26 27 26 30V20C26 17 30 17 30 20V18C30 15 34 15 34 18V20C34 17 38 17 38 20V35L41 31C43 28 47 30 45 34L38 46C36 50 33 52 29 52H24C23 52 22 51 22 50Z\" fill=\"#fff\"/\u003e\u003cg fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\"\u003e\u003cpath d=\"M13 18C9 23 9 31 13 36\"/\u003e\u003cpath d=\"M51 16C55 21 55 29 51 34\"/\u003e\u003c/g\u003e\u003c/g\u003e","bengala":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#121633\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\"\u003e\u003cpath d=\"M20 12C17 6 10 7 10 13\" stroke=\"#fff\"/\u003e\u003cpath d=\"M20 12L39 47\" stroke=\"#fff\"/\u003e\u003cpath d=\"M39 47L43 55\" stroke=\"#E04A3F\"/\u003e\u003c/g\u003e\u003c/g\u003e","pata":"\u003ccircle cx=\"32\" cy=\"32\" r=\"29\" fill=\"#FFC83D\"/\u003e\u003cg transform=\"translate(32 32) scale(.8) translate(-32 -32)\"\u003e\u003cg fill=\"#121633\"\u003e\u003cellipse cx=\"32\" cy=\"40\" rx=\"12\" ry=\"10\"/\u003e\u003ccircle cx=\"18\" cy=\"27\" r=\"5.5\"/\u003e\u003ccircle cx=\"27\" cy=\"18\" r=\"5.5\"/\u003e\u003ccircle cx=\"37\" cy=\"18\" r=\"5.5\"/\u003e\u003ccircle cx=\"46\" cy=\"27\" r=\"5.5\"/\u003e\u003c/g\u003e\u003c/g\u003e","laco-azul":"\u003cg fill=\"none\" stroke=\"#2448B8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","laco-verde":"\u003cg fill=\"none\" stroke=\"#2E9A6B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e","laco-azul-escuro":"\u003cg fill=\"none\" stroke=\"#1B2A6B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\u003e\u003cpath d=\"M32 12C25 12 21 17 21 23C21 29 26 35 32 42C38 35 43 29 43 23C43 17 39 12 32 12Z\"/\u003e\u003cpath d=\"M28 35L18 56M36 35L46 56\"/\u003e\u003c/g\u003e"},"legendaTdah":"laço laranja"},"calendario":{"titulo":"Calendário da inclusão","resumo":"As datas mais importantes do ano. Toque em uma data para saber o que ela significa.","trilha":[["Início","index.html"],["Entenda","/entenda/"]],"rotMes":"Escolher mês","setas":["mês anterior","próximo mês"],"tLista":"Datas deste mês","tAno":"Ver todas as datas do ano em lista","tStories":"Imagem para stories","nota":"Dica: o calendário também é um ótimo planejamento de conteúdos e ações para o ano todo.","tComo":"Como participar:","tRef":"Referência:","MESES":["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"],"SEMANA":["D","S","T","Q","Q","S","S"],"SEMANA_LONGA":["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"],"SEM":"Nenhuma data cadastrada neste mês.","TODO":"Todo o mês de "},"inicio":{"topo":"\u003cdiv class=\"container topo__barra\"\u003e\n    \u003ca class=\"marca\" href=\"#/inicio\" aria-label=\"Projeto Luz da Inclusão, página inicial\"\u003e\n      \u003cspan class=\"selo\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"44 40 152 222\"\u003e\u003cpath class=\"lamp-vidro\" d=\"M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z\"/\u003e\u003cg transform=\"translate(84.34 98.86) scale(1.1)\"\u003e\u003cpath class=\"lamp-peca\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e\u003crect class=\"lamp-base\" x=\"84\" y=\"212\" width=\"72\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base\" x=\"90\" y=\"230\" width=\"60\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base\" x=\"104\" y=\"248\" width=\"32\" height=\"10\" rx=\"5\"/\u003e\u003c/svg\u003e\u003c/span\u003e\n      \u003cspan class=\"marca__texto\"\u003e\u003cspan class=\"marca__pre\"\u003eProjeto\u003c/span\u003e \u003cspan class=\"marca__nome\"\u003eLuz da Inclusão\u003c/span\u003e\u003c/span\u003e\n    \u003c/a\u003e\n    \u003cnav class=\"topo__nav\" aria-label=\"Principal\"\u003e\u003cul\u003e\n      \u003cli\u003e\u003ca href=\"#/inicio\" aria-current=\"page\"\u003eInício\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/entenda\"\u003eEntenda\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/na-pratica\"\u003eInclusão na prática\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/fe-e-inclusao\"\u003eFé e inclusão\u003c/a\u003e\u003c/li\u003e\n      \u003cli\u003e\u003ca href=\"#/palestras\"\u003ePalestras\u003c/a\u003e\u003c/li\u003e\n    \u003c/ul\u003e\u003c/nav\u003e\n    \u003cdiv class=\"topo__acoes\"\u003e\n      \u003ca class=\"btn-pergunte so-pc\" href=\"#/pergunte\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003ePergunte à Luz\u003c/a\u003e\n      \u003ca class=\"btn-ico btn-ico--luz\" href=\"#/pergunte\" aria-label=\"Pergunte à Luz, a assistente do portal\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003e\u003c/a\u003e\n      \u003cbutton class=\"btn-ico\" type=\"button\" aria-label=\"Buscar no portal\" data-buscar\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"/\u003e\u003cpath d=\"M20 20l-4-4\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-ico so-pc\" type=\"button\" aria-label=\"Acessibilidade\" data-a11y\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"12\" cy=\"4.5\" r=\"1.6\"/\u003e\u003cpath d=\"M5 8.5l7 1.8 7-1.8M12 10.3V15M9 21l3-6 3 6\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-ico btn-menu-cel\" type=\"button\" data-tudo aria-label=\"Tudo: ver todas as páginas e Acessibilidade\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e\u003c/svg\u003e\u003c/button\u003e\n      \u003cbutton class=\"btn-tudo\" type=\"button\" data-tudo\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h10\"/\u003e\u003c/svg\u003eTudo\u003cspan class=\"sr-only\"\u003e: ver todas as páginas\u003c/span\u003e\u003c/button\u003e\n    \u003c/div\u003e\n  \u003c/div\u003e","main":"\u003csection class=\"hero\" aria-labelledby=\"hero-titulo\"\u003e\n    \u003cdiv class=\"container hero__grade\"\u003e\n      \u003cdiv class=\"hero__conteudo\"\u003e\n        \u003ch1 id=\"hero-titulo\" class=\"hero__titulo\"\u003eUm projeto que nasceu do propósito de \u003cspan class=\"grifo\"\u003eamar, acolher e&nbsp;incluir.\u003c/span\u003e\u003c/h1\u003e\n        \u003cp class=\"hero__texto\"\u003eInformação e acolhimento sobre inclusão, neurodiversidade e&nbsp;deficiência\u003cspan class=\"fe-cel\"\u003e, com a&nbsp;fé&nbsp;cristã como&nbsp;base\u003c/span\u003e.\u003c/p\u003e\n        \u003cdiv class=\"hero__acoes\"\u003e\n          \u003ca class=\"botao botao--luz\" href=\"#/projeto\"\u003eConheça o projeto\u003c/a\u003e\n          \u003ca class=\"link-seta\" href=\"#/entenda\"\u003eEntenda a inclusão\u003csvg viewBox=\"0 0 24 24\" class=\"ico\" aria-hidden=\"true\"\u003e\u003cpath d=\"M5 12h14M13 6l6 6-6 6\"/\u003e\u003c/svg\u003e\u003c/a\u003e\n        \u003c/div\u003e\n      \u003c/div\u003e\n\n      \u003cdiv class=\"noite hero__arte\"\u003e\n        \u003cdiv class=\"noite__cartao\"\u003e\n          \u003csvg viewBox=\"0 0 240 270\" aria-hidden=\"true\" class=\"noite__ondas\"\u003e\u003ccircle class=\"onda-3\" cx=\"120\" cy=\"118\" r=\"262\"/\u003e\u003ccircle class=\"onda-2\" cx=\"120\" cy=\"118\" r=\"200\"/\u003e\u003ccircle class=\"onda-1\" cx=\"120\" cy=\"118\" r=\"146\"/\u003e\u003c/svg\u003e\n          \u003csvg viewBox=\"0 0 240 270\" aria-hidden=\"true\" class=\"noite__lamp\"\u003e\n            \u003cdefs\u003e\u003cradialGradient id=\"brilho\" cx=\"50%\" cy=\"50%\" r=\"50%\"\u003e\u003cstop offset=\"0%\" class=\"lamp-stop1\"/\u003e\u003cstop offset=\"100%\" class=\"lamp-stop2\"/\u003e\u003c/radialGradient\u003e\u003c/defs\u003e\n            \u003ccircle class=\"lamp-brilho\" cx=\"120\" cy=\"118\" r=\"118\" fill=\"url(#brilho)\"/\u003e\n            \u003cg class=\"lamp-raios\"\u003e\n              \u003cline x1=\"32\" y1=\"118\" x2=\"14\" y2=\"118\" pathLength=\"1\"/\u003e\u003cline x1=\"43.8\" y1=\"74\" x2=\"28.2\" y2=\"65\" pathLength=\"1\"/\u003e\u003cline x1=\"76\" y1=\"41.8\" x2=\"67\" y2=\"26.2\" pathLength=\"1\"/\u003e\u003cline x1=\"120\" y1=\"30\" x2=\"120\" y2=\"12\" pathLength=\"1\"/\u003e\u003cline x1=\"164\" y1=\"41.8\" x2=\"173\" y2=\"26.2\" pathLength=\"1\"/\u003e\u003cline x1=\"196.2\" y1=\"74\" x2=\"211.8\" y2=\"65\" pathLength=\"1\"/\u003e\u003cline x1=\"208\" y1=\"118\" x2=\"226\" y2=\"118\" pathLength=\"1\"/\u003e\n            \u003c/g\u003e\n            \u003cpath class=\"lamp-vidro\" d=\"M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z\"/\u003e\n            \u003cg transform=\"translate(84.34 98.86) scale(1.1)\"\u003e\u003cpath class=\"lamp-peca\" d=\"M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z\"/\u003e\u003c/g\u003e\n            \u003crect class=\"lamp-base\" x=\"84\" y=\"212\" width=\"72\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base lamp-base--2\" x=\"90\" y=\"230\" width=\"60\" height=\"12\" rx=\"6\"/\u003e\u003crect class=\"lamp-base lamp-base--3\" x=\"104\" y=\"248\" width=\"32\" height=\"10\" rx=\"5\"/\u003e\n          \u003c/svg\u003e\n        \u003c/div\u003e\n        \u003cdiv class=\"noite__faixa\" aria-hidden=\"true\"\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003ci\u003e\u003c/i\u003e\u003c/div\u003e\n        \u003cdiv class=\"selo-f selo-f--fe\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M12 3v18M6.5 8.5h11\"/\u003e\u003c/svg\u003e\u003c/span\u003eFé cristã como base\u003c/div\u003e\n        \u003cdiv class=\"balao\"\u003e\n          \u003cdiv class=\"balao__quem\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/\u003e\u003c/svg\u003e\u003c/span\u003ePergunte à Luz\u003cspan class=\"sr-only\"\u003e, por exemplo:\u003c/span\u003e\u003c/div\u003e\n          \u003cp class=\"balao__frase\"\u003eComo acolher uma criança autista no culto?\u003c/p\u003e\n        \u003c/div\u003e\n      \u003c/div\u003e\n    \u003c/div\u003e\n  \u003c/section\u003e\n\n  \u003csection class=\"pilares\" aria-labelledby=\"pilares-titulo\"\u003e\n    \u003csvg viewBox=\"0 0 1440 80\" preserveAspectRatio=\"none\" class=\"onda\" aria-hidden=\"true\"\u003e\u003cpath d=\"M0 48C240 80 480 80 720 56S1200 8 1440 32V80H0Z\"/\u003e\u003c/svg\u003e\n    \u003cdiv class=\"container\"\u003e\n      \u003ch2 id=\"pilares-titulo\" class=\"titulo-secao\"\u003eInformar, conscientizar, acolher e servir\u003c/h2\u003e\n      \u003cul role=\"list\"\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14\"/\u003e\u003cpath d=\"M8 7h8\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eInformar\u003c/h3\u003e\u003cp\u003eConteúdo claro e responsável para quem quer entender inclusão, neurodiversidade e deficiência.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z\"/\u003e\u003ccircle cx=\"12\" cy=\"12\" r=\"3\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eConscientizar\u003c/h3\u003e\u003cp\u003eCombater preconceitos com informação e respeito às diferenças.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003cpath d=\"M12 20s-7-4.4-9.2-8.6C1.2 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.4 3.7 3.8 6.9C19 15.6 12 20 12 20z\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eAcolher\u003c/h3\u003e\u003cp\u003eTornar igrejas, escolas e outros ambientes lugares onde cada pessoa e cada família se sintam recebidas.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n        \u003cli class=\"pilar\"\u003e\u003cspan class=\"luzinha\" aria-hidden=\"true\"\u003e\u003csvg viewBox=\"0 0 24 24\" class=\"ico\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\"/\u003e\u003cpath d=\"M2 21v-1.5A4.5 4.5 0 0 1 6.5 15h5a4.5 4.5 0 0 1 4.5 4.5V21\"/\u003e\u003cpath d=\"M16 3.3a4 4 0 0 1 0 7.4M22 21v-1.5a4.5 4.5 0 0 0-3-4.2\"/\u003e\u003c/svg\u003e\u003c/span\u003e\u003cdiv\u003e\u003ch3\u003eServir\u003c/h3\u003e\u003cp\u003eTransformar amor em atitude, com ações que alcançam pessoas de verdade.\u003c/p\u003e\u003c/div\u003e\u003c/li\u003e\n      \u003c/ul\u003e\n    \u003c/div\u003e\n  \u003c/section\u003e","titulo":"Um projeto que nasceu do propósito de amar, acolher e incluir.","resumo":"Informação e acolhimento sobre inclusão, neurodiversidade e deficiência, com a fé cristã como base."},"caixinhas":{"icones":{"infinity":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8\" /\u003e\u003c/g\u003e","zap":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\" /\u003e\u003c/g\u003e","brain":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12 18V5\" /\u003e \u003cpath d=\"M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4\" /\u003e \u003cpath d=\"M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294\" /\u003e \u003cpath d=\"M17.996 5.125a4 4 0 0 1 2.526 5.77\" /\u003e \u003cpath d=\"M18 18a4 4 0 0 0 2-7.465\" /\u003e \u003cpath d=\"M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517\" /\u003e \u003cpath d=\"M6 18a4 4 0 0 1-2-7.465\" /\u003e \u003cpath d=\"M6.004 5.125a4 4 0 0 0-2.526 5.77\" /\u003e\u003c/g\u003e","audio-lines":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2 10v3\" /\u003e \u003cpath d=\"M6 6v11\" /\u003e \u003cpath d=\"M10 3v18\" /\u003e \u003cpath d=\"M14 8v7\" /\u003e \u003cpath d=\"M18 5v13\" /\u003e \u003cpath d=\"M22 10v3\" /\u003e\u003c/g\u003e","book-a":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\" /\u003e \u003cpath d=\"m8 13 4-7 4 7\" /\u003e \u003cpath d=\"M9.1 11h5.7\" /\u003e\u003c/g\u003e","telescope":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z\" /\u003e \u003ccircle cx=\"12\" cy=\"13\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44\" /\u003e \u003cpath d=\"m13.56 11.747 4.332-.924\" /\u003e \u003cpath d=\"m16 21-3.105-6.21\" /\u003e \u003cpath d=\"M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z\" /\u003e \u003cpath d=\"m6.158 8.633 1.114 4.456\" /\u003e \u003cpath d=\"m8 21 3.105-6.21\" /\u003e \u003ccircle cx=\"12\" cy=\"13\" r=\"2\" /\u003e\u003c/g\u003e","dna":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m10 16 1.5 1.5\" /\u003e \u003cpath d=\"m14 8-1.5-1.5\" /\u003e \u003cpath d=\"M15 2c-1.798 1.998-2.518 3.995-2.807 5.993\" /\u003e \u003cpath d=\"m16.5 10.5 1 1\" /\u003e \u003cpath d=\"m17 6-2.891-2.891\" /\u003e \u003cpath d=\"M2 15c6.667-6 13.333 0 20-6\" /\u003e \u003cpath d=\"m20 9 .891.891\" /\u003e \u003cpath d=\"M3.109 14.109 4 15\" /\u003e \u003cpath d=\"m6.5 12.5 1 1\" /\u003e \u003cpath d=\"m7 18 2.891 2.891\" /\u003e \u003cpath d=\"M9 22c1.798-1.998 2.518-3.995 2.807-5.993\" /\u003e\u003c/g\u003e","blocks":"\u003cg class=\"cx-du\"\u003e\u003crect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2\" /\u003e \u003crect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\" /\u003e\u003c/g\u003e","accessibility":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"16\" cy=\"4\" r=\"1\" fill=\"currentColor\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M13.76 17.5a5 5 0 0 0-6.88-6\" /\u003e \u003cpath d=\"M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13\" /\u003e \u003cpath d=\"M4.24 14.5a5 5 0 0 0 6.88 6\" /\u003e \u003cpath d=\"m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5\" /\u003e \u003ccircle cx=\"16\" cy=\"4\" r=\"1\" fill=\"currentColor\" /\u003e\u003c/g\u003e","eye":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e \u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /\u003e \u003ccircle cx=\"12\" cy=\"12\" r=\"3\" /\u003e\u003c/g\u003e","ear":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0\" /\u003e \u003cpath d=\"M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4\" /\u003e\u003c/g\u003e","footprints":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\" /\u003e \u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\" /\u003e \u003cpath d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\" /\u003e \u003cpath d=\"M16 17h4\" /\u003e \u003cpath d=\"M4 13h4\" /\u003e\u003c/g\u003e","door-open":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M14 12h.01\" /\u003e \u003cpath d=\"M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 21H2\" /\u003e \u003cpath d=\"M10 3H7a2 2 0 0 0-2 2v16\" /\u003e \u003cpath d=\"M14 12h.01\" /\u003e \u003cpath d=\"M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z\" /\u003e \u003cpath d=\"M22 21h-3\" /\u003e\u003c/g\u003e","scale":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12 3v18\" /\u003e \u003cpath d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\" /\u003e \u003cpath d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\" /\u003e \u003cpath d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\" /\u003e \u003cpath d=\"M7 21h10\" /\u003e\u003c/g\u003e","messages-square":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z\" /\u003e \u003cpath d=\"M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1\" /\u003e\u003c/g\u003e","layers":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\" /\u003e \u003cpath d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\" /\u003e \u003cpath d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\" /\u003e\u003c/g\u003e","landmark":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 18v-7\" /\u003e \u003cpath d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\" /\u003e \u003cpath d=\"M14 18v-7\" /\u003e \u003cpath d=\"M18 18v-7\" /\u003e \u003cpath d=\"M3 22h18\" /\u003e \u003cpath d=\"M6 18v-7\" /\u003e\u003c/g\u003e","church":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 9h4\" /\u003e \u003cpath d=\"M12 7v5\" /\u003e \u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\" /\u003e \u003cpath d=\"m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9\" /\u003e \u003cpath d=\"M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14\" /\u003e\u003c/g\u003e","shapes":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z\" /\u003e \u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\" /\u003e \u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z\" /\u003e \u003crect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\" /\u003e \u003ccircle cx=\"17.5\" cy=\"17.5\" r=\"3.5\" /\u003e\u003c/g\u003e","music":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"18\" cy=\"16\" r=\"3\" /\u003e \u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19\" /\u003e \u003ccircle cx=\"18\" cy=\"16\" r=\"3\" /\u003e \u003ccircle cx=\"6\" cy=\"19\" r=\"3\" /\u003e\u003c/g\u003e","hand-heart":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16\" /\u003e \u003cpath d=\"m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95\" /\u003e \u003cpath d=\"m2 15 6 6\" /\u003e \u003cpath d=\"m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91\" /\u003e\u003c/g\u003e","stethoscope":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 2v2\" /\u003e \u003cpath d=\"M5 2v2\" /\u003e \u003cpath d=\"M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1\" /\u003e \u003cpath d=\"M8 15a6 6 0 0 0 12 0v-3\" /\u003e \u003ccircle cx=\"20\" cy=\"10\" r=\"2\" /\u003e\u003c/g\u003e","users":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /\u003e \u003cpath d=\"M16 3.128a4 4 0 0 1 0 7.744\" /\u003e \u003cpath d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /\u003e \u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e","coffee":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M10 2v2\" /\u003e \u003cpath d=\"M14 2v2\" /\u003e \u003cpath d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\" /\u003e \u003cpath d=\"M6 2v2\" /\u003e\u003c/g\u003e","message-circle-question":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\" /\u003e \u003cpath d=\"M12 17h.01\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\" /\u003e \u003cpath d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\" /\u003e \u003cpath d=\"M12 17h.01\" /\u003e\u003c/g\u003e","school":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"12\" cy=\"9\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M14 21v-3a2 2 0 0 0-4 0v3\" /\u003e \u003cpath d=\"M18 4.933V21\" /\u003e \u003cpath d=\"m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6\" /\u003e \u003cpath d=\"m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11\" /\u003e \u003cpath d=\"M6 4.933V21\" /\u003e \u003ccircle cx=\"12\" cy=\"9\" r=\"2\" /\u003e\u003c/g\u003e","handshake":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"m11 17 2 2a1 1 0 1 0 3-3\" /\u003e \u003cpath d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\" /\u003e \u003cpath d=\"m21 3 1 11h-2\" /\u003e \u003cpath d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\" /\u003e \u003cpath d=\"M3 4h8\" /\u003e\u003c/g\u003e","user-plus":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /\u003e \u003ccircle cx=\"9\" cy=\"7\" r=\"4\" /\u003e \u003cline x1=\"19\" x2=\"19\" y1=\"8\" y2=\"14\" /\u003e \u003cline x1=\"22\" x2=\"16\" y1=\"11\" y2=\"11\" /\u003e\u003c/g\u003e","briefcase":"\u003cg class=\"cx-du\"\u003e\u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\" /\u003e \u003crect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\" /\u003e\u003c/g\u003e","headphones":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" /\u003e\u003c/g\u003e","volume-x":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z\" /\u003e \u003cpath d=\"m16.5 14.5 5-5\" /\u003e \u003cpath d=\"m16.5 9.5 5 5\" /\u003e\u003c/g\u003e","message-square-x":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" /\u003e \u003cpath d=\"m14.5 8.5-5 5\" /\u003e \u003cpath d=\"m9.5 8.5 5 5\" /\u003e\u003c/g\u003e","bus":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"7\" cy=\"18\" r=\"2\" /\u003e \u003ccircle cx=\"16\" cy=\"18\" r=\"2\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M8 6v6\" /\u003e \u003cpath d=\"M15 6v6\" /\u003e \u003cpath d=\"M2 12h19.6\" /\u003e \u003cpath d=\"M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3\" /\u003e \u003ccircle cx=\"7\" cy=\"18\" r=\"2\" /\u003e \u003cpath d=\"M9 18h5\" /\u003e \u003ccircle cx=\"16\" cy=\"18\" r=\"2\" /\u003e\u003c/g\u003e","hand":"\u003cg class=\"cx-du\"\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2\" /\u003e \u003cpath d=\"M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2\" /\u003e \u003cpath d=\"M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8\" /\u003e \u003cpath d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\" /\u003e\u003c/g\u003e","calendar-heart":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125\" /\u003e \u003cpath d=\"M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z\" /\u003e \u003cpath d=\"M16 2v3\" /\u003e \u003cpath d=\"M3 9h18\" /\u003e \u003cpath d=\"M8 2v3\" /\u003e\u003c/g\u003e","users-round":"\u003cg class=\"cx-du\"\u003e\u003ccircle cx=\"10\" cy=\"8\" r=\"5\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M18 21a8 8 0 0 0-16 0\" /\u003e \u003ccircle cx=\"10\" cy=\"8\" r=\"5\" /\u003e \u003cpath d=\"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3\" /\u003e\u003c/g\u003e","sprout":"\u003cg class=\"cx-du\"\u003e\u003cpath d=\"M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\" /\u003e\u003c/g\u003e\u003cg class=\"cx-tr\"\u003e\u003cpath d=\"M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3\" /\u003e \u003cpath d=\"M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\" /\u003e \u003cpath d=\"M5 21h14\" /\u003e\u003c/g\u003e"},"conteudo":{"entenda/tea":"infinity","entenda/tdah":"zap","entenda/neurodiversidade":"brain","entenda/tpac":"audio-lines","entenda/dislexia":"book-a","entenda/altas-habilidades":"telescope","entenda/sindrome-de-down":"dna","entenda/deficiencia-intelectual":"blocks","entenda/deficiencia-fisica":"accessibility","entenda/deficiencia-visual":"eye","entenda/deficiencia-auditiva":"ear","entenda/paralisia-cerebral":"footprints","entenda/inclusao-e-acessibilidade":"door-open","entenda/capacitismo":"scale","entenda/comunicacao-alternativa":"messages-square","entenda/comorbidade":"layers","entenda/leis-da-inclusao":"landmark","na-pratica/igreja-inclusiva":"church","na-pratica/ministerio-infantil-inclusivo":"shapes","na-pratica/culto-para-todos":"music","na-pratica/apoiar-familias-atipicas":"hand-heart","na-pratica/recebi-um-diagnostico":"stethoscope","na-pratica/conversar-com-familias":"messages-square","na-pratica/irmaos":"users","na-pratica/cuidar-de-quem-cuida":"coffee","na-pratica/falar-com-criancas":"message-circle-question","na-pratica/olhares-e-comentarios":"eye","na-pratica/escola-inclusiva":"school","na-pratica/direitos-na-escola":"scale","na-pratica/familia-e-escola":"handshake","na-pratica/direitos-no-trabalho":"scale","na-pratica/receber-colega":"user-plus","na-pratica/neurodivergentes-no-trabalho":"briefcase","na-pratica/acolher-crianca-autista":"headphones","na-pratica/sobrecarga-sensorial":"volume-x","na-pratica/ambientes-acessiveis":"accessibility","na-pratica/o-que-evitar-falar":"message-square-x","na-pratica/inclusao-no-cotidiano":"bus","na-pratica/formas-de-comunicacao":"hand"},"categoria":{"Apoio e cuidado":{"ico":"hand-heart","tema":"vermelho"},"Sensorial e comunicação":{"ico":"ear","tema":"azul"},"Campanhas e datas":{"ico":"calendar-heart","tema":"verde"},"Inclusão":{"ico":"users-round","tema":"verde"},"Escola e direitos":{"ico":"school","tema":"amarelo"},"Neurodiversidade":{"ico":"infinity","tema":"violeta"},"Desenvolvimento":{"ico":"sprout","tema":"violeta"},"Deficiência":{"ico":"accessibility","tema":"azul"},"Leis e direitos":{"ico":"scale","tema":"amarelo"}},"secao":{"neurodiversidade":"violeta","sindrome-de-down":"vermelho","deficiencias":"azul","inclusao":"verde","na-igreja":"violeta","na-familia":"verde","na-escola":"amarelo","no-trabalho":"azul","acolher-pessoas":"vermelho"},"figuras":{"na-pratica/escola-inclusiva":{"fig":"cadeira","arquivo":"escola-cadeira.webp","w":394,"h":400},"na-pratica/direitos-na-escola":{"fig":"muletas","arquivo":"escola-muletas.webp","w":263,"h":400},"na-pratica/familia-e-escola":{"fig":"andador","arquivo":"escola-andador.webp","w":535,"h":400}},"semSimbolo":true}};
 
 
 ;
@@ -42,9 +42,6 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     return '#/inicio';
   }
   var maiuscula = function (t) { t = String(t); return t.charAt(0).toUpperCase() + t.slice(1); };
-  
-
-  var enderecoDe = function (rota) { return ORIGEM + '/' + String(rota).split('/').map(encodeURIComponent).join('/') + '/'; };
 
    
   var VIDRO = '<path class="lamp-vidro" d="M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z"/>';
@@ -58,94 +55,57 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   var DECO_NOITE = deco('#22378A', '#1A2C74', '#142262'), DECO_AZUL = deco('#3B5FD0', '#3155C5', '#2A4EBE');
   var faixa = '<div class="faixa" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>';
   var onda = '<svg viewBox="0 0 1440 80" preserveAspectRatio="none" class="onda" aria-hidden="true"><path d="M0 48C240 80 480 80 720 56S1200 8 1440 32V80H0Z"/></svg>';
-  
-
-  var marca = function (tag, href) { return '<' + tag + ' class="marca"' + (href ? ' href="' + href + '" aria-label="Projeto Luz da Inclusão, ir para o Início"' : '') + '><span class="selo" aria-hidden="true">' + lampPequena() + '</span><span class="marca__texto"><span class="marca__pre">Projeto</span>' + (href ? '<span class="marca__inicio">' + ico('l-house') + 'Início</span>' : '') + ' <span class="marca__nome">Luz da Inclusão</span></span></' + tag + '>'; };
+  var marca = function (tag, href) { return '<' + tag + ' class="marca"' + (href ? ' href="' + href + '" aria-label="Projeto Luz da Inclusão, página inicial"' : '') + '><span class="selo" aria-hidden="true">' + lampPequena() + '</span><span class="marca__texto"><span class="marca__pre">Projeto</span> <span class="marca__nome">Luz da Inclusão</span></span></' + tag + '>'; };
   var passarinho = function () { return '<img src="' + IMG + 'passarinho-carta.webp" width="640" height="592" alt="" loading="lazy" decoding="async">'; };
   var rosto = function () { return IMG + 'pedro-rosto.webp'; };
 
    
+  var MENU = [['Início', 'index.html', 'inicio'], ['Entenda', '/entenda/', 'entenda'], ['Inclusão na prática', '/na-pratica/', 'pratica'], ['Fé e inclusão', '/fe-e-inclusao/', 'fe'], ['Palestras', '/palestras/', 'palestras']];
    
-  var MENU = [['Materiais grátis', '/materiais/', 'materiais'], ['Entender', '/entenda/', 'entenda'], ['Como ajudar', '/na-pratica/', 'pratica'], ['Fé e inclusão', '/fe-e-inclusao/', 'fe'], ['Palestras', '/palestras/', 'palestras']];
-  
-
-  var LUZ_NO_SITE = false;
-  var luzLigada = function () { return LUZ_NO_SITE && CFG.ASSISTENTE_DISPONIVEL === 'SIM'; };
-  
-
-  var VOLTA = '<svg viewBox="0 0 24 24" class="ico marca__volta" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>';
-  var marcaTopo = function (interna) {
-    return '<a class="marca' + (interna ? ' marca--volta' : '') + '" href="' + url('index.html') + '" aria-label="' + (interna ? 'Voltar ao Início' : 'Projeto Luz da Inclusão, Início') + '">'
-      + '<span class="selo" aria-hidden="true">' + lampPequena() + '</span><span class="marca__texto" aria-hidden="true"><span class="marca__pre">' + (interna ? 'Luz da Inclusão' : 'Projeto') + '</span> '
-      + '<span class="marca__nome">' + (interna ? VOLTA + '<span class="marca__volta-txt">Início</span>' : 'Luz da Inclusão') + '</span></span></a>';
-  };
-  
-
+  var luzLigada = function () { return CFG.ASSISTENTE_DISPONIVEL === 'SIM'; };
+  var semPergunte = function (h) { return luzLigada() ? h : String(h).replace(/\s*<a [^>]*href="#\/pergunte"[^>]*>[\s\S]*?<\/a>/g, ''); };
   function topo(atual) {
-    var interna = atual !== 'inicio';
-    return '<div class="container topo__barra">\n  ' + marcaTopo(interna) + '\n'
+    return '<div class="container topo__barra">\n  ' + marca('a', url('index.html')) + '\n'
       + '  <nav class="topo__nav" aria-label="Principal"><ul>' + MENU.map(function (m) { return '<li><a href="' + url(m[1]) + '"' + (m[2] === atual ? ' aria-current="true"' : '') + '>' + m[0] + '</a></li>'; }).join('') + '</ul></nav>\n'
       + '  <div class="topo__acoes">\n'
-      + (luzLigada() ? '    <a class="btn-pergunte so-pc" href="' + url('/pergunte/') + '"><span class="selo" aria-hidden="true">' + lampPequena() + '</span>Pergunte à Luz</a>\n' : '')
-      + '    <button class="btn-ico btn-ico--redondo so-pc" type="button" aria-label="Buscar" data-buscar>' + ico('b-lupa') + '</button>\n'
-      + '    <button class="btn-ico btn-ico--redondo so-pc" type="button" aria-label="Acessibilidade" data-a11y>' + ico('b-a11y') + '</button>\n'
-      + '    <a class="btn-tudo" href="#rodape" data-tudo>' + ico('b-menu') + 'Menu<span class="sr-only">: ver todas as páginas e Acessibilidade</span></a>\n'
+      + (luzLigada() ? '    <a class="btn-pergunte so-pc" href="' + url('/pergunte/') + '">' + ico('b-luz') + 'Pergunte à Luz</a>\n'
+      + '    <a class="btn-ico btn-ico--luz" href="' + url('/pergunte/') + '" aria-label="Pergunte à Luz, a assistente do portal">' + ico('b-luz') + '</a>\n' : '')
+      + '    <button class="btn-ico" type="button" aria-label="Buscar no portal" data-buscar>' + ico('b-lupa') + '</button>\n'
+      + '    <button class="btn-ico so-pc" type="button" aria-label="Acessibilidade" data-a11y>' + ico('b-a11y') + '</button>\n'
+      + '    <a class="btn-ico btn-menu-cel" href="#rodape" data-tudo aria-label="Tudo: ver todas as páginas e Acessibilidade">' + ico('b-menu') + '</a>\n'
+      + '    <a class="btn-tudo" href="#rodape" data-tudo>' + ico('b-menu') + 'Tudo<span class="sr-only">: ver todas as páginas e Acessibilidade</span></a>\n'
       + '  </div>\n</div>';
   }
-  
-
-  var DESTAQUES = [
-    ['Materiais grátis', 'Para imprimir ou mandar no WhatsApp', '/materiais/', 'materiais', 'impressora'],
-    ['Pergunte à Luz', 'Tire dúvidas com a assistente do site', '/pergunte/', 'pergunte', 'b-luz'],
-    ['Fale com a gente', 'Contato pelo Instagram ou pedido de palestra', '#fale', '', 'conversa']
+  var TUDO = [
+    ['Aprender', [['Entenda', '/entenda/', 'entenda'], ['Glossário', '/glossario/', 'glossario'], ['Pergunte à Luz', '/pergunte/', 'pergunte'], ['Símbolos e cores', '/simbolos/', 'simbolos'], ['História da inclusão', '/historia/', 'historia']]],
+    ['Inclusão na prática', [['Todos os ambientes', '/na-pratica/', 'pratica'], ['Na igreja', '/na-pratica/na-igreja/', 'pratica-na-igreja'], ['Checklist: minha igreja é acolhedora?', 'checklist.html', 'checklist'], ['Na família', '/na-pratica/na-familia/', 'pratica-na-familia'], ['Na escola', '/na-pratica/na-escola/', 'pratica-na-escola'], ['No trabalho', '/na-pratica/no-trabalho/', 'pratica-no-trabalho']]],
+    ['Fé', [['Fé e inclusão', '/fe-e-inclusao/', 'fe'], ['Ministrações', 'ministracoes.html', 'ministracoes']]],
+    ['Recursos', [['Materiais para baixar', '/materiais/', 'materiais'], ['Calendário da inclusão', '/calendario/', 'calendario']]],
+    ['O projeto', [['Projeto', '/projeto/', 'projeto'], ['Palestras', '/palestras/', 'palestras'], ['Privacidade', '/privacidade/', 'privacidade'], ['Avaliar o portal', '#avaliar']]],
+    ['Para as crianças', [['Portal Kids', '/kids/', '', true]]]
   ];
-  
-
-  var CRISE_NO_MENU = '';
-  var atalhoMenu = function (nome, href, aqui, parte) { return [nome, '', href, aqui, null, false, parte]; };
-  var LINHAS = [
-    ['Entender', 'Autismo, TDAH, síndrome de Down e outros', '/entenda/', 'entenda', [atalhoMenu('Palavras difíceis', '/glossario/', 'glossario'), atalhoMenu('Calendário', '/calendario/', 'calendario'), atalhoMenu('Símbolos e cores', '/simbolos/', 'simbolos'), atalhoMenu('História da inclusão', '/historia/', 'historia')]],
-    ['Como ajudar', 'Ideias para o dia a dia', '/na-pratica/', 'pratica', [atalhoMenu('Em casa', '/na-pratica/na-familia/', 'pratica-na-familia'), atalhoMenu('Na escola', '/na-pratica/na-escola/', 'pratica-na-escola'), atalhoMenu('Na igreja', '/na-pratica/na-igreja/', 'pratica-na-igreja'), atalhoMenu('No trabalho', '/na-pratica/no-trabalho/', 'pratica-no-trabalho')]],
-    ['Igreja e fé', 'Fé e inclusão, mensagens bíblicas e checklist da igreja', '/fe-e-inclusao/', 'fe', [atalhoMenu('Ministrações', 'ministracoes.html', 'ministracoes'), atalhoMenu('Checklist da igreja', 'checklist.html', 'checklist')]],
-    ['Palestras', 'Peça uma palestra para a sua escola, igreja ou empresa', '/palestras/', 'palestras'],
-    ['Luz Kids', 'Histórias, jogos, colorir e atividades', '/kids/', '', null, true],
-    ['Sobre o projeto', 'Quem faz e por quê', '/projeto/', 'projeto', [atalhoMenu('O que já fizemos', '/projeto/', '', 'acoes')]]
-  ];
-  var aquiMarca = function (e) { return e ? '<span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span>' : ''; };
-   
-  function linkMenu(l, aqui, classe, miolo) {
-    var e = !!(l[3] && l[3] === aqui);
-     
-    return '<a href="' + (l[2].charAt(0) === '#' ? l[2] : url(l[2])) + '"' + (e ? ' aria-current="page"' : '') + (classe ? ' class="' + classe + '"' : '')
-      + (l[6] ? ' data-depois="' + esc(l[6]) + '"' : '') + (l[5] ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + miolo(e) + (l[5] ? fora : '') + '</a>';
+  function itemTudo(l, aqui) {
+    if (l[1] === '#avaliar') return '<button type="button" data-avaliar>' + l[0] + '</button>';
+    var e = l[2] && l[2] === aqui;
+    return '<a href="' + url(l[1]) + '"' + (e ? ' aria-current="page"' : '') + (l[3] ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + (e ? '<span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span>' : '') + l[0] + (l[3] ? fora : '') + '</a>';
   }
    
   function painelTudo(aqui) {
-    var linhas = (CRISE_NO_MENU ? [['Criança em crise', 'O que fazer na hora', CRISE_NO_MENU, '']] : []).concat(LINHAS);
-    var destaques = DESTAQUES.filter(function (l) { return l[3] !== 'pergunte' || luzLigada(); });
-    return '<dialog class="tudo" aria-label="Menu: Acessibilidade e todas as páginas"><div class="tudo__caixa">\n'
-      + '  <div class="tudo__topo">' + marca('div') + '<button class="tudo__fechar" type="button" data-fechar>' + ico('l-x') + 'Fechar</button></div>\n'
-      + '  <button class="tudo__busca" type="button" data-buscar aria-label="O que você procura? Buscar"><span class="tudo__busca-rot">O que você procura?</span>'
-      + '<span class="tudo__busca-campo">' + ico('b-lupa') + '<span class="tudo__busca-ex">Ex.: autismo na escola</span><span class="tudo__busca-ir">Buscar</span></span></button>\n'
+    return '<dialog class="tudo" aria-label="Tudo: Acessibilidade e todas as páginas"><div class="tudo__caixa">\n'
+      + '  <div class="tudo__topo">' + marca('div') + '<button class="btn-ico tudo__fechar" type="button" data-fechar aria-label="Fechar">' + ico('l-x') + '</button></div>\n'
       + '  <button class="tudo__a11y" type="button" data-a11y><span class="luzinha" aria-hidden="true">' + ico('b-a11y') + '</span><span>Acessibilidade</span>' + ico('l-chevron-right') + '</button>\n'
       + '  <nav class="tudo__nav" aria-label="Todas as páginas">\n'
-      + '    ' + linkMenu(atalhoMenu('Início', 'index.html', 'inicio'), aqui, 'tudo__inicio', function (e) { return aquiMarca(e) + (e ? '' : ico('l-house')) + 'Início'; }) + '\n'
-      + '    <ul class="tudo__destaques" role="list">' + destaques.map(function (l) { return '<li>' + linkMenu(l, aqui, 'tudo__destaque', function (e) { return (e ? aquiMarca(e) : luzinha(l[4])) + '<span class="tudo__nome"><strong>' + l[0] + '</strong><span>' + l[1] + '</span></span>'; }) + '</li>'; }).join('') + '</ul>\n'
-      + '    <ul class="tudo__linhas" role="list">' + linhas.map(function (l) {
-        return '<li class="tudo__linha">' + linkMenu(l, aqui, 'tudo__link', function (e) { return aquiMarca(e) + '<span class="tudo__nome"><strong>' + l[0] + '</strong><span>' + l[1] + '</span></span>'; })
-          + (l[4] && l[4].length ? '<ul class="tudo__atalhos" role="list" aria-label="' + l[0] + ': atalhos">' + l[4].map(function (a) { return '<li>' + linkMenu(a, aqui, '', function (e) { return aquiMarca(e) + a[0]; }) + '</li>'; }).join('') + '</ul>' : '') + '</li>';
-      }).join('') + '</ul>\n'
+      + '    <a class="tudo__inicio" href="' + url('index.html') + '"' + (aqui === 'inicio' ? ' aria-current="page"><span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span>' : '>') + 'Início</a>\n'
+      + '    <div class="tudo__grupos">' + TUDO.map(function (g, i) { return '<section class="tudo__grupo" aria-labelledby="tudo-' + i + '"><h2 id="tudo-' + i + '">' + g[0] + '</h2><ul role="list">' + g[1].filter(function (l) { return l[2] !== 'pergunte' || luzLigada(); }).map(function (l) { return '<li>' + itemTudo(l, aqui) + '</li>'; }).join('') + '</ul></section>'; }).join('') + '</div>\n'
       + '  </nav>\n'
-      + '  <div class="tudo__pe">' + faixa + '<p>Inclusão é enxergar a pessoa antes do diagnóstico.</p><a class="link-seta" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener noreferrer">' + ico('instagram') + 'Acompanhe no Instagram' + fora + '</a>'
-      + '<p class="tudo__mini">' + linkMenu(atalhoMenu('Privacidade', '/privacidade/', 'privacidade'), aqui, '', function (e) { return aquiMarca(e) + 'Privacidade'; }) + '<span aria-hidden="true"> · </span><button type="button" data-avaliar>Dar sua opinião</button></p></div>\n'
+      + '  <div class="tudo__pe">' + faixa + '<p>Inclusão é enxergar a pessoa antes do diagnóstico.</p><a class="link-seta" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener noreferrer">' + ico('instagram') + 'Acompanhe no Instagram' + fora + '</a></div>\n'
       + '</div></dialog>';
   }
   var COLUNAS = [
-     
-    ['Navegue', [['Início', 'index.html'], ['Entender', '/entenda/'], ['Como ajudar', '/na-pratica/'], ['Fé e inclusão', '/fe-e-inclusao/'], ['Palestras', '/palestras/'], ['Pergunte à Luz', '/pergunte/']]],
-    ['Aprender', [['Palavras difíceis', '/glossario/'], ['Símbolos e cores', '/simbolos/'], ['História da inclusão', '/historia/'], ['Calendário da inclusão', '/calendario/']]],
-    ['Recursos', [['Materiais grátis', '/materiais/'], ['Checklist da igreja', 'checklist.html'], ['Ministrações', 'ministracoes.html'], ['Portal Kids', '/kids/']]],
-    ['O projeto', [['Sobre o projeto', '/projeto/'], ['Privacidade', '/privacidade/'], ['Acessibilidade', '#a11y'], ['Dar sua opinião', '#avaliar']]]
+    ['Navegue', [['Início', 'index.html'], ['Entenda', '/entenda/'], ['Inclusão na prática', '/na-pratica/'], ['Fé e inclusão', '/fe-e-inclusao/'], ['Palestras', '/palestras/'], ['Pergunte à Luz', '/pergunte/']]],
+    ['Aprender', [['Glossário', '/glossario/'], ['Símbolos e cores', '/simbolos/'], ['História da inclusão', '/historia/'], ['Calendário da inclusão', '/calendario/']]],
+    ['Recursos', [['Materiais para baixar', '/materiais/'], ['Checklist da igreja', 'checklist.html'], ['Ministrações', 'ministracoes.html'], ['Portal Kids', '/kids/']]],
+    ['O projeto', [['Projeto', '/projeto/'], ['Privacidade', '/privacidade/'], ['Acessibilidade', '#a11y'], ['Avaliar o portal', '#avaliar']]]
   ];
   var linkRod = function (l) {
     if (l[1] === '#a11y') return '<button type="button" data-a11y>' + l[0] + '</button>';
@@ -153,24 +113,13 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     return '<a href="' + url(l[1]) + '">' + l[0] + '</a>';
   };
   var emailDe = function () { return String(CFG.EMAIL || '').trim(); };
-  
-
-  var IG_CONVERSA = 'https://ig.me/m/projetoluzdainclusao';
-  function faleComAGente() {
-    return '<section class="fale" id="fale" aria-labelledby="fale-t"><div class="container fale__grade">'
-      + '<div class="fale__texto"><h2 class="fale__titulo" id="fale-t">Fale com a gente</h2><p>Quer tirar uma dúvida ou pedir uma palestra? Escolha o jeito mais fácil.</p></div>'
-      + '<div class="fale__acoes"><a class="botao botao--branco" href="' + IG_CONVERSA + '" target="_blank" rel="noopener noreferrer">' + ico('instagram') + 'Mandar mensagem no&nbsp;Instagram' + fora + '</a>'
-      + '<a class="botao fale__palestra" href="' + url('/palestras/') + '" data-depois="solicitar">' + ico('microfone') + 'Pedir uma palestra</a></div>'
-      + '<p class="fale__nota">No Instagram, dá para escrever ou mandar áudio.' + (luzLigada() ? ' <span class="junto">Dúvida rápida?</span> <a href="' + url('/pergunte/') + '">Pergunte à Luz</a>' : '') + '</p>'
-      + '</div></section>';
-  }
-  function rodape(comMenino) {
+  function rodape() {
     var EMAIL = emailDe();
-    return faixa + '\n  ' + faleComAGente() + '\n  <div class="container"><div class="rodape__grade">\n'
-      + '    <div>' + marca('div') + '<p class="rodape__lema"><span>Informar para transformar.</span><span>Acolher para incluir.</span><span>Amar para servir.</span></p>' + (CFG.INSTAGRAM_TITULO ? '<p class="rodape__convite">' + esc(CFG.INSTAGRAM_TITULO) + '</p>' : '') + '<a class="rodape__insta" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener noreferrer">' + ico('instagram') + '@projeto<wbr>luzdainclusao' + fora + '</a>' + (EMAIL ? '<a class="rodape__insta" href="mailto:' + esc(EMAIL) + '">' + ico('email') + esc(EMAIL).replace('@', '<wbr>@') + '</a>' : '') + '</div>\n'
+    return faixa + '\n  <div class="container"><div class="rodape__grade">\n'
+      + '    <div>' + marca('div') + '<p class="rodape__lema"><span>Informar para transformar.</span><span>Acolher para incluir.</span><span>Amar para servir.</span></p><a class="rodape__insta" href="https://www.instagram.com/projetoluzdainclusao/" target="_blank" rel="noopener noreferrer">' + ico('instagram') + '@projeto<wbr>luzdainclusao' + fora + '</a>' + (EMAIL ? '<a class="rodape__insta" href="mailto:' + esc(EMAIL) + '">' + ico('email') + esc(EMAIL).replace('@', '<wbr>@') + '</a>' : '') + '</div>\n'
       + '    <nav class="rodape__colunas" aria-label="Rodapé">' + COLUNAS.map(function (c) { return '<div><h2>' + c[0] + '</h2><ul>' + c[1].filter(function (l) { return l[1] !== '/pergunte/' || luzLigada(); }).map(function (l) { return '<li>' + linkRod(l) + '</li>'; }).join('') + '</ul></div>'; }).join('') + '</nav>\n'
       + '  </div>\n'
-      + '  <div class="rodape__base"><p>Amor precisa virar atitude.</p><p>© 2026 Projeto Luz da Inclusão</p>' + credito() + (comMenino ? '<p class="rodape__credito">Ilustração: gerada com IA (FLUX.1 [schnell], da Black Forest Labs)</p>' : '') + '</div></div>\n';
+      + '  <div class="rodape__base"><p>Amor precisa virar atitude.</p><p>© 2026 Projeto Luz da Inclusão</p>' + credito() + '</div></div>\n';
   }
    
   var linkFora = function (href, txt) { return '<a href="' + href + '" target="_blank" rel="noopener noreferrer">' + txt + fora + '</a>'; };
@@ -194,7 +143,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     acessibilidade: [6], 'arquitetônicas': [9], 'audiodescrição': [5], autodefensoria: [4], fonoaudiologia: [4], psicopedagogia: [5], relacionamento: [9],
     relacionamentos: [9], responsabilidade: [8], responsabilidades: [8], necessariamente: [10], 'conscientização': [10], individualizado: [9],
     comprometimento: [8], temporariamente: [10], interdisciplinar: [5], 'desconfortáveis': [9], 'confraternizações': [11], processamento: [6],
-    acompanhamento: [6], 'discriminação': [8], impulsividade: [9],
+    acompanhamento: [6], 'discriminação': [8],
     compartilhar: [6], pergunta: [3], perguntas: [3], capacitismo: [4], 'deficiência': [4], 'deficiências': [4],
     relacionados: [7], relacionadas: [7],
     privacidade: [5], preferencialmente: [8, 12], instagram: [5], evangelismo: [6], acolhimento: [6], 'informação': [5],
@@ -207,29 +156,14 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   var RE_QUEBRA = new RegExp('(^|[^\\p{L}])(' + Object.keys(QUEBRAS).join('|') + ')(?!\\p{L})', 'giu');
   var quebra = function (w) { var ps = QUEBRAS[w.toLowerCase()], s = '', i = 0; ps.forEach(function (p) { s += w.slice(i, p) + '&shy;'; i = p; }); return s + w.slice(i); };
   var PEDACOS = /(\x3cscript[\s\S]*?\x3c\/script>|\x3cstyle[\s\S]*?\x3c\/style>|<[^>]+>)|([^<]+)/g;
-  
-
-  
-
-  var QUEBRAS_TITULO = { 'neuropsicológica': [5, 10], 'neuropsicológico': [5, 10] };
-  var RE_QUEBRA_TITULO = new RegExp('(^|[^\\p{L}])(' + Object.keys(QUEBRAS_TITULO).join('|') + ')(?!\\p{L})', 'giu');
-  var quebraTitulo = function (w) { var ps = QUEBRAS_TITULO[w.toLowerCase()], s = '', i = 0; ps.forEach(function (p) { s += w.slice(i, p) + '&shy;'; i = p; }); return s + w.slice(i); };
-  var hifenar = function (h, semTitulos) { var tit = 0; return h.replace(PEDACOS, function (m, marcaT, texto) {
-    if (marcaT) { if (semTitulos) { if (/^<h[1-3][\s>]/i.test(marcaT)) tit++; else if (/^<\/h[1-3]\s*>/i.test(marcaT)) tit = Math.max(0, tit - 1); } return m; }
-    if (tit) return texto.replace(RE_QUEBRA_TITULO, function (m0, antes, w) { return antes + quebraTitulo(w); });
-    return texto.replace(RE_QUEBRA, function (m0, antes, w) { return antes + quebra(w); }); }); };
+  var hifenar = function (h) { return h.replace(PEDACOS, function (m, marcaT, texto) { return texto ? texto.replace(RE_QUEBRA, function (m0, antes, w) { return antes + quebra(w); }) : m; }); };
   var INGLES = ['self-advocacy', 'meltdown', 'shutdown', 'masking'];
   var RE_INGLES = new RegExp('(^|[^\\p{L}-])(' + INGLES.join('|') + ')(?![\\p{L}-])', 'giu');
   var idioma = function (h) { return h.replace(PEDACOS, function (m, marcaT, texto) { return texto ? texto.replace(RE_INGLES, '$1<span lang="en">$2</span>') : m; }); };
   var palavraLonga = function (t) { return Math.max.apply(null, [0].concat(String(t || '').split(/\s+/).map(function (w) { return w.length; }))) >= 19 ? ' titulo-pag--longa' : ''; };
-  
-
-  var NOME_SECAO = { 'Entenda': 'Entender', 'Inclusão na prática': 'Como ajudar', 'Glossário': 'Palavras difíceis' };
-  function trilha(itens) {
-    var sec = itens.filter(function (i) { return i[1] !== 'index.html'; }).pop();
-    return sec ? '<a class="ftopo__secao trilha--secao" href="' + url(sec[1]) + '">' + (NOME_SECAO[sec[0]] || sec[0]) + '</a>' : '';
+  function trilha(itens, atual, longo) {
+    return '<nav class="trilha" aria-label="Você está em"><ol>' + itens.map(function (i) { return '<li><a href="' + url(i[1]) + '">' + i[0] + '</a></li>'; }).join('') + '<li' + (longo ? ' class="sr-only"' : '') + '><span aria-current="page">' + esc(atual) + '</span></li></ol></nav>';
   }
-
   var junto = function (h) { return h.replace(/([^\s<>"“”(]+-(?:l?[ao]s?|n[ao]s?|me|te|se|nos|lhes?)(?![\wÀ-ÿ-]))/g, '<span class="junto">$1</span>'); };
    
   var negrito = function (t) {
@@ -292,21 +226,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   }
   var itens = function (n, icone) { return '<ul class="itens" role="list">' + n.itens.map(function (i) { return '<li><span class="marcador" aria-hidden="true">' + ico(icone) + '</span><span>' + negrito(i) + '</span></li>'; }).join('') + '</ul>'; };
   var JURIDICO = /orienta[çc][ãa]o jur[íi]dica|advogad|Defensoria/i;
-  
-
-  var CONFIANCA = false;
-  function confianca(tea) {
-    if (!CONFIANCA) return '';
-    var fontes = (tea.fontes || []).filter(function (f) { return f && f.nome && /^https:\/\/[^\s"'<>]+$/.test(f.url || ''); });
-    var quem = String(CFG.COORDENA_CONTEUDO || '').trim(), quando = String(tea.atualizado || '').trim();
-    if (!fontes.length && !quem && !quando) return '';
-    return '<aside class="confianca" aria-label="Sobre este conteúdo">'
-      + (fontes.length ? '<h2 class="rotulo">Fontes</h2><ul class="confianca__fontes" role="list">' + fontes.map(function (f) { return '<li>' + linkFora(esc(f.url), esc(f.nome)) + '</li>'; }).join('') + '</ul>' : '')
-      + (quando ? '<p><strong>Atualizado em</strong> ' + esc(quando) + '</p>' : '')
-      + (quem ? '<p><strong>Quem coordena o conteúdo:</strong> ' + esc(quem) + '</p>' : '')
-      + '<p>Viu algo errado ou desatualizado? <a href="#fale">Fale com a gente</a>.</p></aside>';
-  }
-  var botaoStories = function (dados) { return '<button class="botao botao--contorno" type="button" data-stories="' + esc(JSON.stringify(dados)) + '">' + ico('l-image') + 'Imagem para mandar</button>'; };
+  var botaoStories = function (dados) { return '<button class="botao botao--contorno" type="button" data-stories="' + esc(JSON.stringify(dados)) + '">' + ico('l-image') + 'Imagem para stories</button>'; };
   function fazGuia(tea, comGrifo) {
     var AREA = { entenda: ['Entenda', '/entenda/', 'entenda'], 'na-pratica': ['Inclusão na prática', '/na-pratica/', 'pratica'] }[tea.rota] || ['Entenda', '/entenda/', 'entenda'];
     var ps = partes(tea.conteudo), usados = {};
@@ -327,11 +247,11 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     }).join('\n');
     var sumario = ps.filter(function (p) { return p.titulo; }).map(function (p) { return '<li><a href="#' + p.id + '">' + esc(p.titulo) + '</a></li>'; }).join('');
     var rotaR = tea.r || (tea.rota + '/' + tea.slug);
-    var msgWhats = encodeURIComponent(tea.titulo + ': ' + tea.resumo + '\n\nLeia no portal do Projeto Luz da Inclusão.\n\n' + enderecoDe(rotaR));
+    var msgWhats = encodeURIComponent(tea.titulo + ': ' + tea.resumo + '\n\nLeia no portal do Projeto Luz da Inclusão.\n\n' + ORIGEM + '/?r=' + encodeURIComponent(rotaR));
     var rel = tea.relacionados || [], termos = tea.termos || [];
     return {
       titulo: tea.titulo, resumo: tea.resumo, atual: tea.trilha ? tea.atual : AREA[2], aqui: tea.aqui, comBarra: true,
-      corpo: '<section class="intro intro--guia intro--texto" aria-labelledby="titulo"><div class="container intro__grade">\n'
+      corpo: '<section class="intro intro--guia" aria-labelledby="titulo"><div class="container intro__grade">\n'
         + '  <div class="intro__conteudo">\n'
         + '    ' + (tea.trilha ? trilha(tea.trilha, tea.titulo, tea.trilha.length > 1) : trilha([['Início', 'index.html'], [AREA[0], AREA[1]]], tea.titulo, true)) + '\n'
         + '    <h1 class="titulo-pag' + palavraLonga(tea.titulo) + '" id="titulo">' + titulo + '</h1>\n'
@@ -345,16 +265,16 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
           + '    </div>' : '<div class="noite__cartao">' + ondas() + lampada('brilho') + '</div>') + faixa + '\n'
         + '  </div>\n'
         + '</div>\n'
-        + '<div class="container"><nav class="sumario-cel-nav" aria-label="Neste texto"><details class="sumario-cel"><summary>Neste texto' + ico('l-chevron-down') + '</summary><ol>' + sumario + '</ol></details></nav></div>\n'
+        + '<div class="container"><nav class="sumario-cel-nav" aria-label="Nesta página"><details class="sumario-cel"><summary>Nesta página' + ico('l-chevron-down') + '</summary><ol>' + sumario + '</ol></details></nav></div>\n'
         + '</section>\n'
         + '<section class="secao secao--creme">' + onda + '<div class="container leitura__grade">\n'
-        + '  <nav class="sumario-pc" aria-labelledby="nesta"><h2 id="nesta">Neste texto</h2><div class="sumario-pc__lista"><span class="luz-anda" aria-hidden="true">' + ico('b-luz') + '</span><ol>' + sumario + '</ol></div></nav>\n'
+        + '  <nav class="sumario-pc" aria-labelledby="nesta"><h2 id="nesta">Nesta página</h2><div class="sumario-pc__lista"><span class="luz-anda" aria-hidden="true">' + ico('b-luz') + '</span><ol>' + sumario + '</ol></div></nav>\n'
         + '  <article class="texto">\n'
         + corpoGuia + (tea.depoisDoTexto ? '\n' + tea.depoisDoTexto : '') + '\n'
         + '    ' + (tea.semLeva ? '' : '<div class="leva">' + passarinho() + '<div><p class="leva__texto">Este conteúdo pode ajudar alguém?</p><div class="leva__acoes"><a class="botao" href="https://wa.me/?text=' + msgWhats + '" target="_blank" rel="noopener noreferrer">' + ico('whats') + 'Compartilhar no WhatsApp' + fora + '</a>' + botaoStories({ etiqueta: AREA[0], titulo: tea.titulo, texto: tea.resumo, nomeArquivo: tea.slug }) + '</div></div></div>') + '\n'
         + '    ' + (termos.length ? '<aside class="termos" aria-labelledby="termos"><h2 class="rotulo" id="termos">Palavras do glossário neste conteúdo</h2><ul class="termos__lista" role="list">' + termos.map(function (t) { return '<li><a class="chip" href="' + url('/glossario/' + t.id + '/') + '">' + esc(t.termo) + '</a></li>'; }).join('') + '</ul></aside>' : '') + '\n'
         + '    ' + (tea.semUtil ? '' : '<section class="util" aria-labelledby="util" data-obrigado="Obrigado pela sua resposta!" data-util="' + esc(rotaR) + '"><h2 class="rotulo" id="util">Este conteúdo foi útil?</h2><div class="util__botoes"><button class="botao botao--contorno" type="button" aria-pressed="false">' + ico('l-thumbs-up') + 'Sim</button><button class="botao botao--contorno" type="button" aria-pressed="false">' + ico('l-thumbs-down') + 'Não</button></div><p class="util__status" role="status"></p></section>') + '\n'
-        + '    ' + (ehLei || tea.semAviso ? '' : '<aside class="aviso" aria-label="Aviso importante">' + ico('info') + '<p>Este conteúdo é educativo. Ele não faz diagnóstico, não indica tratamento e não substitui a avaliação de profissionais de saúde. Cada pessoa é única.</p></aside>') + confianca(tea) + '\n'
+        + '    ' + (ehLei || tea.semAviso ? '' : '<aside class="aviso" aria-label="Aviso importante">' + ico('info') + '<p>Este conteúdo é educativo. Ele não faz diagnóstico, não indica tratamento e não substitui a avaliação de profissionais de saúde. Cada pessoa é única.</p></aside>') + '\n'
         + '  </article>\n'
         + '</div></section>\n'
         + (rel.length || !tea.semPonte ? '<section class="secao secao--branca"' + (rel.length ? ' aria-labelledby="mais"' : '') + '>' + onda + '<div class="container">\n'
@@ -375,7 +295,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     var m = FX.ministracoes;
     return {
       titulo: 'Ministrações', resumo: 'Mensagens bíblicas para crianças, adolescentes e jovens.', atual: '', aqui: 'ministracoes',
-      corpo: '<section class="intro intro--capa intro--igual" aria-labelledby="titulo"><div class="container intro__grade">\n'
+      corpo: '<section class="intro intro--capa" aria-labelledby="titulo"><div class="container intro__grade">\n'
         + '  <div class="intro__conteudo">\n'
         + '    ' + trilha([['Início', 'index.html']], 'Ministrações') + '\n'
         + '    <h1 class="titulo-pag" id="titulo">Ministrações</h1>\n'
@@ -410,7 +330,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     var capa = CAPA.filter(function (t) { return ck.blocos.some(function (b) { return b.itens.some(function (i) { return i.texto === t; }); }); });
     return {
       titulo: 'Minha igreja é acolhedora?', resumo: RESUMO_CK, atual: 'pratica', aqui: 'checklist',
-      corpo: '<section class="intro intro--capa intro--igual" aria-labelledby="titulo"><div class="container intro__grade">\n'
+      corpo: '<section class="intro intro--capa" aria-labelledby="titulo"><div class="container intro__grade">\n'
         + '  <div class="intro__conteudo">\n'
         + '    ' + trilha([['Início', 'index.html'], ['Inclusão na prática', '/na-pratica/'], ['Na igreja', '/na-pratica/na-igreja/']], 'Checklist', true) + '\n'
         + '    <h1 class="titulo-pag" id="titulo">Minha igreja é <span class="grifo">acolhedora?</span></h1>\n'
@@ -537,12 +457,11 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     var ICO_GRUPO = {}; ent.categorias.forEach(function (c) { ICO_GRUPO[c.nome] = c.icone; });
     var arteMosaico = function (x) { return ICO_GRUPO[x.nome] && ICO_GRUPO[x.nome] !== 'peca' && ICONES[ICO_GRUPO[x.nome]] ? '<g transform="translate(8 8) scale(2)" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">' + ICONES[ICO_GRUPO[x.nome]] + '</g>' : x.arte; };
     return {
-       
-      titulo: 'Entender', resumo: TE.resumo, atual: 'entenda', aqui: 'entenda',
+      titulo: 'Entenda', resumo: TE.resumo, atual: 'entenda', aqui: 'entenda',
       corpo: '<section class="intro intro--guia" aria-labelledby="titulo"><div class="container intro__grade">\n'
         + '  <div class="intro__conteudo">\n'
-        + '    ' + trilha([['Início', 'index.html']], 'Entender') + '\n'
-        + '    <h1 class="titulo-pag" id="titulo">Entender</h1>\n'
+        + '    ' + trilha([['Início', 'index.html']], 'Entenda') + '\n'
+        + '    <h1 class="titulo-pag" id="titulo">Entenda</h1>\n'
         + '    <p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(TE.resumo).replace(/(de forma .+)$/, '<strong>$1</strong>') + '</p>\n'
         + '    <p class="principio"><span class="luz-aqui" aria-hidden="true">' + ico('b-luz') + '</span><span>' + esc(TE.principio) + '</span></p>\n'
         + '    <div class="intro__acoes"><a class="botao" href="#temas">Ver todos os temas</a><a class="link-seta" href="' + url('/glossario/') + '">' + esc(TE.pontes[0].botao) + seta() + '</a></div>\n'
@@ -577,7 +496,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     return { titulo: o.titulo, resumo: o.frase, atual: o.atual || '', aqui: o.aqui || '', corpo: '<section class="intro intro--guia intro--aviso" aria-labelledby="titulo"><div class="container">\n'
       + '  <div class="intro__conteudo">\n'
       + '    ' + trilha(o.trilha, o.ultimo || o.titulo) + '\n'
-      + '    <h1 class="titulo-pag" id="titulo">' + grifoFim(o.titulo) + '</h1>\n'  
+      + '    <h1 class="titulo-pag" id="titulo">' + esc(o.titulo) + '</h1>\n'
       + '    <div class="vazio"><p class="vazio__titulo">' + esc(o.frase) + '</p><p>' + esc(o.texto) + '</p>' + o.acao + '</div>\n'
       + '  </div>\n'
       + '</div></section>' };
@@ -592,11 +511,9 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
       acao: '<a class="botao" href="' + url('/' + lista + '/') + '">' + (termo ? 'Ver o glossário' : 'Ver todos os temas') + '</a>' });
   }
   function pergunte() {
-     
     if (!luzLigada()) return paginaAviso({ trilha: [['Início', 'index.html']], aqui: 'pergunte', titulo: 'Pergunte à Luz',
-      frase: 'A Pergunte à Luz está em pausa.', texto: 'Use a busca do portal ou veja os materiais.',
-      acao: '<div class="vazio__acoes"><button class="botao" type="button" data-buscar>' + ico('b-lupa') + 'Buscar no portal</button>'
-        + '<a class="botao botao--contorno" href="' + url('/materiais/') + '">' + ico('impressora') + 'Ver os materiais</a></div>' });
+      frase: 'O assistente está desligado no momento.', texto: 'Use a busca para encontrar os conteúdos do portal.',
+      acao: '<button class="botao" type="button" data-buscar>Buscar no portal</button>' });
     var TL = FX.ar.pergunte, AV = FX.avisoLuz;
     return {
       titulo: 'Pergunte à Luz', resumo: TL.texto, atual: '', aqui: 'pergunte',
@@ -629,7 +546,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   function verbete(t) {
     var TV = FX.ar.verbete;
     var titulo = /\s/.test(String(t.termo).trim()) ? esc(t.termo).replace(/(\S+)$/, '<span class="grifo">$1</span>') : esc(t.termo);
-    var msg = encodeURIComponent(t.termo + ': ' + t.explicacaoSimples + '\n\nVeja no glossário do Projeto Luz da Inclusão.\n\n' + enderecoDe('glossario/' + t.id));
+    var msg = encodeURIComponent(t.termo + ': ' + t.explicacaoSimples + '\n\nVeja no glossário do Projeto Luz da Inclusão.\n\n' + ORIGEM + '/?r=' + encodeURIComponent('glossario/' + t.id));
     var rel = (t.relacionados || []).filter(function (r) { return r.id && r.termo; }), con = (t.conteudos || []).filter(function (c) { return c.slug && c.rota; });
     return {
       titulo: t.termo, resumo: t.explicacaoSimples, atual: '', aqui: 'glossario',
@@ -639,8 +556,6 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
         + '    <h1 class="titulo-pag' + palavraLonga(t.termo) + '" id="titulo">' + titulo + '</h1>\n'
         + '    ' + (t.nomeCompleto ? '<p class="verbete__nome">' + esc(t.nomeCompleto) + '</p>' : '') + '\n'
         + '    <p class="verbete__meta">' + (t.categoria ? '<span class="pilula pilula--cat"><span class="sr-only">Categoria: </span>' + esc(t.categoria) + '</span>' : '') + (t.posicao && t.total ? '<span>' + esc(TV.posicao.replace('{n}', t.posicao).replace('{total}', t.total)) + '</span>' : '') + '</p>\n'
-         
-        + (t.id === 'crise-meltdown' ? '    <div class="intro__acoes"><a class="botao" href="' + url('/na-pratica/sobrecarga-sensorial/') + '">Está acontecendo agora? Veja o que fazer</a></div>\n' : '')
         + '  </div>\n'
         + '  <div class="noite intro__arte">\n'
         + '    <div class="noite__cartao noite__cartao--papel">' + ondas() + lampada('brilho') + '\n'
@@ -805,10 +720,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
       + '      <p class="busca__conta" role="status" data-conta="lista-termos" data-um="' + esc(palavra.replace(/s$/, '')) + '" data-varios="' + esc(palavra) + '">' + esc(conta) + '</p></div>\n'
       + '      <nav class="letras" id="letras" aria-label="Ir para a letra"><ul role="list">' + letras.map(function (l) { return '<li><a href="#' + idLetra(l) + '">' + esc(l) + '</a></li>'; }).join('') + '</ul></nav>\n'
       + '    </section>';
-    
-
-    var TIT = 'Palavras difíceis';
-    return { titulo: TIT, resumo: X.resumo, atual: '', aqui: 'glossario', corpo: introLista({ titulo: TIT, trilha: trilha([['Início', 'index.html'], ['Entenda', '/entenda/']], TIT),
+    return { titulo: X.titulo, resumo: X.resumo, atual: '', aqui: 'glossario', corpo: introLista({ titulo: X.titulo, trilha: trilha([['Início', 'index.html']], X.titulo),
       texto: '<p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(X.resumo).replace(/(de forma .+)$/, '<strong>$1</strong>') + '</p>',
       acoes: '<a class="botao" href="#termos-t">Ver ' + esc(X.todosT.toLowerCase()) + ' os ' + esc(palavra) + '</a>', papelInteiro: papel }) + '\n'
       + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
@@ -827,57 +739,38 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     'quadro-primeiro-depois': 'l-columns-2', 'cartao-como-me-ajudar': 'l-id-card', 'conheca-o-aluno': 'l-backpack',
     'checklist-sala-inclusiva': 'l-clipboard-check', 'cartaz-como-falar': 'aspas' };
   var COR_MAT = ['azul', 'vermelho', 'verde', 'violeta'];
-  
-
-  var MAT = {
-    titulo: 'Materiais grátis', resumo: 'Para imprimir e usar em casa, na escola e na igreja.', abrir: 'Abrir para imprimir',
-    lugar: { pais: 'Em casa', professores: 'Na escola', igreja: 'Na igreja' }, rotLugar: 'Onde usar', rotFiltro: 'Materiais por lugar',
-    semImpressora: 'Toque em Compartilhar no WhatsApp e mande para você mesmo. Na papelaria, encaminhe a mensagem e peça para imprimir.',
-    temImpressora: 'Tem impressora? Toque em Abrir para imprimir e mande para a impressora.',
-    app: 'Se o material não abrir, toque nos 3 pontinhos lá em cima, à direita, e escolha abrir no navegador.',
-     
-    soIgreja: ['guia-voluntarios-ministerio-infantil']
-  };
-  var msgMaterial = function (x) { var t = aspas(String(x.titulo).trim()); return (/\?$/.test(t) ? t + ' Material grátis' : t + ': material grátis') + ' do Projeto Luz da Inclusão. ' + x.link; };
   function materiais(MD) {
     var X = FX.materiais, M = (MD && MD.materiais) || [];
-    var CATS = X.cats.map(function (k) { return { id: k.id, nome: MAT.lugar[k.id] || k.nome, icone: k.icone }; });
-    var itensM = M.map(function (x) {
-      var arq = String(x.link || '').split('/').pop().replace(/\.pdf$/, ''), ids = MAT.soIgreja.indexOf(arq) > -1 ? ['igreja'] : X.publicos[arq] || [];
-      return { x: x, arq: arq, pubs: CATS.filter(function (k) { return ids.indexOf(k.id) > -1; }) };
+    var itensM = M.map(function (x, i) {
+      var arq = String(x.link || '').split('/').pop().replace(/\.pdf$/, ''), ids = X.publicos[arq] || [];
+      var pubs = X.cats.filter(function (k) { return ids.indexOf(k.id) > -1; });
+      return { x: x, arq: arq, pubs: pubs, cor: COR_MAT[i % 4], pg: Math.min(3, Math.max(1, parseInt(x.paginas, 10) || 1)) };
     });
-     
-    var capa = function (y) { return CAPAS.indexOf(y.arq) > -1 ? capaImg(y.arq, 'mat__capa', true) : '<span class="mat__capa mat__capa--folha" aria-hidden="true"><span>' + negrito(y.x.titulo) + '</span></span>'; };
+    var qtdM = function (n) { return n === 1 ? '1 material' : n + ' materiais'; };
+    var conta = function (k) { return itensM.filter(function (y) { return y.pubs.indexOf(k) > -1; }).length; };
     var card = function (y) {
       var x = y.x, id = 'mat-' + y.arq;
       var como = y.arq === 'checklist-igreja-inclusiva' ? negrito(x.comoUsar).replace('versão interativa', '<a href="' + url('/checklist/') + '">versão interativa</a>') : negrito(x.comoUsar);
-      var link = /^https:\/\//.test(String(x.link || '')) ? x.link : '';
-      return '<li data-filtro="' + esc(y.pubs.map(function (k) { return k.nome; }).join('|')) + '"><article class="mat" aria-labelledby="' + id + '">\n'
-        + '    ' + capa(y) + '<div class="mat__info"><h3 class="mat__titulo" id="' + id + '">' + negrito(x.titulo) + '</h3>'
-        + '<p class="mat__desc">' + negrito(x.descricao) + '</p>'
-        + '<p class="mat__serve"><strong>' + esc(X.rot[0]) + ':</strong> ' + negrito(x.paraQue) + '</p>'
-        + '<p class="mat__para"><strong>' + esc(X.dts[0]) + ':</strong> ' + negrito(x.publico) + ' · <span class="junto">' + esc(x.paginas) + '</span><span class="sr-only">, ' + esc(x.formato) + '</span></p></div>\n'
+      return '<li data-filtro="' + esc(y.pubs.map(function (k) { return k.nome; }).join('|')) + '"><article class="mat mat--' + y.cor + '" aria-labelledby="' + id + '">\n'
+        + '    <div class="mat__topo"><span class="mat__papel mat__papel--' + y.pg + '" aria-hidden="true"><i></i><i></i><span class="mat__folha">' + ico(ICO_MAT[y.arq] || 'l-file-text') + '</span></span><div><h3 class="mat__titulo" id="' + id + '">' + negrito(x.titulo) + '</h3><p class="mat__formato"><span class="sr-only">' + esc(X.dts[1]) + ': </span>' + esc(x.formato) + ', ' + esc(x.paginas) + '</p></div></div>\n'
+        + '    <p class="mat__texto">' + negrito(x.descricao) + '</p>\n'
+        + '    <div class="mat__serve"><p class="mat__rotulo">' + ico('l-lightbulb') + esc(X.rot[0]) + '</p><p>' + negrito(x.paraQue) + '</p></div>\n'
+        + '    <p class="mat__para"><strong>' + esc(X.dts[0]) + ':</strong> ' + negrito(x.publico) + '</p>\n'
         + '    <details class="mat__como"><summary>' + ico('l-scissors') + '<span>' + esc(X.rot[1]) + '</span>' + ico('l-chevron-down', 'mat__seta') + '</summary><p>' + como + '</p></details>\n'
-        + '    <div class="mat__acoes"><a class="botao mat__baixar" href="' + esc(x.link) + '" target="_blank" rel="noopener noreferrer">' + ico('impressora') + MAT.abrir + '<span class="sr-only">: ' + esc(aspas(x.titulo)) + ', ' + esc(x.formato) + ' de ' + esc(x.paginas) + ' (abre em nova aba)</span></a>'
-        + (link ? '<a class="botao botao--contorno mat__whats" href="https://wa.me/?text=' + encodeURIComponent(msgMaterial(x)) + '" target="_blank" rel="noopener noreferrer">' + ico('whats') + 'Compartilhar no WhatsApp<span class="sr-only">: ' + esc(aspas(x.titulo)) + '</span>' + fora + '</a>' : '') + '</div>\n'
+        + '    <a class="botao mat__baixar" href="' + esc(x.link) + '" target="_blank" rel="noopener noreferrer">' + ico('baixar') + esc(X.baixar) + '<span class="sr-only">: ' + esc(aspas(x.titulo)) + ' (abre em nova aba)</span></a>\n'
         + '  </article></li>';
     };
-     
-    var dica = '<li class="mats__dica"><p class="mats__sem"><strong>Sem impressora?</strong> ' + MAT.semImpressora + '</p></li>';
-    var lista = itensM.map(card); if (lista.length) lista.splice(1, 0, dica);
-    
-
-    return { titulo: MAT.titulo, resumo: MAT.resumo, atual: 'materiais', aqui: 'materiais', corpo:
-      '<section class="mtopo" aria-labelledby="titulo"><div class="container mtopo__ct">\n'
-      + '  <div class="mtopo__txt"><h1 class="mtopo__titulo" id="titulo">Mate&shy;riais <em>grátis</em></h1><p class="mtopo__frase pagina-topo__resumo">' + esc(MAT.resumo) + '</p></div>\n'
-      + '  ' + leque('mtopo__leque') + '\n'
-      + '  <div class="mtopo__filtros"><div class="filtro" role="group" aria-label="' + MAT.rotFiltro + '" data-lista="lista-materiais" data-um="material" data-varios="materiais" hidden>' + [{ nome: '' }].concat(CATS).map(function (k, i) { return '<button class="filtro__botao" type="button" aria-pressed="' + (i === 0) + '" data-valor="' + esc(k.nome) + '">' + esc(k.nome || 'Todos') + '</button>'; }).join('') + '</div><p class="sr-only" role="status" data-filtro-status></p></div>\n'
-      + '</div></section>\n'
-      + '<div class="secao secao--creme secao--mats mlista"><div class="container">\n'
-      + '  <h2 class="sr-only" id="materiais-t" tabindex="-1">' + esc(X.todosM) + '</h2>\n'
-      + '  <p class="aviso aviso-app" data-aviso-app hidden>' + ico('info') + '<span><strong>Abriu pelo <span data-app>Instagram</span>?</strong> ' + MAT.app + '</span></p>\n'
-      + '  <ul class="mats" id="lista-materiais" role="list">' + lista.join('\n  ') + '</ul>\n'
-      + '  <div class="aviso mats__nota">' + ico('info') + '<p>' + MAT.temImpressora + '</p></div>\n'
+    var portas = '<ul class="comece__lista" role="list">' + X.cats.map(function (k) { return '<li><a class="comece__passo" href="#materiais-t" data-filtrar="lista-materiais" data-valor="' + esc(k.nome) + '"><span class="comece__num comece__num--ico" aria-hidden="true">' + ico(k.icone) + '</span><span class="comece__info"><strong>' + esc(k.nome) + '</strong><span>' + qtdM(conta(k)) + '</span></span>' + seta() + '</a></li>'; }).join('') + '</ul>';
+    return { titulo: X.titulo, resumo: X.resumo, atual: '', aqui: 'materiais', corpo: introLista({ titulo: X.titulo, trilha: trilha(X.trilha, X.titulo),
+      texto: '<p class="intro__texto intro__texto--frase pagina-topo__resumo">' + esc(X.resumo).replace(/(em casa, na igreja e na escola\.)$/, '<strong>$1</strong>') + '</p>',
+      acoes: '<a class="botao" href="#materiais-t">Ver os ' + itensM.length + ' materiais</a>',
+      papelTitulo: X.dts[0], papel: portas }) + '\n'
+      + '<div class="secao secao--creme">' + onda + '<div class="container">\n'
+      + '  <h2 class="titulo-secao" id="materiais-t" tabindex="-1">' + esc(X.todosM) + '</h2>\n'
+      + '  <p class="secao__apoio">' + esc(X.princ) + '</p>\n'
+      + '  <div class="filtro" role="group" aria-label="' + esc(X.rotAbas) + '" data-lista="lista-materiais" data-um="material" data-varios="materiais" hidden>' + [{ nome: '' }].concat(X.cats).map(function (k, i) { return '<button class="filtro__botao" type="button" aria-pressed="' + (i === 0) + '" data-valor="' + esc(k.nome) + '">' + esc(k.nome || 'Todos') + '</button>'; }).join('') + '</div><p class="sr-only" role="status" data-filtro-status></p>\n'
+      + '  <ul class="mats" id="lista-materiais" role="list">' + itensM.map(card).join('\n  ') + '</ul>\n'
+      + '  <div class="aviso mats__nota">' + ico('info') + '<p>' + esc(X.nota) + '</p></div>\n'
       + '</div></div>\n'
       + fimEntenda('ponte-materiais') };
   }
@@ -1011,7 +904,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     var det = function (x) {
       var q = x.periodo === 'Mês' ? ['Todo o mês', 'de ' + mesMin(x.mes)] : [x.diaFim ? diaTxt(x.dia) + ' a ' + x.diaFim : diaTxt(x.dia), 'de ' + mesMin(x.mes)];
       var stories = { etiqueta: 'Calendário da inclusão', titulo: x.titulo, texto: x.resumo || '', data: quando(x), nomeArquivo: x.id };
-      return '<article class="cal-det sobre-noite" id="data-' + esc(x.id) + '" aria-labelledby="data-' + esc(x.id) + '-t">' + DECO_NOITE + '<div class="cal-det__topo"><p class="cal-det__quando"><span class="cal-det__num' + (x.periodo === 'Mês' ? ' cal-det__num--mes' : '') + '">' + esc(q[0]) + '</span> <span class="cal-det__mes">' + esc(q[1]) + '</span></p><h3 class="cal-det__titulo" id="data-' + esc(x.id) + '-t" tabindex="-1">' + esc(x.titulo) + '</h3>' + (x.resumo ? '<p class="cal-det__resumo">' + negrito(x.resumo) + '</p>' : '') + '</div><div class="cal-det__papel">' + (x.explicacao ? '<p>' + negrito(x.explicacao) + '</p>' : '') + (x.comoParticipar ? '<p class="cal-det__participar"><strong>' + esc(X.tComo) + '</strong> ' + negrito(x.comoParticipar) + '</p>' : '') + (x.fonte ? '<p class="cal-det__fonte">' + esc(X.tRef) + ' ' + esc(x.fonte) + '</p>' : '') + '</div><button class="botao botao--branco cal-det__stories so-js" type="button" data-stories="' + esc(JSON.stringify(stories)) + '">' + ico('l-image') + 'Imagem para mandar</button></article>';  
+      return '<article class="cal-det sobre-noite" id="data-' + esc(x.id) + '" aria-labelledby="data-' + esc(x.id) + '-t">' + DECO_NOITE + '<div class="cal-det__topo"><p class="cal-det__quando"><span class="cal-det__num' + (x.periodo === 'Mês' ? ' cal-det__num--mes' : '') + '">' + esc(q[0]) + '</span> <span class="cal-det__mes">' + esc(q[1]) + '</span></p><h3 class="cal-det__titulo" id="data-' + esc(x.id) + '-t" tabindex="-1">' + esc(x.titulo) + '</h3>' + (x.resumo ? '<p class="cal-det__resumo">' + negrito(x.resumo) + '</p>' : '') + '</div><div class="cal-det__papel">' + (x.explicacao ? '<p>' + negrito(x.explicacao) + '</p>' : '') + (x.comoParticipar ? '<p class="cal-det__participar"><strong>' + esc(X.tComo) + '</strong> ' + negrito(x.comoParticipar) + '</p>' : '') + (x.fonte ? '<p class="cal-det__fonte">' + esc(X.tRef) + ' ' + esc(x.fonte) + '</p>' : '') + '</div><button class="botao botao--branco cal-det__stories so-js" type="button" data-stories="' + esc(JSON.stringify(stories)) + '">' + ico('l-image') + esc(X.tStories) + '</button></article>';
     };
     var secMes = function (n) { var L = doMes(n); return '<section class="cal-mes" id="mes-' + n + '" data-mes="' + n + '" aria-labelledby="mes-' + n + '-t"><h2 class="cal-mes__nome" id="mes-' + n + '-t" tabindex="-1">' + esc(MESES[n - 1]) + '</h2>' + (L.length ? '<p class="cal-mes__rotulo so-js">' + esc(X.tLista) + '</p><ul class="cal-mes__lista" role="list">' + L.map(item).join('') + '</ul><div class="cal-mes__datas">' + L.map(det).join('') + '</div>' : '<p class="cal-mes__sem">' + esc(X.SEM) + '</p>') + '</section>'; };
     var papel = '<nav class="papel comece" aria-labelledby="comece"><h2 class="papel__titulo" id="comece">' + esc(X.rotMes) + '</h2><ul class="ano-meses" role="list">' + MESES.map(function (nome, i) { var n = doMes(i + 1).length;
@@ -1063,53 +956,27 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     return '<li' + (/cx-arte--fig/.test(arte) ? ' class="h-destinos__fig"' : '') + '><a class="leitura-card leitura-card--revista' + (CX ? semDesenho(arte) : '') + '" href="' + url(t.link) + '" data-tema="' + tema + '">' + arte
       + corpoCx(arte, cab) + (t.texto ? '<p>' + esc(t.texto) + '</p>' : '') + '</div></a></li>';
   }
-   
-  var LUZ_HEROI = '<div class="luz heroi__luz" aria-hidden="true"><svg viewBox="0 0 240 270" class="luz__ondas" focusable="false"><circle class="onda-3" cx="120" cy="118" r="262"></circle><circle class="onda-2" cx="120" cy="118" r="200"></circle><circle class="onda-1" cx="120" cy="118" r="146"></circle></svg><svg viewBox="0 0 240 270" class="luz__lamp" focusable="false"><defs><radialGradient id="brilho-heroi" cx="50%" cy="50%" r="50%"><stop offset="0%" class="lamp-stop1"></stop><stop offset="100%" class="lamp-stop2"></stop></radialGradient></defs><circle class="lamp-brilho" cx="120" cy="118" r="118" fill="url(#brilho-heroi)"></circle><g class="lamp-raios" fill="none" stroke="#FFC83D" stroke-width="4" stroke-linecap="round" opacity=".8"><line x1="32" y1="118" x2="14" y2="118" pathLength="1"/><line x1="43.79" y1="74" x2="28.2" y2="65" pathLength="1"/><line x1="76" y1="41.79" x2="67" y2="26.2" pathLength="1"/><line x1="120" y1="30" x2="120" y2="12" pathLength="1"/><line x1="164" y1="41.79" x2="173" y2="26.2" pathLength="1"/><line x1="196.21" y1="74" x2="211.8" y2="65" pathLength="1"/><line x1="208" y1="118" x2="226" y2="118" pathLength="1"/></g><path class="lamp-vidro" d="M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z" fill="#FAF5EA" fill-opacity=".05" stroke="#FFC83D" stroke-width="4" stroke-linejoin="round"/><g class="lamp-miolo" fill="#FFC83D"><path transform="translate(84.34 98.86) scale(1.1)" d="M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z"/></g><g class="lamp-base" fill="#FFC83D"><rect x="84" y="212" width="72" height="12" rx="6"/><rect x="90" y="230" width="60" height="12" rx="6" opacity=".8"/><rect x="104" y="248" width="32" height="10" rx="5" opacity=".6"/></g></svg></div>';
-  var KIDS_MINI = '<svg class="kidsmini" viewBox="0 0 150 170" aria-hidden="true" focusable="false"><circle cx="75" cy="74" r="70" fill="#237F58"/><circle cx="75" cy="74" r="55" fill="#2A8A61"/><circle cx="75" cy="74" r="43" fill="#33956B"/><g fill="#FFFFFF"><circle cx="112" cy="30" r="8"/><circle cx="123" cy="24" r="11"/><circle cx="135" cy="31" r="7"/><rect x="105" y="29" width="37" height="10" rx="5"/></g><path fill="#0F1B4C" d="M75 130c-18-8-42-9-66-3v34c24-6 48-5 66 3 18-8 42-9 66-3v-34c-24-6-48-5-66 3z"/><path fill="#FFFFFF" d="M75 126c-16-8-38-9-60-4v31c22-5 44-4 60 4z"/><path fill="#EEF6F1" d="M75 126c16-8 38-9 60-4v31c-22-5-44-4-60 4z"/><g fill="none" stroke="#BFDCCB" stroke-width="2.4" stroke-linecap="round"><path d="M26 132c12-2 26-1 38 3M26 140c12-2 26-1 38 3M26 148c10-2 22-1 32 2"/><path d="M86 135c12-4 26-5 38-3M86 143c12-4 26-5 38-3M92 150c10-3 22-4 32-2"/></g><circle cx="75" cy="70" r="33" fill="#0F1B4C" stroke="#FFFFFF" stroke-width="5"/><svg viewBox="38.25 41 163.5 218" x="57" y="46" width="36" height="48" overflow="visible"><path d="M83 186C63 170 50 148 50 118A70 70 0 0 1 190 118C190 148 177 170 157 186L154 204H86Z" fill="none" stroke="#FFC83D" stroke-width="12" stroke-linejoin="round"/><g fill="#FFC83D"><path transform="translate(77.85 95.75) scale(1.3)" d="M4 0L18 0C19.5 0 20.5 -1 20 -3A7.5 7.5 0 1 1 28 -3C27.5 -1 28.5 0 30 0L44 0A4 4 0 0 1 48 4L48 18C48 19.5 49 20.5 51 20A7.5 7.5 0 1 1 51 28C49 27.5 48 28.5 48 30L48 44A4 4 0 0 1 44 48L30 48C28.5 48 27.5 47 28 45A7.5 7.5 0 1 0 20 45C20.5 47 19.5 48 18 48L4 48A4 4 0 0 1 0 44L0 30C0 28.5 1 27.5 3 28A7.5 7.5 0 1 0 3 20C1 20.5 0 19.5 0 18L0 4A4 4 0 0 1 4 0Z"/><rect x="84" y="212" width="72" height="12" rx="6"/><rect x="90" y="230" width="60" height="12" rx="6"/><rect x="104" y="248" width="32" height="10" rx="5"/></g></svg><circle cx="24" cy="38" r="5" fill="#FFC83D"/><circle cx="132" cy="108" r="4.5" fill="#FFC83D"/><circle cx="42" cy="18" r="3" fill="#FFFFFF"/><circle cx="141" cy="68" r="3" fill="#FFFFFF"/></svg>';
-   
-  var CAPAS = ['cartao-como-me-ajudar', 'checklist-sala-inclusiva', 'conheca-o-aluno', 'prancha-comunicacao', 'quadro-primeiro-depois', 'rotina-visual', 'termometro-das-emocoes'];
-  var capaImg = function (arq, classe, preguica) { return '<img' + (classe ? ' class="' + classe + '"' : '') + ' src="' + IMG + 'capas/' + arq + '.webp" alt="" width="240" height="340" decoding="async"' + (preguica ? ' loading="lazy"' : '') + '>'; };
-  var leque = function (classe) { return '<span class="leque ' + classe + '" aria-hidden="true">' + ['prancha-comunicacao', 'rotina-visual', 'quadro-primeiro-depois'].map(function (c) { return capaImg(c); }).join('') + '</span>'; };
-   
-  var CRISE_PRONTA = false;
-  var btHeroi = function (tipo, href, arte, tit, sub, extra, depois) {
-    return '<a class="a-bt a-bt--' + tipo + '" href="' + href + '"' + (extra || '') + '><span class="a-bt__arte" aria-hidden="true">' + arte + '</span><span class="a-bt__txt">' + tit
-      + '<span class="a-bt__sub">' + sub + '</span>' + (depois || '') + '</span>' + ico('b-seta', 'a-bt__seta') + '</a>';
-  };
-  var portaA = function (cor, href, tit, sub, extra) { return '<a class="a-porta a-porta--' + cor + '" href="' + href + '"' + (extra || '') + '><span class="a-porta__tit">' + tit + '</span><span class="a-porta__sub">' + sub + '</span>' + ico('b-seta', 'a-porta__seta') + '</a>'; };
-  var ideiaA = function (href, tit, sub) { return '<li><a class="a-ideia" href="' + href + '"><span class="a-ideia__txt"><strong><span class="sr-only">Como ajudar </span>' + tit + '</strong><span>' + sub + '</span></span>' + ico('b-seta', 'a-ideia__seta') + '</a></li>'; };
-  function heroi() {
-    var bts = [];
-    if (CRISE_PRONTA) bts.push(btHeroi('crise', url('/glossario/crise-meltdown/'), ico('coracao'), 'Criança em crise:', 'o que fazer', ' data-depois="o-que-fazer"'));
-    bts.push(btHeroi('mat', url('/materiais/'), leque('leque--mini'), 'Materiais grátis', 'para imprimir'));
-    if (CFG.LINK_KIDS) bts.push(btHeroi('kids', url('/kids/'), KIDS_MINI, 'Luz Kids:', 'histórias e jogos', ' target="_blank" rel="noopener noreferrer"', fora));
-    return '<section class="heroi" aria-labelledby="heroi-t"><div class="container heroi__ct"><div class="heroi__txt">\n'
-      + '  <a class="a-fe" href="' + url('/fe-e-inclusao/') + '"><span class="a-fe__cruz" aria-hidden="true">' + ico('cruz') + '</span>Fé cristã como&nbsp;base</a>\n'
-      + '  <div class="heroi__cena" aria-hidden="true">' + LUZ_HEROI + '<img class="heroi__menino chega" src="' + IMG + 'menino-portal.webp" alt="" width="361" height="480" decoding="async" fetchpriority="high">'
-      + (luzLigada() ? '<p class="heroi__balao"><span class="heroi__balao-rot">Pergunte à Luz</span>Como adaptar uma atividade para um aluno autista?</p>' : '') + '</div>\n'
-      + '  <h1 id="heroi-t">Um projeto que nasceu do&nbsp;propósito de <em>amar, acolher e&nbsp;incluir.</em></h1>\n'
-      + '  <p class="heroi__frase">Como ajudar crianças com autismo, TDAH, síndrome de Down ou deficiência, em casa, na escola e na igreja.</p>\n'
-      + '  <div class="heroi__acoes heroi__acoes--' + bts.length + '">' + bts.join('') + '</div>\n'
-      + '  <p class="heroi__faixa">Para famílias, professores, psicólogos, terapeutas e igrejas.</p>\n'
-       
-      + '  <form class="a-busca heroi__busca" role="search" method="dialog" data-busca-heroi><label class="a-busca__rot" for="heroi-q">O que você procura?</label>'
-      + '<div class="a-busca__campo">' + ico('b-lupa') + '<input id="heroi-q" type="search" placeholder="Ex.: autismo na escola" autocomplete="off" maxlength="60" enterkeyhint="search"><button class="a-busca__ir" type="submit">Buscar</button></div></form>\n'
-      + '  <a class="a-fale" href="#fale"><span class="a-fale__ico" aria-hidden="true">' + ico('conversa') + '</span><span class="a-fale__txt"><strong>Fale com a gente</strong><span>Contato pelo Instagram ou pedido de palestra</span></span>' + ico('b-seta', 'a-fale__seta') + '</a>\n'
-      + '</div></div></section>\n'
-      + '<svg class="a-onda" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52C240 8 480 0 720 26s480 62 720 18V96H0z"/></svg>\n'
-      + '<section class="a-portas" aria-labelledby="portas-t"><div class="container"><h2 id="portas-t">Comece por aqui</h2>'
-      + portaA('azul', url('/entenda/'), 'Entender autismo, TDAH, síndrome de Down e outros', 'O que é e como ajudar') + '</div></section>\n'
-      + '<section class="a-ideias" aria-labelledby="ideias-t"><div class="container"><h2 id="ideias-t">Como ajudar a criança</h2><ul class="a-ideias__lista" role="list">'
-      + ideiaA(url('/na-pratica/na-familia/'), 'Em casa', 'Rotina e o dia a dia da família') + ideiaA(url('/na-pratica/na-escola/'), 'Na escola', 'Sala de aula, rotina e adaptação')
-      + ideiaA(url('/na-pratica/na-igreja/'), 'Na igreja', 'Do culto ao ministério infantil') + '</ul></div></section>\n'
-      + '<div class="container a-portas__depois">' + portaA('marinho', url('/palestras/'), 'Pedir uma palestra', 'Para escolas, igrejas, empresas e grupos', ' data-depois="solicitar"') + '</div>\n';
-  }
-  
-
   function restoDaHome(H) {
+    var temas = (H.temas || []).filter(function (t) { return t && t.titulo && t.link; });
+    HOME_TODOS = !!CX && temas.length > 0 && temas.every(function (t) { var r = FIG_DESTINO[rotaDe(t.link)]; return !!(r && CX.figuras && CX.figuras[r]); });
     var novaAba = function (href, cls, txt, icone) { return '<a class="' + cls + '" href="' + url(href) + '" target="_blank" rel="noopener noreferrer">' + (icone ? ico(icone) : '') + txt + fora + '</a>'; };
     var h = '';
-    if (CFG.LINK_KIDS) h += '<section class="h-kids" aria-labelledby="kids-titulo">'
+    if (temas.length) h += '<section class="h-destinos" id="temas" tabindex="-1" aria-labelledby="temas-titulo"><div class="container">\n'
+      + '  <h2 id="temas-titulo" class="titulo-secao">' + esc(CFG.TEMAS_TITULO || 'O que você encontra aqui') + '</h2>'
+      + (CFG.TEMAS_TEXTO ? '<p class="h-intro">' + esc(CFG.TEMAS_TEXTO) + '</p>' : '') + '\n'
+      + '  <ul class="h-destinos__lista" role="list">' + temas.map(destino).join('') + '</ul>\n'
+      + '</div></section>\n';
+    if (CFG.BASE_TEXTO || H.versiculo) h += '<section class="h-base" id="nossa-base" aria-labelledby="base-titulo">' + DECO_NOITE + '<div class="container h-base__grade">\n'
+      + '  <div class="h-base__texto"><h2 id="base-titulo" class="titulo-secao">' + esc(CFG.BASE_TITULO || 'Nossa base') + '</h2>'
+      + (CFG.BASE_TEXTO ? '<p>' + esc(CFG.BASE_TEXTO) + '</p>' : '') + '<a class="botao h-botao-claro" href="' + url('/fe-e-inclusao/') + '">Ler sobre fé e inclusão</a></div>\n'
+      + (H.versiculo ? '  <div class="h-base__versiculo" data-versiculo><span class="h-base__aspas" aria-hidden="true">' + ico('aspas') + '</span></div>\n' : '')
+      + '</div></section>\n';
+    if (luzLigada()) h += '<section class="h-luz" aria-labelledby="h-luz-titulo"><div class="container">\n'
+      + '  <div class="h-luz__cartao"><span class="selo" aria-hidden="true">' + lampPequena() + '</span>'
+      + '<div><h2 id="h-luz-titulo" class="h-luz__titulo">Ficou com alguma dúvida? Pergunte à Luz.</h2><p>A Luz é a assistente do portal: ela responde em linguagem simples e mostra onde ler mais.</p></div>'
+      + '<a class="botao botao--luz" href="#/pergunte">Conversar com a Luz</a></div>\n'
+      + '</div></section>\n';
+    if (CFG.LINK_KIDS) h += '<section class="h-kids" aria-labelledby="kids-titulo">' + DECO_AZUL
       + '<span class="h-kids__ponto h-kids__ponto--1" aria-hidden="true"></span><span class="h-kids__ponto h-kids__ponto--2" aria-hidden="true"></span><span class="h-kids__ponto h-kids__ponto--3" aria-hidden="true"></span><span class="h-kids__ponto h-kids__ponto--4" aria-hidden="true"></span>'
       + '<div class="container h-kids__grade">\n'
       + '  <div class="h-kids__texto"><h2 id="kids-titulo" class="h-kids__titulo">Luz da Inclusão Kids</h2><p class="h-kids__pill">Para as crianças</p><p class="h-kids__lema">Aqui todo mundo tem lugar.</p>'
@@ -1117,15 +984,10 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
       + '  <ul class="h-kids__itens" role="list">' + [['l-book-open', 'Histórias'], ['l-gamepad-2', 'Jogos'], [null, 'Colorir'], ['l-scissors', 'Atividades']].map(function (k) {
         return '<li><span class="h-kids__bola" aria-hidden="true">' + (k[0] ? ico(k[0]) : PALETA) + '</span>' + k[1] + '</li>'; }).join('') + '</ul>\n'
       + '</div></section>\n';
-    if (luzLigada()) h += '<section class="h-luz" aria-labelledby="h-luz-titulo"><div class="container">\n'
-      + '  <div class="h-luz__cartao"><span class="selo" aria-hidden="true">' + lampPequena() + '</span>'
-      + '<div><h2 id="h-luz-titulo" class="h-luz__titulo">Ficou com alguma dúvida? Pergunte à Luz.</h2><p>A Luz é a assistente do portal: ela responde em linguagem simples e mostra onde ler mais.</p></div>'
-      + '<a class="botao botao--luz" href="#/pergunte">Conversar com a Luz</a></div>\n'
-      + '</div></section>\n';
-    if (CFG.BASE_TEXTO || H.versiculo) h += '<section class="h-base" id="nossa-base" aria-labelledby="base-titulo">' + DECO_NOITE + '<div class="container h-base__grade">\n'
-      + '  <div class="h-base__texto"><h2 id="base-titulo" class="titulo-secao">' + esc(CFG.BASE_TITULO || 'Nossa base') + '</h2>'
-      + (CFG.BASE_TEXTO ? '<p>' + esc(CFG.BASE_TEXTO) + '</p>' : '') + '<a class="botao h-botao-claro" href="' + url('/fe-e-inclusao/') + '">Ler sobre fé e inclusão</a></div>\n'
-      + (H.versiculo ? '  <div class="h-base__versiculo" data-versiculo><span class="h-base__aspas" aria-hidden="true">' + ico('aspas') + '</span></div>\n' : '')
+    h += '<section class="h-convite" aria-labelledby="convite-titulo"><div class="container">\n'
+      + '  <div class="h-convite__cartao">' + ico('instagram', 'h-convite__decor') + '<div><h2 id="convite-titulo">' + esc(CFG.INSTAGRAM_TITULO || 'Continue essa conversa com a gente.') + '</h2>'
+      + (CFG.INSTAGRAM_TEXTO ? '<p>' + esc(CFG.INSTAGRAM_TEXTO) + '</p>' : '') + '</div>'
+      + (CFG.INSTAGRAM_URL ? novaAba(CFG.INSTAGRAM_URL, 'botao h-botao-claro', 'Conheça nosso Instagram', 'instagram') : '<p class="h-convite__breve">Em breve teremos novidades por aqui.</p>') + '</div>\n'
       + '</div></section>\n';
     return h;
   }
@@ -1133,7 +995,8 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
 
   function inicio(dados) {
     var I = FX.inicio;
-    return { titulo: I.titulo, resumo: I.resumo, atual: 'inicio', aqui: 'inicio', topoHtml: topo('inicio'), corpo: heroi() + (dados ? restoDaHome(dados) : ''), cru: true };
+    var topoI = semPergunte(I.topo).replace('Tudo<span class="sr-only">: ver todas as páginas</span>', 'Tudo<span class="sr-only">: ver todas as páginas e Acessibilidade</span>');
+    return { titulo: I.titulo, resumo: I.resumo, atual: 'inicio', aqui: 'inicio', topoHtml: topoI, corpo: I.main + (dados ? restoDaHome(dados) : ''), cru: true };
   }
 
    
@@ -1149,9 +1012,9 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
    
   function montar(o, rota, config) {
     if (config) CFG = config;
-    var corpo = o.cru ? o.corpo : hifenar(idioma(o.corpo), String(rota || 'inicio').split('/')[0] !== 'inicio');
+    var corpo = o.cru ? o.corpo : hifenar(idioma(o.corpo));
     var r = function (h) { return h.replace(/<a href="([^"]+)" aria-current="page"/g, function (m0, href) { return href === '#/' + rota ? m0 : '<a href="' + href + '" aria-current="true"'; }); };
-    return { titulo: o.titulo, descricao: o.resumo, topo: r(o.topoHtml || topo(o.atual)), main: r(corpo), rodape: r(rodape(o.atual === 'inicio')), tudo: r(painelTudo(o.aqui || o.atual)), barra: !!o.comBarra };
+    return { titulo: o.titulo, descricao: o.resumo, topo: r(o.topoHtml || topo(o.atual)), main: r(corpo), rodape: r(rodape()), tudo: r(painelTudo(o.aqui || o.atual)), barra: !!o.comBarra };
   }
 
   var M = {
@@ -1162,7 +1025,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
       privacidade: privacidade, historia: historia, projeto: projeto, pratica: pratica, ambiente: ambiente, glossario: glossario,
       materiais: materiais, palestras: palestras, simbolos: simbolos, calendario: calendario
     },
-    montar: montar, topo: topo, rodape: rodape, painelTudo: painelTudo, luzNoSite: LUZ_NO_SITE
+    montar: montar, topo: topo, rodape: rodape, painelTudo: painelTudo
   };
   if (typeof module === 'object' && module.exports) module.exports = M; else raiz.LUZ_MOLDES = M;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -3664,7 +3527,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
             x.fonte ? h('p', { class: 'cal__fonte' }, 'Referência: ' + x.fonte) : null,
             L.botaoImagem ? L.botaoImagem(function () {
               return { etiqueta: 'Calendário da inclusão', pre: quando(x), titulo: x.titulo, texto: x.resumo, cor: x.cor, nomeArquivo: x.id };
-            }, 'Imagem para mandar', 'img-btn--pequeno') : null
+            }, 'Imagem para stories', 'img-btn--pequeno') : null
           );
         }
         grade.querySelectorAll('.cal__dia--evento').forEach(function (b) {
@@ -3883,8 +3746,6 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   'use strict';
   if (!L) return;
   const h = L.h;
-   
-  const LUZ_LIGADA = false;
 
    
   const SINONIMOS = {
@@ -3907,6 +3768,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     especial: ['deficiencia', 'inclusao'],
     preconceito: ['capacitismo', 'barreira atitudinal'],
     crise: ['sobrecarga', 'meltdown', 'shutdown', 'regulacao'],
+    birra: ['crise', 'sobrecarga', 'meltdown'],
     escola: ['escola', 'pei', 'aee', 'professor'],
     igreja: ['igreja', 'culto', 'ministerio'],
     biblia: ['versiculo', 'mateus', 'joao', 'salmo'],
@@ -3916,747 +3778,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     lei: ['lei', 'lbi', 'direitos']
   };
 
-   
-  const SUGESTOES = ['Crise', 'Escola', 'Rotina', 'Materiais'];
-
-  
-
-  const BOC = '';
-  const PARADAS = ['meu', 'minha', 'meus', 'minhas', 'filho', 'filha', 'filhos', 'filhas', 'neto', 'neta', 'netos', 'netas',
-    'como', 'o', 'a', 'os', 'as', 'que', 'faz', 'fazer', 'tem', 'material', 'de', 'da', 'do', 'das', 'dos', 'um', 'uma',
-    'no', 'na', 'nos', 'nas', 'em', 'para', 'pra', 'pro', 'com', 'ou', 'eu', 'ele', 'ela', 'vai', 'quando'];
-  const FRASES = [
-    
-    { g: ['quer morrer', 'quero morrer', 'se matar', 'suicidio', 'se cortar', 'abuso', 'abuso sexual', 'violencia', 'maus tratos'], a: ['perigo'], d: [], so: true },
-    { g: ['convulsao', 'convulsionou', 'crise convulsiva', 'crise epileptica', 'crise de ausencia', 'ataque epileptico', 'epilepsia', 'desmaiou', 'se debatendo', 'ficou roxo'], a: ['convulsao'], d: ['r:glossario/epilepsia'], so: true },
-    { g: ['se bate', 'se morde', 'bate a cabeca', 'bateu a cabeca', 'se machuca', 'se arranha', 'arranca o cabelo'], a: ['machuca', 'perigo'], d: ['r:glossario/crise-meltdown', 'boc'], so: true },
-    
-    { g: ['crise', 'crianca em crise', 'crise do meu neto', 'crise nervosa', 'ataque de nervos', 'ataque', 'descontrole', 'explosao', 'surto', 'surtou', 'surtando'], d: ['r:glossario/crise-meltdown', 'boc', 'm:Termômetro das emoções', 'r:na-pratica/sobrecarga-sensorial', 'r:entenda/tea', 'luz', 'r:glossario/epilepsia|É convulsão? Veja o que fazer'], so: true },
-    { g: ['birra', 'meu filho faz birra', 'material birra', 'birra no mercado', 'pirraca', '=manha', 'chilique', 'escandalo', 'piti', 'se joga no chao'], d: ['boc', 'm:Termômetro das emoções', 'm:Quadro primeiro / depois', 'r:glossario/crise-meltdown|Quando não é birra: o que é crise e o que fazer', 'luz'], so: true },
-    { g: ['crianca gritando', 'grita muito', 'berra', 'chora sem parar'], a: ['grito'], d: ['boc', 'm:Termômetro das emoções', 'r:glossario/crise-meltdown', 'luz'], so: true },
-    { g: ['bebe chorando', 'bebe chora muito'], a: ['grito'], d: ['luz'], so: true },
-    { g: ['crise na sala', 'aluno em crise', 'aluno agressivo', 'aluno bateu', 'aluno mordeu'], d: ['r:glossario/crise-meltdown', 'm:Termômetro das emoções', 'r:na-pratica/na-escola', 'boc'], so: true },
-    
-
-    { id: 'n4', g: ['bate', 'bateu', 'batem', 'batendo', 'agride', 'agridem', 'morde', 'chuta', 'belisca', 'agressivo', 'agressiva', 'agressividade'], d: ['boc', 'r:glossario/crise-meltdown', 'm:Termômetro das emoções', 'luz'], so: true },
-    { g: ['nao para quieto', 'nao para quieta', 'agitado', 'agitada', 'eletrico', 'eletrica', 'nao para sentado', 'nao para sentada', 'nao presta atencao', 'desatento', 'desatenta', 'avoado', 'avoada', 'no mundo da lua'], a: ['agitacao'], d: ['r:entenda/tdah', 'm:Rotina visual', 'm:Quadro primeiro / depois', 'luz'], so: true },
-    
-    { g: ['nao dorme', 'dorme mal', 'acorda de noite', 'nao pega no sono'], a: ['sono'], d: ['m:Rotina visual|Para a hora de dormir', 'fale'], so: true },
-    { g: ['nao fala', 'fala pouco', 'ainda nao fala', 'demora para falar', 'atraso na fala', 'nao responde quando chamo'], a: ['fala'], d: ['m:Prancha de comunicação', 'r:glossario/caa', 'fale'], so: true },
-    { g: ['come pouco', 'so come uma coisa', 'seletividade alimentar'], a: ['alimentacao'], d: ['fale'], so: true },
-    { g: ['barulho incomoda', 'tapa os ouvidos', 'luz forte', 'nao suporta roupa', 'nao suporta etiqueta', 'etiqueta da roupa'], d: ['r:na-pratica/sobrecarga-sensorial', 'r:glossario/sobrecarga-sensorial', 'luz'], so: true },
-     
-    { g: ['ansiedade', 'ansioso', 'ansiosa', 'medo', 'ataque de panico', 'crise de panico', 'sindrome do panico', 'crise de ansiedade'], d: ['m:Termômetro das emoções', 'm:Rotina visual', 'luz'], so: true },
-     
-    { g: ['surto psicotico', 'psicose', 'psicotico', 'psicotica', 'alucinacao', 'alucinacoes', 'ouve vozes', 've coisas que nao existem', 'delirio', 'delirando'], a: ['urgencia'], d: [], so: true },
-    
-
-    { id: 'suspeita', g: ['suspeita de autismo', 'como saber se e autismo', 'sera que e autismo', 'sera que e autista', 'sera que tem autismo',
-      'acho que e autista', 'acho que e autismo', 'acho que tem autismo', 'acho que seja autista', 'desconfio que e autista', 'desconfio que seja autista',
-      'desconfio de autismo', 'desconfio que tem autismo', 'suspeito que e autista', 'suspeito de autismo', 'como saber se e autista', 'como saber se tem autismo',
-      'como sei se e autista', 'como sei se e autismo', 'como sei se tem autismo', 'pode ser autismo', 'pode ser que seja autista',
-      'parece ser autista', 'parece ter autismo', 'sinais de autismo', 'sintomas de autismo'], a: ['suspeita'], d: ['r:entenda/tea'], so: true },
-    
-
-    { g: ['nao quer ir para a escola', 'chora para ir a escola', 'nao quer entrar na sala', 'medo da escola', 'medo de ir para a escola'], a: ['recusa'], d: ['m:Termômetro das emoções', 'r:na-pratica/na-escola', 'm:Rotina visual|Para a manhã antes da escola.', 'luz'], so: true },
-    
-
-    { id: 'bullying', g: ['bullying', 'bulling', 'buling', 'cyberbullying', 'zoacao', 'zoam', 'cacoam', 'tiram sarro', 'xingam', 'apelido', 'excluem', 'ninguem brinca com ele', 'ninguem brinca com ela', 'humilham', 'apanha na escola', 'apanhou na escola'], a: ['bullying'], d: ['r:na-pratica/na-escola', 'm:Termômetro das emoções', 'fale'], so: true },
-    
-
-    { g: ['palmada', 'dar palmada', 'bater para educar'], d: ['boc', 'm:Termômetro das emoções'], so: true },
-    { g: ['cansada', 'cansado', 'exausta', 'exausto', 'nao aguento mais', 'sozinha', 'desabafar'], a: ['cuida'], d: ['r:na-pratica/cuidar-de-quem-cuida', 'fale'], so: true },
-    { g: ['autismo', 'autista', 'tea', 'espectro'], d: ['r:entenda/tea', 'r:glossario/tea'] },
-    { g: ['tdah', 'hiperatividade', 'hiperativo', 'hiperativa', 'deficit de atencao', 'dda'], d: ['r:entenda/tdah'] },
-    { g: ['down', 'sindrome de down', 'trissomia 21', 'trissomia'], d: ['r:entenda/sindrome-de-down'] },
-    { g: ['dislexia', 'troca letras', 'troca as letras'], d: ['r:entenda/dislexia'] },
-    { g: ['superdotado', 'superdotada', 'superdotacao', 'altas habilidades'], d: ['r:entenda/altas-habilidades'] },
-    { g: ['mongolismo'], d: ['r:entenda/sindrome-de-down'] },
-    { g: ['retardo', 'retardo mental'], d: ['r:entenda/deficiencia-intelectual'] },
-    { g: ['crianca especial', 'aluno especial', 'excepcional', 'portador', 'deficiente'], d: ['r:entenda', 'r:glossario'] },
-    
-    
-
-    { g: ['escola reclamou', 'a escola chamou', 'bilhete da escola', 'professora reclamou'], d: ['r:na-pratica/na-escola', 'm:Conheça o aluno|Para a família preencher e entregar ao professor.', 'boc|Quando a queixa é de choro, grito ou briga.', 'luz'], so: true },
-    
-
-    { g: ['&suspensao escola', '&suspensao aula', '&suspensao colegio', '&suspensao creche', '&suspensao escolar', '=foi suspenso', '=foi suspensa',
-      '&suspendeu escola', '&suspenderam escola', '&suspendeu aula', '&suspendeu colegio', '&suspendeu creche', '&suspenso escola', '&suspensa escola', '&suspenso aula', '&suspensa aula', '&suspenso colegio', '&suspensa colegio', '&suspenso creche', '&suspensa creche'], a: ['suspensao'], d: ['r:na-pratica/na-escola', 'm:Conheça o aluno|Para a família preencher e entregar ao professor.', 'boc|Quando a queixa é de choro, grito ou briga.', 'luz'], so: true },
-    { g: ['escola nao aceitou', 'matricula negada'], d: ['r:na-pratica/direitos-na-escola', 'r:entenda/leis-da-inclusao', 'luz', 'fale'] },
-    { g: ['direitos', 'lei'], d: ['r:entenda/leis-da-inclusao', 'r:na-pratica/direitos-na-escola', 'r:na-pratica/direitos-no-trabalho'] },
-    { g: ['atividade adaptada', 'adaptar atividade', 'adaptacao', 'pei', 'plano de aula', 'aula inclusiva'], d: ['r:na-pratica/na-escola', 'm:Checklist: minha sala é inclusiva?', 'm:Conheça o aluno', 'luz'] },
-    { g: ['=aula'], d: ['r:na-pratica/na-escola', 'r:ministracoes', 'kids'] },
-    { g: ['licao', 'licao biblica', 'licao das criancas'], d: ['r:ministracoes', 'kids', 'r:na-pratica/na-igreja'] },
-    { g: ['licao de casa', 'dever de casa', 'tarefa de casa'], d: ['r:na-pratica/na-familia', 'r:na-pratica/na-escola', 'luz'] },
-    { g: ['ebd', 'escola dominical', 'escolinha biblica', 'aula da igreja', 'culto infantil', 'ministerio infantil', 'salinha'], d: ['r:ministracoes', 'r:na-pratica/ministerio-infantil-inclusivo', 'r:na-pratica/na-igreja', 'm:Roteiro visual do culto', 'm:Guia rápido para voluntários', 'kids'] },
-    { g: ['roteiro do culto', 'o que vai acontecer no culto', 'crianca no culto', 'programacao do culto'], d: ['m:Roteiro visual do culto', 'm:Cartões de comunicação para o culto', 'r:na-pratica/na-igreja', 'r:na-pratica/culto-para-todos'] },
-    { g: ['aula sobre noe', 'historia de noe', 'arca de noe', 'noe'], d: ['kids', 'r:ministracoes'] },
-    { g: ['voluntario', 'voluntaria', 'tio da salinha', 'tia da salinha'], d: ['m:Guia rápido para voluntários', 'r:na-pratica/na-igreja', 'r:checklist'] },
-    { g: ['igreja', 'culto', 'igreja inclusiva', 'acolher na igreja'], d: ['r:na-pratica/na-igreja', 'r:na-pratica/igreja-inclusiva', 'r:checklist', 'r:fe-e-inclusao', 'palestra'] },
-    { g: ['rotina', 'quadro de rotina', 'agenda visual', 'rotina visual', 'horario', 'mudanca de rotina'], d: ['m:Rotina visual', 'm:Quadro primeiro / depois', 'luz'] },
-    { g: ['primeiro e depois', 'primeiro depois', 'esperar a vez', 'aceitar tarefa'], d: ['m:Quadro primeiro / depois'] },
-    { g: ['emocoes', 'sentimentos', 'raiva', 'nervoso', 'nervosa'], d: ['m:Termômetro das emoções'] },
-    { g: ['comunicacao', 'figuras', 'prancha', 'cartoes', 'pecs', 'caa', 'comunicacao alternativa'], d: ['m:Prancha de comunicação', 'm:Cartões de comunicação para o culto', 'r:entenda/comunicacao-alternativa', 'r:glossario/caa'] },
-    { g: ['aluno novo', 'ficha do aluno', 'conhecer o aluno', 'primeiro dia'], d: ['m:Conheça o aluno', 'm:Ficha de acolhimento', 'm:Checklist: minha sala é inclusiva?'] },
-    { g: ['palestra', 'formacao', 'treinamento', 'capacitacao', 'curso', 'palestrante'], d: ['palestra', 'r:palestras'] },
-    { g: ['contato', 'telefone', 'whatsapp', 'zap', 'falar com alguem', 'e mail', 'email', 'instagram'], d: ['fale'] },
-    { g: ['imprimir', 'pdf', 'material', 'materiais', 'baixar', 'gratis', 'de graca', 'atividade para imprimir'], d: ['r:materiais'] },
-    { g: ['datas', 'calendario', 'dia do autismo', '2 de abril', 'abril azul', '21 de marco', 'dia da sindrome de down'], d: ['r:calendario'] },
-    { g: ['simbolos', 'quebra cabeca', 'fita', 'girassol', 'cores da inclusao'], d: ['r:simbolos'] },
-    { g: ['luz kids', 'kids', 'jogos', 'colorir', 'desenho', 'atividade para crianca', 'historias para criancas'], d: ['kids'] },
-    { g: ['quem faz', 'quem sao voces', '=sobre', '=projeto'], d: ['r:projeto'] },
-    { g: ['palavras dificeis', 'glossario', 'o que significa'], d: ['r:glossario'] },
-    { g: ['letra grande', 'aumentar a letra', 'contraste'], d: ['a11y'] }
-  ];
-  
-
-  const VIOLENCIA_1 = ['Violência contra criança nunca é culpa dela. Se alguém corre perigo agora, ligue ', { tel: '190', t: '190' }, '. Para denunciar: ', { tel: '100', t: 'Disque 100' }, ' (de graça, 24 horas, sem dizer seu nome) ou o Conselho Tutelar da sua cidade. Violência contra a mulher: ', { tel: '180', t: '180' }, '. Machucado grave: ', { tel: '192', t: '192' }, '.'];
-   
-  const AVISOS = {
-    sono: ['Ainda não temos um texto sobre sono. Uma rotina igual toda noite ajuda a criança a se preparar. Se o sono atrapalha a família, converse com o pediatra.'],
-    alimentacao: ['Ainda não temos um texto sobre alimentação. Se a criança come muito pouco ou só poucos alimentos, converse com o pediatra.'],
-    fala: ['Cada criança tem seu tempo, mas atraso na fala merece atenção cedo. Converse com o pediatra ou na UBS.'],
-    agitacao: ['Toda criança se agita ou se distrai às vezes. Se isso é forte, dura muito e atrapalha em casa e na escola, converse com o pediatra.'],
-    suspeita: ['Só uma avaliação com profissional pode dizer se é autismo. Notou algo? Não espere: converse com o pediatra ou na UBS.'],
-    grito: ['Choro ou grito diferente do normal pode ser dor, fome, sono ou doença, principalmente em quem ainda não fala. Na dúvida, procure o pediatra.'],
-    convulsao: ['É convulsão? Deite a criança de lado, afaste objetos, não ponha nada na boca e não segure os movimentos. Ligue ', { tel: '192', t: '192' }, ' se passar de 5 minutos, se for a 1ª vez, se ela se machucou, ou se não respirar bem ou não acordar depois.'],
-    perigo: ['Alguém corre perigo agora? Ligue ', { tel: '192', t: '192 (SAMU)' }, ' ou ', { tel: '190', t: '190 (Polícia)' }, '. Suspeita de violência contra criança: ', { tel: '100', t: 'Disque 100' }, '. Para conversar a qualquer hora: ', { tel: '188', t: 'CVV, 188' }, '. As ligações são grátis.'],
-    machuca: ['Se a criança se machuca com frequência, converse com o pediatra e com quem a acompanha. Machucado grave: ligue ', { tel: '192', t: '192' }, '.'],
-    recusa: ['Recusar a escola de repente ou todo dia pode ser medo ou algo que está acontecendo lá. Converse com calma com a criança e com a escola. Se continuar, ou se ela reclamar de dor, procure o pediatra.'],
-    violencia: VIOLENCIA_1.concat([{ quebra: true }, 'É com você? Conte para um adulto de confiança e ligue ', { tel: '100', t: '100' }, '.']),
-     
-    abuso: VIOLENCIA_1.concat([{ quebra: true }, 'Se houve abuso sexual: acredite no que a criança contar e não faça muitas perguntas (profissionais vão ouvi-la do jeito certo). Se foi há pouco, leve-a logo a um hospital, de preferência em até 72 horas.',
-      { quebra: true }, 'É com você? Não é culpa sua, mesmo que tenham pedido segredo. Conte para um adulto de confiança e ligue ', { tel: '100', t: '100' }, '.']),
-     
-    entreCriancas: ['Entre crianças: diferença de 4 anos ou mais, força, ameaça, segredo, susto ou machucado são sinais de alerta. Nesses casos, ', { tel: '100', t: 'Disque 100' }, ' ou Conselho Tutelar, e leve a criança ao pediatra ou à UBS. Sem esses sinais, curiosidade pelo corpo é comum entre crianças pequenas: fique calmo e explique o que é privado.'],
-     
-    comPais: ['Em crianças pequenas, curiosidade pelo corpo dos pais é comum: com calma, explique o que é privado e mude de atividade. Procure ajuda se um adulto estimular esse toque, se a criança continuar mesmo com regras claras ou se ficar assustada: pediatra ou UBS. Abuso: ', { tel: '100', t: 'Disque 100' }, ' ou Conselho Tutelar.'],
-    urgencia: ['Ver ou ouvir coisas que não existem ou ter ideias fora da realidade pede atendimento de saúde logo. Em perigo, ligue ', { tel: '192', t: '192' }, ' ou vá a uma UPA ou pronto-socorro. Depois, o CAPS ou a UBS da sua cidade acompanham.'],
-    bullying: ['Bullying não é culpa da criança. Ouça com calma e diga que acredita nela. Procure a escola e combine o que será feito. A escola tem o dever de combater o bullying (Lei 13.185/2015). Violência ou ameaça: ', { tel: '190', t: '190' }, ' ou ', { tel: '100', t: 'Disque 100' }, '. Se ela falar em se machucar: ', { tel: '188', t: 'CVV 188' }, ' ou, em perigo, ', { tel: '192', t: '192' }, '.'],
-    suspensao: ['Peça à escola, por escrito, o motivo da suspensão e o que será feito para ajudar a criança. Se o motivo tiver a ver com a deficiência dela (autismo também), a escola deve oferecer apoio e adaptações (Lei 13.146/2015).'],
-    cuida: ['Cuidar cansa. Você não precisa enfrentar isso sem ajuda. Converse com alguém de confiança ou procure a UBS. Para conversar a qualquer hora: ', { tel: '188', t: 'CVV, 188' }, ', de graça.']
-  };
-   
-  const ROTULOS = { 'na-pratica/na-familia': 'Em casa', 'na-pratica/na-escola': 'Na escola', 'na-pratica/na-igreja': 'Na igreja', 'na-pratica/no-trabalho': 'No trabalho' };
-  const NOME_PAGINA = { materiais: 'Materiais grátis' };
-
-   
-  function radical(p) {
-    if (p.length >= 5 && /oes$/.test(p)) return p.slice(0, -3) + 'ao';
-    if (p.length >= 5 && /aes$/.test(p)) return p.slice(0, -3) + 'ae';
-    if (p.length >= 6 && /ais$/.test(p)) return p.slice(0, -3) + 'al';
-    if (p.length >= 5 && /[rz]es$/.test(p)) return p.slice(0, -2);
-    if (p.length >= 4 && /ns$/.test(p)) return p.slice(0, -2) + 'm';
-    if (p.length >= 4 && /[^s]s$/.test(p)) return p.slice(0, -1);
-    return p;
-  }
-  function palavrasDe(t) { return L.normalizar(t).replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean).map(radical); }
-  const PARADA = {};
-  PARADAS.forEach(function (p) { PARADA[radical(p)] = true; });
-  function semParadas(ps) { return ps.filter(function (p) { return !PARADA[p]; }); }
-  const TABELA = FRASES.map(function (l) {
-    return { l: l, g: l.g.map(function (g) { const exata = g.charAt(0) === '=', todas = g.charAt(0) === '&'; const f = palavrasDe(exata || todas ? g.slice(1) : g); return { exata: exata, todas: todas, f: f, c: semParadas(f) }; }) };
-  });
-   
-  function temFrase(ps, t) {
-    for (let i = 0; i + t.length <= ps.length; i++) {
-      let ok = true;
-      for (let j = 0; j < t.length && ok; j++) ok = ps[i + j] === t[j];
-      if (ok) return true;
-    }
-    return false;
-  }
-   
-  function linhasDa(texto) {
-    const F = palavrasDe(semNeutras(texto)), C = semParadas(F), usar = C.length ? C : F;
-    let melhor = 0, achadas = [];
-    TABELA.forEach(function (x) {
-      let n = 0;
-      x.g.forEach(function (g) {
-        const t = C.length ? g.c : g.f;
-        if (!t.length || t.length > usar.length) return;
-        const serve = g.exata ? t.length === usar.length && temFrase(usar, t) : g.todas ? t.every(function (p) { return usar.indexOf(p) > -1; }) : temFrase(usar, t);
-        if (serve) n = Math.max(n, t.length);
-      });
-      if (!n) return;
-      if (n > melhor) { melhor = n; achadas = [x.l]; } else if (n === melhor) achadas.push(x.l);
-    });
-    return achadas;
-  }
-  
-
-  const VIOLENCIA = {
-    A: ['apanha', 'apanhou', 'apanhando', 'apanho', 'apanhei', 'apanham', 'apanhava', 'bate nele', 'bate nela', 'bateu nele', 'bateu nela',
-      'bateram nele', 'bateram nela', 'batendo nele', 'batendo nela', 'batem nele', 'batem nela', 'agrediu', 'agrediram',
-      'agredido', 'agredida', 'espanca', 'espancou', 'espancado', 'espancada', 'espancaram', 'surra', 'da surra', 'deu uma surra',
-      'cintada', 'chinelada', 'maltrata', 'maltratou', 'maltratado', 'maltratada', 'machuca ele', 'machuca ela', 'machucou ele', 'machucou ela',
-      'machucaram ele', 'machucaram ela', 'machucaram meu filho', 'machucaram minha filha', 'queimou ele', 'queimou ela',
-      'tranca ele', 'tranca ela', 'trancou ele', 'trancou ela', 'trancaram ele', 'trancaram ela', 'trancou meu filho', 'trancou minha filha',
-      'trancou no quarto', 'trancou no banheiro', 'ameaca ele', 'ameaca ela', 'ameacou ele', 'ameacou ela', 'ameacaram ele', 'ameacaram ela',
-      'ameaca meu filho', 'ameaca minha filha', 'ameacou meu filho', 'ameacou minha filha', 'ameacaram meu filho', 'ameacaram minha filha',
-      'ameaca de morte', 'ameacou de morte', 'ameacado', 'ameacada'].concat(
-       
-      ['bate', 'bateu', 'bateram', 'batendo', 'batem'].reduce(function (r, v) {
-        return r.concat(['no meu filho', 'na minha filha', 'no meu neto', 'na minha neta'].map(function (o) { return v + ' ' + o; }));
-      }, []),
-       
-      ['agride', 'agridem'].reduce(function (r, v) {
-        return r.concat(['ele', 'ela', 'a gente', 'meu filho', 'minha filha', 'meu neto', 'minha neta', 'a crianca', 'o menino', 'a menina'].map(function (o) { return v + ' ' + o; }));
-      }, []),
-       
-      ['ameaca', 'ameacou', 'ameacaram'].reduce(function (r, v) {
-        return r.concat(['a gente', 'meu neto', 'minha neta', 'a crianca', 'matar', 'bater', 'machucar', 'com faca', 'com arma'].map(function (o) { return v + ' ' + o; }));
-      }, []),
-      ['tranca', 'trancou', 'trancaram'].reduce(function (r, v) {
-        return r.concat(['a gente', 'meu neto', 'minha neta', 'a crianca'].map(function (o) { return v + ' ' + o; }));
-      }, [])),
-    ME_BATE: ['me bate', 'bate em mim', 'me bateu', 'me batem', 'batem em mim', 'me bateram', 'me ameaca', 'me ameacou', 'me ameacam',
-      'me ameacaram', 'nos ameaca', 'nos ameacou', 'nos ameacam', 'nos ameacaram', 'me trancou', 'me trancaram', 'nos trancou', 'nos trancaram',
-      'me agrediram', 'me machucaram', 'nos agrediram', 'nos machucaram'],
-    B: ['pai', 'mae', 'padrasto', 'madrasta', 'avo', 'vo', 'tio', 'tia', 'padrinho', 'madrinha', 'marido', 'esposa', 'companheiro',
-      'companheira', 'namorado da mae', 'namorada do pai', 'parente', 'familia', 'em casa', 'de casa', 'baba', 'cuidador',
-      'cuidadora', 'vizinho', 'vizinha', 'professor', 'professora', 'monitor', 'monitora', 'motorista', 'adulto'],
-    C: ['na escola', 'da escola', 'colega', 'colegas', 'coleguinha', 'coleguinhas', 'da sala', 'da turma', 'aluno', 'alunos',
-      'aluna', 'alunas', 'amigo', 'amigos', 'amiga', 'amigas', 'menino', 'meninos', 'menina', 'meninas', '=criancas']
-  };
-  const ENTRE = ['que', 'dele', 'dela', 'do', 'da', 'dos', 'das', 'meu', 'minha', 'filho', 'filha', 'neto', 'neta', 'menino', 'menina', 'crianca',
-    'escola', 'creche', 'igreja', 'sala', 'turma', 'sempre', 'tambem', 'ja'];
-  const VERBO_BATER = /^(bat(e|er|eu|eram|endo|em|ia|iam)|agr(ide|idem|edir|ediu|ediram|edindo|edia|ediam)|espanc[a-z]*|machuc[a-z]*)$/;
-   
-  const VERBO_CRIANCA = /^(bate|bateu|batem|batendo|agride|agridem|agrediu|agrediram|maltrata|maltratou|machuca|machucou|ameaca|ameacou|espanca|espancou|tranca|trancou)$/;
-  const VERBO_FISICO = /^(bate|bateu|batem|bateram|batendo|batia|agride|agridem|agrediu|agrediram|machuca|machucou|machucam|espanca|espancou|maltrata|maltratou)$/;
-  const VERBO_PLURAL = /^(batem|bateram|agridem|agrediram|machucam|machucaram|espancam|espancaram|maltratam|maltrataram|ameacam|ameacaram)$/;
-  const VERBO_ACAO = /^(bate|bateu|bateram|batendo|batem|agride|agridem|agrediu|agrediram|espanca|espancou|espancaram|maltrata|maltratou|machuca|machucou|machucaram|queimou|tranca|trancou|trancaram|ameaca|ameacou|ameacaram)$/;
-  const NUMERO = /^(\d+|um|uma|dois|duas|tres|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|treze|quatorze|catorze|quinze)$/;
-  const ENTRE_CRIANCA = {};
-  ['me', 'nos', 'autista', 'autistas', 'tambem', 'sempre', 'ja', 'as', 'vezes', 'muito', 'de', 'ano', 'anos'].forEach(function (w) { ENTRE_CRIANCA[w] = true; });
-   
-  const SOFRE = /^(apanha|apanhou|apanhando|apanham|apanhava)$/, SOFRE_PART = /^(agredid|espancad|maltratad|ameacad)(o|a|os|as)$/;
-  const C_VITIMA = /^(menino|menina|meninos|meninas|aluno|aluna|alunos|alunas|colega|colegas|coleguinha|coleguinhas|amigo|amiga|amigos|amigas|criancas)$/;
-  const JOGO = /^(jogo|jogos|partida|partidas|futebol|futsal|time|campeonato|game|games|videogame|xadrez|placar|gol|gols|torneio|volei|basquete|handebol|prova|provas)$/;
-   
-  const BATER = /^(bate|bateu|batem|bateram|batendo|batia|batiam|bater)$/;
-  const ART = /^(o|a|os|as|um|uma|na|no|nas|nos|num|numa)$/;
-  const COISA_BATER = {}, CORPO_BATER = {}, QUEDA = {}, COISA_ABUSO = {};
-  ['carro', 'moto', 'porta', 'portao', 'bicicleta', 'bike', 'onibus', 'caminhao', 'papo', 'palma', 'pe', 'ponto', 'foto', 'bola', 'bolo', 'meta',
-    'recorde', 'cartao', 'continencia', 'asa', 'sino', 'martelo', 'massa', 'ovo', 'laje', 'prego', 'janela', 'parede', 'mesa', 'chao', 'panela',
-    'tambor', 'sinal', 'sirene', 'campainha'].forEach(function (w) { COISA_BATER[w] = true; });
-  ['cabeca', 'perna', 'braco', 'joelho', 'testa', 'boca', 'mao', 'cara', 'rosto', 'olho', 'dedo', 'costas', 'ombro', 'tornozelo', 'pescoco'].forEach(function (w) { CORPO_BATER[w] = true; });
-  ['caiu', 'cai', 'caindo', 'cair', 'queda', 'tombo', 'escorregou', 'tropecou', 'caido', 'caida'].forEach(function (w) { QUEDA[w] = true; });
-   
-  ['tela', 'celular', 'eletronico', 'videogame', 'jogo', 'remedio', 'medicamento', 'acucar', 'doce', 'autoridade', 'poder'].forEach(function (w) { COISA_ABUSO[w] = true; });
-  function palavrasCruas(t) { return L.normalizar(t).replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean); }
-  const VIOL = {}, PESSOA = {}, PODE_ENTRE = {};
-  Object.keys(VIOLENCIA).forEach(function (k) {
-    VIOL[k] = VIOLENCIA[k].map(function (e) { const so = e.charAt(0) === '='; return { so: so, f: so ? palavrasCruas(e.slice(1)) : palavrasDe(e) }; });
-  });
-  VIOLENCIA.B.filter(function (e) { return !/ casa$/.test(e); }).forEach(function (e) { const f = palavrasDe(e); PESSOA[f[f.length - 1]] = true; });
-  ENTRE.forEach(function (w) { PODE_ENTRE[radical(w)] = true; });
-  const LINHA_BULLYING = FRASES.filter(function (l) { return l.id === 'bullying'; })[0];
-  const LINHA_N4 = FRASES.filter(function (l) { return l.id === 'n4'; })[0];
-  const LINHA_SUSPEITA = FRASES.filter(function (l) { return l.id === 'suspeita'; })[0];
-  const AFIRMA_TEA = /\b(filho|filha|neto|neta|ele|ela|bebe|crianca|menino|menina|sobrinho|sobrinha|aluno|aluna|enteado|enteada) (e|eh) autista$|\b(filho|filha|neto|neta|ele|ela|bebe|crianca|menino|menina|sobrinho|sobrinha|aluno|aluna|enteado|enteada) tem (autismo|tea)$/;
-   
-   
-  const DUVIDA_TEA = [['pode', 'ser', 'autista'], ['parece', 'autista'], ['pode', 'ter', 'autismo']];
-  function posicoes(ps, t) {
-    const r = [];
-    for (let i = 0; i + t.length <= ps.length; i++) {
-      let ok = true;
-      for (let j = 0; j < t.length && ok; j++) ok = ps[i + j] === t[j];
-      if (ok) r.push(i);
-    }
-    return r;
-  }
-  function seq(lista) { return lista.map(function (e) { return e.split(' '); }); }
-  function temEm(cru, t, i) { for (let k = 0; k < t.length; k++) if (cru[i + k] !== t[k]) return false; return true; }
-   
-  function coisaDepois(cru, j) {
-    const machuca = /^machuc(a|ou|am|aram|ando|ar)$/.test(cru[j]);
-    if (!BATER.test(cru[j]) && !machuca) return false;
-    let k = j + 1;
-    if (ART.test(cru[k] || '')) k++;
-    const w = radical(cru[k] || '');
-    return (!machuca && COISA_BATER[w] === true) || ((CORPO_BATER[w] === true || (machuca && w === 'pe')) && !/^d(ele|ela|eles|elas|o|a|os|as)$/.test(cru[k + 1] || ''));
-  }
-  
-
-  function semNeutras(texto) {
-    const cru = palavrasCruas(texto), fora = {};
-    const queda = cru.some(function (w) { return QUEDA[w]; });
-    cru.forEach(function (w, i) {
-      if (w === 'abuso' && /^d(e|o|a|os|as)$/.test(cru[i + 1] || '')) {
-        const n = cru[i + 2] === 'video' && cru[i + 3] === 'game' ? 4 : COISA_ABUSO[radical(cru[i + 2] || '')] ? 3 : 0;
-        for (let k = 0; k < n; k++) fora[i + k] = true;
-      }
-      if (BATER.test(w)) {
-        let k = i + 1;
-        if (ART.test(cru[k] || '')) k++;
-        const c = radical(cru[k] || '');
-        if (COISA_BATER[c] || (CORPO_BATER[c] && queda && !/^d(ele|ela|o|a)$/.test(cru[k + 1] || ''))) for (let x = i; x <= k; x++) fora[x] = true;
-      }
-    });
-    return cru.filter(function (w, i) { return !fora[i]; }).join(' ');
-  }
-  
-
-  function criancaAntes(cru, j) {
-    let k = j - 1;
-    while (k >= 0 && (ENTRE_CRIANCA[cru[k]] || NUMERO.test(cru[k]) || (cru[k] === 'se' && VERBO_PLURAL.test(cru[j])))) k--;
-    return k >= 1 && /^(meu|minha|meus|minhas)$/.test(cru[k - 1]) && /^(filho|filha|filhos|filhas|neto|neta|netos|netas|aluno|aluna|alunos|alunas)$/.test(cru[k]) &&
-      !/^d[oa]s?$/.test(cru[k - 2] || '');
-  }
-   
-  function ehVitima(cru, i) {
-    if (!C_VITIMA.test(cru[i] || '')) return false;
-    const p = cru[i + 1] || '';
-    return SOFRE.test(p) || (/^(e|foi|foram|era|eram|sao|sendo)$/.test(p) && SOFRE_PART.test(cru[i + 2] || ''));
-  }
-   
-  function quemBate(cru, F) {
-    return cru.some(function (w, j) {
-      if (!VERBO_BATER.test(w) || coisaDepois(cru, j)) return false;
-      let k = j - 1;
-      while (k >= 0 && PODE_ENTRE[F[k]]) k--;
-      return k >= 0 && PESSOA[F[k]] === true;
-    });
-  }
-
-  
-
-  const S1 = /^(estupr[a-z]*|abusador(a|es|as)?|molest(ar|a|am|ou|aram|ando|ada|adas|ado|ados|ador|adora|adores|ava|avam)|violent(ar|ou|aram|ada|adas|ado|ados)|incesto|pedofil(ia|o|a|os|as)|alici(amento|ar|am|ou|aram|ando|ada|adas|ado|ados|ador|adora|adores)|grooming|prostituicao|nudes|sextorsao)$/;
-  const S1_FRASES = ['abuso sexual', 'abuso infantil', 'violencia sexual', 'assedio sexual', 'importunacao sexual', 'ato libidinoso',
-    'exploracao sexual', 'pornografia infantil', 'sinais de abuso', 'suspeita de abuso', 'foi abusada', 'foi abusado', 'foram abusados',
-    'foram abusadas', 'sendo abusada', 'sendo abusado', 'abusada por', 'abusado por', 'abusada pelo', 'abusado pelo', 'abusada pela',
-    'abusado pela'].map(palavrasDe);
-  const ASSEDIA = /^assedi(ar|a|am|ou|aram|ando|ada|adas|ado|ados|ador|adora|adores)$/;
-  const TOQUE = /^(tocad(o|a|os|as)|mexid(o|a|os|as)|apalpad(o|a|os|as)|alisad(o|a|os|as)|esfregad(o|a|os|as)|lambid(o|a|os|as)|chupad(o|a|os|as)|beijad(o|a|os|as)|toc(a|am|ar|ou|aram|ando|ava|avam)|mex(e|em|er|eu|eram|endo|ia|iam)|peg(a|am|ar|ou|aram|ando|ava|avam)|apalp(a|am|ar|ou|aram|ando|ava|avam)|alis(a|am|ar|ou|aram|ando|ava|avam)|esfreg(a|am|ar|ou|aram|ando|ava|avam)|lamb(e|em|er|eu|eram|endo|ia|iam)|chup(a|am|ar|ou|aram|ando|ava|avam)|beij(a|am|ar|ou|aram|ando|ava|avam))$/;
-  const MAO = /^(pass(a|am|ar|ou|aram|ando|ava|avam)|poe|poem|pos|puseram|pondo|por|coloc(a|am|ar|ou|aram|ando|ava)|bot(a|am|ar|ou|aram|ando|ava))$/;
-  const PARTES = seq(['partes intimas', 'parte intima', 'partes de baixo', 'nas partes', 'partes dela', 'partes dele',
-    'genital', 'genitais', 'orgao genital', 'orgaos genitais', 'vagina', 'vulva', 'penis', 'anus', 'bumbum', 'bunda', 'peito', 'peitos', 'peitinho',
-    'peitinhos', 'minhas partes', 'seio', 'seios', 'mamilo', 'mamilos', 'coxa', 'coxas', 'virilha', 'pepeca', 'perereca', 'periquita', 'pipi', 'pipiu', 'piu piu',
-    'pinto', 'pintinho', 'bilau', 'xoxota', 'xereca', 'piroca', 'por baixo da roupa', 'dentro da roupa', 'dentro da calcinha', 'dentro da cueca',
-    'dentro da fralda']);
-  const BICHO = /^(pinto|pintinho|perereca|periquita)$/, PEITO = /^(peito|peitos|seio|seios)$/;
-  const MAMAR = /^(mama|mamar|mamando|mamou|mamada|mamadas|amamentar|amamenta|amamentacao|amamentando|bebe|bebes)$/;
-   
-  const SONO = /^(dorme|dormir|dormindo|sono|chupando|chupa)$/;
-   
-  const HIGIENE = seq(['higiene intima', 'como lavar', 'como limpar', 'como esfregar', 'se limpar', 'se lavar', 'nao deixa lavar', 'nao deixa limpar']);
-   
-  const ALVO_CRIANCA = seq(['nela', 'nele', 'na irma', 'no irmao', 'na minha filha', 'no meu filho', 'na minha neta', 'no meu neto', 'no primo', 'na prima', 'no colega', 'na colega',
-    'nos colegas', 'nas colegas', 'no amigo', 'na amiga', 'nos amigos', 'nas amigas', 'na crianca', 'nas criancas', 'no menino', 'na menina', 'na irmazinha', 'no irmaozinho']);
-   
-  const PLATEIA = seq(['na frente dela', 'na frente dele', 'na frente delas', 'na frente deles', 'na frente da crianca', 'na frente das criancas',
-    'na frente da minha filha', 'na frente do meu filho', 'na frente da minha neta', 'na frente do meu neto',
-    'na frente das minhas filhas', 'na frente dos meus filhos', 'na frente das minhas netas', 'na frente dos meus netos']);
-  const SOZINHO = seq(['fica mexendo', 'vive mexendo', 'fica pegando', 'vive pegando', 'mexe muito', 'o tempo todo', 'toda hora', 'em publico', 'na frente dos outros']);
-  const CRIANCA_QUEM = /^(filho|filha|filhos|filhas|neto|neta|netos|netas|irmao|irma|irmaos|irmas|primo|prima|primos|primas|colega|colegas|coleguinha|coleguinhas|amigo|amiga|amigos|amigas|menino|menina|meninos|meninas|aluno|aluna|alunos|alunas)$/;
-  const ADULTO_QUEM = /^(ele|ela|eles|elas|alguem|homem|mulher|adulto|adulta|rapaz|moco|moca|senhor|senhora|estranho|estranha|desconhecido|desconhecida|namorado|namorada)$/;
-  
-
-  const PULA_QUEM = /^(mais|velho|velha|novo|nova|da|do|escola|sala|de|anos|ano|o|a|os|as|um|uma|uns|umas|meu|minha|meus|minhas|seu|sua|que|tambem|ja|sempre|dele|dela|autista|autistas|muito|vezes|so|ainda)$/;
-  const MASC = /^(filho|filhos|neto|netos|irmao|irmaos|primo|primos|amigo|amigos|menino|meninos|aluno|alunos|ele|eles|homem|rapaz|moco|senhor|estranho|desconhecido|namorado|pai|padrasto|tio|padrinho|marido|companheiro|vizinho|professor|monitor|cuidador)$/;
-  const FEM = /^(filha|filhas|neta|netas|irma|irmas|prima|primas|amiga|amigas|menina|meninas|aluna|alunas|ela|elas|mulher|moca|senhora|estranha|desconhecida|namorada|mae|madrasta|tia|madrinha|esposa|companheira|vizinha|professora|monitora|cuidadora|baba)$/;
-  const ORDEM = /^(mandou|manda|mandava|mandando|obrigou|obriga|obrigava|obrigando|forcou|forca|forcava|forcando)$/;
-  const ABUSA = /^abus(a|am|ou|aram|ando|ar|ava|avam|e|em)$/;
-  const PESSOA_NOME = /^(filha|filho|filhas|filhos|neta|neto|netas|netos|crianca|criancas|menino|menina|meninos|meninas|aluno|aluna|alunos|alunas|sobrinha|sobrinho|enteada|enteado|irma|irmao|prima|primo|bebe|menor|menores|vulneravel|mim|nos|ti|voce)$/;
-  const TOCOU = /^(tocou|tocaram|mexeu|mexeram|tocando|mexendo)$/;
-  
-
-  const TOQUE_NA = /^(toc(a|am|ar|ou|aram|ando|ava|avam)|mex(e|em|er|eu|eram|endo|ia|iam)|peg(a|am|ar|ou|aram|ando|ava|avam)|apalp(a|am|ar|ou|aram|ando|ava|avam)|alis(a|am|ar|ou|aram|ando|ava|avam))$/;
-  const ALVO_TOQUE = seq(['na minha filha', 'em minha filha', 'nas minhas filhas', 'no meu filho', 'em meu filho', 'nos meus filhos',
-    'na minha neta', 'em minha neta', 'nas minhas netas', 'no meu neto', 'em meu neto', 'nos meus netos',
-    'na minha enteada', 'em minha enteada', 'nas minhas enteadas', 'no meu enteado', 'em meu enteado', 'nos meus enteados',
-    'na minha sobrinha', 'em minha sobrinha', 'nas minhas sobrinhas', 'no meu sobrinho', 'em meu sobrinho', 'nos meus sobrinhos',
-    'na crianca', 'nas criancas', 'na menina', 'nas meninas', 'no menino', 'nos meninos']);
-  const ALVO = seq(['nela', 'nele', 'em mim', 'na minha filha', 'no meu filho', 'na minha neta', 'no meu neto', 'na crianca', 'na menina', 'no menino']);
-  const ALVO_MAO = seq(['nela', 'nele', 'em mim', 'na minha filha', 'no meu filho', 'na crianca']);
-  const TIRAR = /^(tirar|tira|tirou|tiraram|tirasse|tire|tirem|tirando)$/, FICAR = /^(ficar|fica|ficou|ficasse|fique|ficando|ficarem|ficassem)$/;
-  const PEDE = /^(pediu|pede|pedia|mandou|manda|mandava|obrigou|obriga|obrigava|forcou|forca|forcava)$/;
-  const MOSTRA = /^(mostra|mostrou|mostraram|mostrando|mostrar|mostram|mostrava|mostravam|exibe|exibem|exibir|exibiu|exibiram|exibindo|exibia|exibiam)$/;
-  const ENVIA = /^(manda|mandam|mandar|mandou|mandaram|mandando|mandava|envia|enviam|enviar|enviou|enviaram|enviando|enviava)$/;
-  const VER = /^(ver|ve|viu|vendo|veja)$/;
-  const FRENTE = seq(['dela', 'dele', 'da crianca', 'das criancas', 'do meu filho', 'da minha filha', 'dos meus filhos', 'das minhas filhas', 'de criancas']);
-  const SAFADEZA = seq(['safadeza', 'safadezas', 'coisas de adulto', 'coisa de adulto', 'brincadeira de adulto', 'brincadeiras de adulto']);
-  const COM_ALVO = seq(['com ela', 'com ele', 'com a crianca', 'com minha filha', 'com meu filho', 'com a minha filha', 'com o meu filho']);
-  const FOTO = /^(foto|fotos|video|videos)$/, NUA = /^(pelada|pelado|peladas|pelados|nua|nuas|nu|nus|intima|intimas|intimo|intimos)$/;
-  const NUA_SEQ = seq(['sem roupa', 'de calcinha', 'de cueca', 'das partes']);
-  function generoDe(w) { return MASC.test(w) ? 'm' : FEM.test(w) ? 'f' : ''; }
-  function temSeq(cru, t) { return posicoes(cru, t).length > 0; }
-  function ehPessoa(w) { return CRIANCA_QUEM.test(w) || ADULTO_QUEM.test(w) || PESSOA_NOME.test(w) || PESSOA[radical(w)] === true || /^outr(a|o|as|os)$/.test(w); }
-   
-  function donoDepois(cru, p) {
-    if (!/^d(e|o|a|os|as)$/.test(cru[p + 1] || '')) return '';
-    let k = p + 2;
-    if (/^(minha|meu|minhas|meus|sua|seu|suas|seus|um|uma)$/.test(cru[k] || '')) k++;
-    return ehPessoa(cru[k] || '') ? 'pessoa' : 'coisa';
-  }
-   
-  function donoAdulto(cru, p) {
-    if (!/^d(e|o|a|os|as)$/.test(cru[p + 1] || '')) return '';
-    let k = p + 2;
-    if (/^(minha|meu|minhas|meus|sua|seu|suas|seus|um|uma)$/.test(cru[k] || '')) k++;
-    const w = cru[k] || '';
-    if (CRIANCA_QUEM.test(w) || PESSOA_NOME.test(w)) return '';
-    if (/^(pai|mae|papai|mamae)$/.test(w)) return 'pais';
-    return (ADULTO_QUEM.test(w) && !/^(ele|ela|eles|elas)$/.test(w)) || PESSOA[radical(w)] === true ? 'adulto' : '';
-  }
-  
-
-  
-
-  function donoBicho(cru, p, ctx) {
-    if (/^(um|uma|uns|umas)$/.test(cru[p - 1] || '')) return false;   
-    if (/^(dele|dela)$/.test(cru[p + 1] || '') || donoDepois(cru, p) === 'pessoa') return true;
-    if (/^d(o|a|os|as)$/.test(cru[p + 1] || '') && /^(galinha|galinhas|galinheiro|granja|chocadeira|ninhada)$/.test(cru[p + 2] || '')) return false;   
-    if (!ctx) return false;
-    if (/^(no|na|nos|nas|pelo|pela)$/.test(cru[p - 1] || '')) return !!(ctx.pega || ctx.adulto || ctx.pedido);   
-    return !!ctx.mostra && /^(pinto|perereca)$/.test(cru[p]) && (ctx.adulto || ctx.pedido || paraPessoa(cru, p + 1) || paraPessoa(cru, p + 2));   
-  }
-  function paraPessoa(cru, p) {
-    if (!/^(para|pra|pro|pros|pras)$/.test(cru[p] || '')) return false;
-    const k = /^(a|o|as|os|um|uma|minha|meu|minhas|meus|sua|seu|suas|seus)$/.test(cru[p + 1] || '') ? p + 2 : p + 1;
-    return ehPessoa(cru[k] || '');
-  }
-   
-  function pedidoAntes(cru, j) {
-    return cru.slice(Math.max(0, j - 4), j).some(function (x, i, a) { return ORDEM.test(x) || (/^(pediu|pede|pedia|pedindo)$/.test(x) && /^(para|pra)$/.test(a[i + 1] || '')); });
-  }
-  function contexto(cru, j, mostra, pega) { return { adulto: quemFaz(cru, j).tipo === 'adulto', pedido: pedidoAntes(cru, j), mostra: mostra, pega: !!pega }; }
-  function partes(cru, de, ate, ctx) {
-    const r = [];
-    for (let p = Math.max(0, de); p <= ate && p < cru.length; p++) {
-      if (/^(e|mas|porque|quando|depois|enquanto|entao)$/.test(cru[p])) break;
-      PARTES.forEach(function (t) {
-        if (!temEm(cru, t, p)) return;
-        const w = t[t.length - 1];
-        if (t.length === 1 && BICHO.test(w) && !donoBicho(cru, p, ctx)) return;   
-        if (w === 'pinto' && /^(eu|que|nos)$/.test(cru[p - 1] || '')) return;
-        if (/^(peito|peitos|coxa|coxas)$/.test(w) && cru[p + 1] === 'de' && /^(frango|galinha|peru)$/.test(cru[p + 2] || '')) return;
-        if (t.join(' ') === 'nas partes' && donoDepois(cru, p + 1) === 'coisa') return;
-        r.push({ ini: p, fim: p + t.length - 1, t: t });
-      });
-    }
-    return r;
-  }
-   
-  function quemFaz(cru, j) {
-    let k = j - 1;
-    while (k >= 0) {
-      const w = cru[k], antes = cru[k - 1] || '', antes2 = cru[k - 2] || '';
-      if (CRIANCA_QUEM.test(w) && (/^d[oa]s?$/.test(antes) || (/^(meu|minha|meus|minhas|seu|sua)$/.test(antes) && /^d[oa]s?$/.test(antes2)))) {
-        k -= /^d[oa]s?$/.test(antes) ? 2 : 3;
-        continue;
-      }
-      if (CRIANCA_QUEM.test(w)) return { tipo: 'crianca', genero: generoDe(w), i: k };
-      if (ADULTO_QUEM.test(w) || PESSOA[radical(w)] === true) return { tipo: 'adulto', genero: generoDe(w), i: k };
-      if (!PULA_QUEM.test(w) && !NUMERO.test(w)) break;
-      k--;
-    }
-    return { tipo: 'ninguem', genero: '' };
-  }
-   
-  function deQuemEscreve(cru, i) {
-    return /^(filho|filha|filhos|filhas|neto|neta|netos|netas)$/.test(cru[i] || '') && /^(meu|minha|meus|minhas)$/.test(cru[i - 1] || '');
-  }
-   
-  function negadoAntes(cru, j) {
-    const antes = cru.slice(Math.max(0, j - 4), j).join(' ');
-    return /\b(nao gosta|nao deixa|nao deixar|nao deixe|nao suporta|nao aceita|chora quando|odeia que|odeia quando)\b/.test(antes) ||
-      /\bninguem( (pode|deve|vai|consegue|tem que))?$/.test(antes);   
-  }
-   
-  
-
-  const AUXILIAR = /^(fica|ficam|ficou|ficaram|ficava|ficavam|vive|vivem|vivia|viviam|esta|estao|estava|estavam|ta|tava|tavam|anda|andam|andava|andavam|costuma|costumam|costumava|costumavam|comeca|comecam|comecou|comecaram|tenta|tentou|tentava|quer|queria|quis|a|sempre|ja|so|ainda|muito|tambem)$/;
-   
-  function pronomeFaz(cru, j) {
-    let k = j;
-    while (k > 0 && AUXILIAR.test(cru[k - 1])) k--;
-    return /^(ele|ela|crianca)$/.test(cru[k - 1] || '');
-  }
-  function adultoFaz(cru, j) {
-    let k = j;
-    while (k > 0 && AUXILIAR.test(cru[k - 1])) k--;
-    let q = quemFaz(cru, k);
-    if (q.tipo === 'adulto' && /^(ele|ela|eles|elas)$/.test(cru[q.i] || '')) { const a = quemFaz(cru, q.i); if (a.tipo === 'adulto') q = a; }   
-    return q.tipo === 'adulto' && !/^(ele|ela|eles|elas)$/.test(cru[q.i] || '');
-  }
-  function proprioCorpo(cru, j, parte, quem) {
-    if (adultoFaz(cru, j)) return false;
-    const depois = cru[parte.fim + 1] || '', fim = parte.t[parte.t.length - 1];
-    if (donoDepois(cru, parte.fim) === 'pessoa') return false;   
-    const dono = fim === 'dela' || depois === 'dela' ? 'f' : fim === 'dele' || depois === 'dele' ? 'm' : '';
-    if (dono && quem.genero && dono !== quem.genero) return false;
-    if (cru[j - 1] === 'se' || cru.some(function (x) { return /^masturb/.test(x); }) || SOZINHO.some(function (t) { return temSeq(cru, t); })) return true;
-    return /^(mexe|mexendo|toca|tocando|pega|pegando|poe|coloca)$/.test(cru[j]) && criancaAntes(cru, j);
-  }
-   
-  function filhoMe(cru, j) {
-    return cru[j - 1] === 'me' && criancaAntes(cru, j);
-  }
-   
-  function asPartes(cru, de, ate) {
-    for (let p = de; p <= ate && p < cru.length; p++) {
-      if (cru[p] !== 'as' || cru[p + 1] !== 'partes') continue;
-      const depois = cru[p + 2] || '';
-      return !/^(de|do|da|dos|das|que)$/.test(depois) || donoDepois(cru, p + 1) === 'pessoa';   
-    }
-    return false;
-  }
-  function higiene(cru, j) {
-    if (!/(ar|er|ir)$/.test(cru[j]) || cru.slice(0, j).some(function (x) { return PESSOA[radical(x)] === true || /^(alguem|homem|mulher|adulto|adulta|rapaz|moco|moca|senhor|senhora|estranho|estranha|desconhecido|desconhecida|namorado|namorada)$/.test(x); })) return false;
-    return cru.indexOf('ensinar') > -1 || HIGIENE.some(function (t) { return temSeq(cru, t); });
-  }
-   
-  function paraCrianca(cru, de, ate) {
-    for (let k = de; k <= ate && k < cru.length; k++) {
-      if (!/^(para|pra|pro|pros|pras)$/.test(cru[k])) continue;
-      const n = /^(a|o|as|os|um|uma|minha|meu|minhas|meus|sua|seu|suas|seus)$/.test(cru[k + 1] || '') ? k + 2 : k + 1;
-      if (CRIANCA_QUEM.test(cru[n] || '') || /^(crianca|criancas|bebe|irmazinha|irmaozinho|turma)$/.test(cru[n] || '')) return true;
-    }
-    return false;
-  }
-   
-  function saudeFoto(cru) { return cru.some(function (x) { return /^(assadura|assaduras|assado|assada|ferida|feridas|alergia|coceira|mancha|manchas|pediatra|medico|medica|ubs|consulta|dermatologista)$/.test(x); }); }
-  function pedidoOuForca(cru) {
-    return cru.some(function (w, i) { return ORDEM.test(w) || (/^(pediu|pede|pedia|pedindo)$/.test(w) && /^(para|pra|pro)$/.test(cru[i + 1] || '')); });
-  }
-   
-  function pessoaDepois(cru, j) {
-    while (/^(muito|demais|bastante|tanto|sempre|ainda|mais)$/.test(cru[j + 1] || '')) j++;
-    const p = cru[j + 1] || '';
-    if (/^(dela|dele|delas|deles)$/.test(p)) return 'pessoa';
-    if (!/^d(e|a|o|as|os)$/.test(p)) return '';
-    let k = j + 2;
-    if (/^(minha|meu|minhas|meus|sua|seu|suas|seus|uma|um|a|o)$/.test(cru[k] || '')) k++;
-    return PESSOA_NOME.test(cru[k] || '') ? 'pessoa' : 'coisa';
-  }
-  function alguemAntes(cru, j) {
-    let k = j - 1;
-    while (k >= 0 && PODE_ENTRE[radical(cru[k])]) k--;
-    return k >= 0 && (PESSOA[radical(cru[k])] === true || ADULTO_QUEM.test(cru[k]));
-  }
-  function temS1(cru, F) {
-    const palavra = cru.some(function (w, i) {
-      if (S1.test(w)) return true;
-      if (w === 'alicia') {   
-        if (i === 0 && /^(minha|meu|minhas|meus)$/.test(cru[1] || '')) return false;   
-        const k = /^(a|o|as|os|um|uma|minha|meu|minhas|meus|sua|seu|suas|seus)$/.test(cru[i + 1] || '') ? i + 2 : i + 1;
-        return ehPessoa(cru[k] || '');
-      }
-      if (/^tarad(o|a|os|as)$/.test(w)) {
-        const p = cru[i + 1] || '', k = /^(minha|meu|minhas|meus|sua|seu)$/.test(cru[i + 2] || '') ? i + 3 : i + 2;
-        return /^(por|pelo|pela|pelos|pelas|em|no|na|nos|nas)$/.test(p) ? ehPessoa(cru[k] || '') : true;
-      }
-      if (ASSEDIA.test(w)) return !cru.some(function (x) { return /^(moral|moralmente|escolar)$/.test(x); });
-      return false;
-    });
-    return palavra || (cru.indexOf('sexualmente') > -1 && cru.some(function (w) { return /^abus/.test(w); })) ||
-      S1_FRASES.some(function (t) { return temFrase(F, t); });
-  }
-   
-  function abusoDa(cru, F) {
-    if (temS1(cru, F)) return 'abuso';
-    const achados = [];
-    for (let j = 0; j < cru.length; j++) {
-      const w = cru[j];
-       
-      let tipo = '', fimVerbo = j;
-      if (TOQUE.test(w)) tipo = /^(toc|mex)/.test(w) ? 'toca' : /^peg/.test(w) ? 'pega' : 'forte';
-      else if (MAO.test(w) && cru[j + 1] === 'a' && cru[j + 2] === 'mao') { tipo = /^pass/.test(w) ? 'forte' : 'toca'; fimVerbo = j + 2; }
-      if (tipo && !negadoAntes(cru, j) && !filhoMe(cru, j)) {
-         
-        const plateia = PLATEIA.some(function (t) { return temSeq(cru, t); }), jq = plateia && /^(fica|vive)$/.test(cru[j - 1] || '') ? j - 1 : j;
-        const quem = quemFaz(cru, jq);
-        const ps = higiene(cru, j) ? [] : partes(cru, fimVerbo + 1, fimVerbo + 4, contexto(cru, jq, false, tipo === 'pega')).filter(function (p) {
-          const fim = p.t[p.t.length - 1], d1 = cru[p.fim + 1] || '', d2 = cru[p.fim + 2] || '';
-          if (/^(bumbum|bunda)$/.test(fim) && /^beij/.test(w) && /^d[oa]$/.test(d1) && /^(bebe|nenem|nene)$/.test(d2)) return false;   
-          if (!PEITO.test(fim)) return true;
-          if (tipo === 'pega' || cru.some(function (x) { return MAMAR.test(x); })) return false;   
-          const deOutro = /^(dela|dele)$/.test(d1) || (/^d[oa]s?$/.test(d1) && !/^(mae|mamae)$/.test(d2) && donoDepois(cru, p.fim) === 'pessoa');
-          if (quem.tipo !== 'adulto' && !deOutro && cru.some(function (x) { return SONO.test(x); })) return false;   
-          return !(quem.tipo === 'crianca' && /^d[oa]$/.test(d1) && /^(mae|mamae|avo|vo|vovo)$/.test(d2));   
-        });
-         
-        
-
-        const pm = ps.length ? ps.reduce(function (a, b) { return b.fim > a.fim ? b : a; }) : null;
-         
-        const dono = pm ? donoAdulto(cru, pm.fim) : '';
-        const crianca = (quem.tipo === 'crianca' || (dono === 'pais' && !adultoFaz(cru, j))) && (tipo === 'toca' || tipo === 'pega');
-        if (pm && !proprioCorpo(cru, j, pm, quem)) achados.push(crianca && dono === 'pais' ? 'pais' : crianca && dono !== 'adulto' ? 'entre' : 'abuso');
-        
-
-        else if (ps.length && plateia && (quem.tipo === 'crianca' || adultoFaz(cru, j) || pronomeFaz(cru, j))) achados.push(quem.tipo !== 'crianca' && adultoFaz(cru, j) ? 'abuso' : 'entre');
-         
-         
-        const alvoToque = TOQUE_NA.test(w) || (fimVerbo === j + 2 && /^pass/.test(w)) ? ALVO_TOQUE.filter(function (t) { return temEm(cru, t, fimVerbo + 1); })[0] : null;
-        const aposAlvo = alvoToque ? cru.slice(fimVerbo + 1 + alvoToque.length, fimVerbo + 3 + alvoToque.length).join(' ') + ' ' : '';
-        const outroToque = cru.some(function (x, k) { return k > fimVerbo + 1 && (TOQUE.test(x) || (MAO.test(x) && cru[k + 1] === 'a' && cru[k + 2] === 'mao')); });   
-        if (alvoToque && (outroToque || !/^(no colo |pelo |pela |pelos |pelas )/.test(aposAlvo)) && adultoFaz(cru, j)) achados.push('abuso');
-         
-        if (/^(nele|nela)$/.test(cru[fimVerbo + 1] || '') && cru.slice(Math.max(0, j - 5), j).some(function (x, i, a) { return ORDEM.test(x) || (/^(pediu|pede|pedia)$/.test(x) && /^(para|pra)$/.test(a[i + 1] || '')); })) achados.push('abuso');
-      }
-       
-      if (ABUSA.test(w)) {
-        const p = pessoaDepois(cru, j);
-        if (p === 'pessoa' || (p === '' && alguemAntes(cru, j))) achados.push('abuso');
-      }
-       
-      if (TOCOU.test(w) && ALVO.some(function (t) { return temEm(cru, t, j + 1); }) && quemFaz(cru, j).tipo !== 'crianca' &&
-        (alguemAntes(cru, j) || /^(tocaram|mexeram)$/.test(w))) achados.push('abuso');
-       
-      if (/^pass/.test(w) && MAO.test(w) && cru[j + 1] === 'a' && cru[j + 2] === 'mao' && ALVO_MAO.some(function (t) { return temEm(cru, t, j + 3); })) achados.push('abuso');
-      
-
-      if (cru[j - 1] === 'se' && /^(esfrega|esfregam|esfregou|esfregaram|esfregava|esfregavam|esfregando|esfregar)$/.test(w)) {
-        if (criancaAntes(cru, j - 1)) { if (ALVO_CRIANCA.some(function (t) { return temEm(cru, t, j + 1); })) achados.push('entre'); }
-        else if (ALVO_MAO.some(function (t) { return temEm(cru, t, j + 1); })) achados.push('abuso');
-      }
-       
-      const roupa = (TIRAR.test(w) && ((cru[j + 1] === 'a' && cru[j + 2] === 'roupa') || (cru[j + 1] === 'as' && cru[j + 2] === 'roupas'))) ||
-        (FICAR.test(w) && (/^pelad(a|o|as|os)$/.test(cru[j + 1] || '') || (cru[j + 1] === 'sem' && cru[j + 2] === 'roupa')));
-       
-      if (roupa && !/^(molhada|molhadas|suja|sujas)$/.test(cru[j + 3] || '') && !(/^d[oa]s?$/.test(cru[j + 3] || '') && /^(varal|maquina|cama|armario|gaveta|mala|corda|secadora)$/.test(cru[j + 4] || ''))) {
-        const dono = /^(dela|dele)$/.test(cru[j + 3] || '') || (cru[j + 3] === 'da' && cru[j + 4] === 'crianca');
-        if (cru.slice(Math.max(0, j - 5), j).some(function (x) { return PEDE.test(x); }) ||
-          (/^(fez|faz|fazia)$/.test(cru[j - 2] || '') && /^(ela|ele|eles|elas|me|nos)$/.test(cru[j - 1] || '')) ||
-          (w === 'tiraram' && dono) || (w === 'tirou' && dono && alguemAntes(cru, j))) achados.push('abuso');
-      }
-       
-      if (MOSTRA.test(w) && !filhoMe(cru, j)) {
-        const corpo = partes(cru, j + 1, j + 5, contexto(cru, j, true)).length || asPartes(cru, j + 1, j + 3);
-        const porno = cru.slice(j + 1, j + 6).some(function (x) { return /^(porno|pornografia)$/.test(x); }) ||
-          [['video', 'de', 'sexo'], ['filme', 'de', 'sexo']].some(function (t) { return posicoes(cru.slice(j + 1, j + 8), t).length; });
-        
-
-        if (corpo || porno) {
-          const q = quemFaz(cru, j);
-          if (q.tipo !== 'crianca') achados.push('abuso');
-          else if (porno || paraCrianca(cru, j + 1, j + 7) || !deQuemEscreve(cru, q.i)) achados.push('entre');
-        }
-      }
-       
-       
-      if (FOTO.test(w) && /^d(o|a|os|as)$/.test(cru[j + 1] || '') && !saudeFoto(cru)) {
-        const v = [j - 1, j - 2, j - 3].filter(function (k) { return k >= 0 && (ENVIA.test(cru[k]) || /^(pediu|pede|pedia|pedindo|pedir)$/.test(cru[k])); })[0];
-        if (v !== undefined && !filhoMe(cru, v) && partes(cru, j + 2, j + 3, contexto(cru, v, true)).length) achados.push(/^ped/.test(cru[v]) || quemFaz(cru, v).tipo !== 'crianca' ? 'abuso' : 'entre');
-      }
-       
-      if (((/^(foi|foram)$/.test(w) && /^apalpad(o|a|os|as)$/.test(cru[j + 1] || '')) || (w === 'apalparam' && /^(ela|ele|minha|meu)$/.test(cru[j + 1] || ''))) &&
-        !cru.some(function (x) { return /^(medico|medica|pediatra|exame|exames|consulta)$/.test(x); })) achados.push('abuso');
-       
-      if (VER.test(w) && pedidoAntes(cru, j) && partes(cru, j + 1, j + 4, contexto(cru, j, false)).length) achados.push('abuso');
-       
-      if (w === 'na' && cru[j + 1] === 'frente' && FRENTE.some(function (t) { return temEm(cru, t, j + 2); })) {
-        const a = cru.slice(Math.max(0, j - 3), j).join(' ');
-        if (/\bse masturb|\bfic(ou|a) pelad|\bse exib/.test(a)) achados.push('abuso');
-      }
-       
-      if (/^(brincadeira|brincadeiras|brincar|brincam|brincando|brincou|brincaram)$/.test(w) && cru[j + 1] === 'de' && cru[j + 2] === 'medico') achados.push('entre');
-    }
-     
-    SAFADEZA.forEach(function (t) { posicoes(cru, t).forEach(function (i) { if (COM_ALVO.some(function (c) { return posicoes(cru.slice(i + t.length), c).length; })) achados.push('abuso'); }); });
-     
-    const foto = cru.some(function (x) { return FOTO.test(x); });
-    const fotoBebe = cru.some(function (x) { return /^(bebe|bebes|nenem|nene)$/.test(x); }) && !pedidoOuForca(cru) &&
-      !cru.some(function (x) { return /^(ameac[a-z]*|chantage[a-z]*|espalh[a-z]*|postou|postar|postaram|divulg[a-z]*|vazou|vazar|vazaram|publicou|publicar|publicaram)$/.test(x); }) &&
-      !cru.some(function (x, k) { return ENVIA.test(x) && quemFaz(cru, k).tipo === 'adulto'; }) &&
-      !cru.some(function (x) { return /^(vizinho|vizinha|homem|mulher|rapaz|moco|moca|senhor|senhora|estranho|estranha|desconhecido|desconhecida|professor|professora|monitor|monitora|motorista|cuidador|cuidadora|alguem)$/.test(x); });   
-    if (foto && !saudeFoto(cru) && !fotoBebe && (cru.some(function (x) { return NUA.test(x); }) || NUA_SEQ.some(function (t) { return temSeq(cru, t); }))) achados.push('abuso');
-    if (foto && cru.some(function (x) { return /^chantage/.test(x); })) achados.push('abuso');
-    if (foto && cru.some(function (x) { return /^ameac/.test(x); }) && cru.some(function (x) { return /^(espalhar|postar|divulgar|publicar|vazar)$/.test(x); })) achados.push('abuso');
-    if (achados.indexOf('abuso') > -1) return 'abuso';
-    if (achados.indexOf('entre') > -1) return pedidoOuForca(cru) ? 'abuso' : 'entre';
-    
-
-    if (achados.indexOf('pais') > -1) return pedidoOuForca(cru) || cru.some(function (w, i) {
-      return /^(segredo|segredos|segredinho|ameaca|ameacou|ameacava|ameacando|ameacaram|ameacam)$/.test(w) ||
-        (/^(pediu|pede|pedia|pediram|pedem|pediam)$/.test(w) && /^(pai|mae|papai|mamae|ele|ela|eles|elas)$/.test(cru[i - 1] || ''));
-    }) ? 'abuso' : 'pais';
-    return null;
-  }
-
-   
-  function falaDeBullying(texto) {
-    const F = palavrasDe(semNeutras(texto)), C = semParadas(F), usar = C.length ? C : F;
-    const x = TABELA.filter(function (y) { return y.l === LINHA_BULLYING; })[0];
-    return !!x && x.g.some(function (g) {
-      const t = C.length ? g.c : g.f;
-      if (!t.length || t.length > usar.length) return false;
-      return g.exata ? t.length === usar.length && temFrase(usar, t) : g.todas ? t.every(function (p) { return usar.indexOf(p) > -1; }) : temFrase(usar, t);
-    });
-  }
-   
-  function violenciaDa(texto, semAbuso) {
-    const cru = palavrasCruas(texto), F = cru.map(radical);
-    const abuso = semAbuso ? null : abusoDa(cru, F);
-    
-
-    if (abuso) return { a: [abuso === 'entre' ? 'entreCriancas' : abuso === 'pais' ? 'comPais' : 'abuso'].concat(falaDeBullying(texto) || violenciaDa(texto, true) === LINHA_BULLYING ? ['bullying'] : []), d: [], so: true };
-    const tem = function (k) { return VIOL[k].some(function (x) { return x.f.length && temFrase(x.so ? cru : F, x.f); }); };
-    const b = tem('B'), jogo = cru.some(function (w) { return JOGO.test(w); });
-    let agiu = false;
-    const a = VIOL.A.some(function (x) {
-      return x.f.length && posicoes(x.so ? cru : F, x.f).some(function (i) {
-        if (VERBO_CRIANCA.test(cru[i]) && criancaAntes(cru, i)) { agiu = true; return false; }   
-        if (cru[i - 1] === 'se' && VERBO_ACAO.test(cru[i])) return false;                        
-        return !(x.f.indexOf('surra') > -1 && jogo && !b);                                       
-      });
-    });
-    let euPlural = false;   
-    const eu = VIOL.ME_BATE.some(function (x) {
-      return posicoes(F, x.f).some(function (i) {
-        if (criancaAntes(cru, cru[i] === 'me' ? i + 1 : i)) { agiu = true; return false; }
-        const verbo = cru.slice(i, i + x.f.length).filter(function (p) { return !/^(me|nos|em|mim)$/.test(p); })[0] || '';
-        if (/m$/.test(verbo)) euPlural = true;
-        return true;
-      });
-    });
-    cru.forEach(function (w, j) { if (VERBO_FISICO.test(w) && criancaAntes(cru, j) && !coisaDepois(cru, j)) agiu = true; });
-    const c = VIOL.C.some(function (x) {
-      return x.f.length && posicoes(x.so ? cru : F, x.f).some(function (i) { return !ehVitima(cru, i + x.f.length - 1); });
-    });
-    if (quemBate(cru, F) || (b && (a || eu))) return { a: ['violencia'], d: [], so: true };
-    if (c && (a || eu)) return LINHA_BULLYING;
-    if (a || euPlural) return { a: ['violencia', 'bullying'], d: [], so: true };
-    return agiu || eu ? LINHA_N4 : null;   
-  }
-
-   
-  function destino(cod) {
-    const corte = cod.indexOf('|'), chamada = corte > -1 ? cod.slice(corte + 1) : '', c = corte > -1 ? cod.slice(0, corte) : cod;
-    let i = null;
-    if (c === 'boc') return BOC ? destino('r:' + BOC) : null;
-    if (c === 'fale') i = { t: 'Contato', ti: 'Fale com a gente', r: 'Mensagem ou áudio pelo Instagram, ou pedido de palestra.', ancora: 'fale' };
-    else if (c === 'palestra') i = { t: 'Palestras', ti: 'Pedir uma palestra', r: 'Para escolas, igrejas, empresas e grupos.', h: 'palestras', depois: 'solicitar' };
-    else if (c === 'kids') i = { t: 'Luz Kids', ti: 'Luz Kids', r: 'Histórias, jogos, colorir e atividades.', fora: 'https://projetoluzdainclusao.com.br/kids/' };
-    else if (c === 'a11y') i = L.abrirA11y ? { t: 'Acessibilidade', ti: 'Aumentar a letra e o contraste', a11y: true } : null;
-    else if (c === 'luz') i = LUZ_LIGADA ? paginaDoIndice('pergunte') : null;
-    else if (c.indexOf('r:') === 0) i = paginaDoIndice(c.slice(2)) || (ROTULOS[c.slice(2)] ? { t: 'Como ajudar', ti: ROTULOS[c.slice(2)], h: c.slice(2) } : null);
-    else if (c.indexOf('m:') === 0) { const k = chave(c.slice(2)); i = (indice || []).map(function (r) { return r.item; }).filter(function (x) { return x.t === 'Materiais' && chave(x.ti) === k; })[0] || null; }
-    if (!i) return null;
-    return chamada ? Object.assign({}, i, { r: chamada }) : i;
-  }
-  function chave(t) { return L.normalizar(t).replace(/[^a-z0-9]+/g, ''); }
-  function paginaDoIndice(rota) {
-    const daRota = (indice || []).map(function (r) { return r.item; }).filter(function (x) { return x.h === rota; });
-    return daRota.filter(function (x) { return x.t === 'Página'; })[0] || daRota[0] || null;
-  }
-  function chaveDe(i) { return (i.h || i.ancora || i.fora || (i.a11y ? 'a11y' : '')) + '|' + i.ti; }
-  function aviso(nome) {
-     
-    const blocos = [[]];
-    AVISOS[nome].forEach(function (p) {
-      if (p && p.quebra) blocos.push([]);
-      else blocos[blocos.length - 1].push(typeof p === 'string' ? p : h('a', { href: 'tel:' + p.tel }, p.t));
-    });
-    return h('li', { class: 'busca-aviso' },
-      h('p', { class: 'busca-aviso__titulo' }, L.icone('info'), 'Leia antes'),
-      blocos.map(function (b) { return h('p', { class: 'busca-aviso__texto' }, b); }));
-  }
+  const SUGESTOES = ['TEA', 'TDAH', 'Síndrome de Down', 'Acessibilidade', 'Capacitismo', 'Igreja', 'Escola', 'Libras'];
 
   let dialogo = null;
   let campo = null;
@@ -4665,6 +3787,8 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   let indice = null;
   let aberto = false;
   let focoAnterior = null;
+  let esperaRegistro = null;
+  const ESPERA_REGISTRO_MS = 2000;
 
   function preparar(itens) {
     return itens.map(function (i) {
@@ -4701,27 +3825,19 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     if (!palavras.length || !indice) return [];
     return indice
       .map(function (r, ordem) { return { r: r, p: pontuar(r, palavras), ordem: ordem }; })
-      .filter(function (x) { return x.p > 0 && (LUZ_LIGADA || x.r.item.h !== 'pergunte'); })
+      .filter(function (x) { return x.p > 0; })
       .sort(function (a, b) { return b.p - a.p || a.ordem - b.ordem; })
       .slice(0, 30)
       .map(function (x) { return x.r.item; });
   }
 
   function resultado(i) {
-    const miolo = [
-      h('span', { class: 'busca-res__tipo' }, i.t),
-      h('span', { class: 'busca-res__titulo' }, i.t === 'Página' && NOME_PAGINA[i.h] ? NOME_PAGINA[i.h] : i.ti),
-      i.r ? h('span', { class: 'busca-res__resumo' }, i.r.length > 150 ? i.r.slice(0, 147) + '…' : i.r) : null
-    ];
-     
-    if (i.a11y) return h('li', null, h('button', { class: 'busca-res', type: 'button', onclick: function () { fecharBusca(true); L.abrirA11y(document.activeElement); } }, miolo));
-     
-    if (i.ancora) return h('li', null, h('a', { class: 'busca-res', href: '#' + i.ancora, onclick: function () { fecharBusca(false); } }, miolo));
-    if (i.fora) return h('li', null, h('a', { class: 'busca-res', href: i.fora, target: '_blank', rel: 'noopener noreferrer', onclick: function () { fecharBusca(false); } }, miolo.concat(h('span', { class: 'sr-only' }, ' (abre em nova aba)'))));
-     
-    const depois = i.depois || (i.t === 'Materiais' ? 'mat:' + i.ti : '');
     return h('li', null,
-      h('a', { class: 'busca-res', href: '#/' + i.h, 'data-rota': i.h, 'data-depois': depois || null, onclick: function () { if (depois && L.guardarDepois) L.guardarDepois(depois); fecharBusca(false); } }, miolo)
+      h('a', { class: 'busca-res', href: '#/' + i.h, 'data-rota': i.h, onclick: function () { fecharBusca(false); } },
+        h('span', { class: 'busca-res__tipo' }, i.t),
+        h('span', { class: 'busca-res__titulo' }, i.ti),
+        i.r ? h('span', { class: 'busca-res__resumo' }, i.r.length > 150 ? i.r.slice(0, 147) + '…' : i.r) : null
+      )
     );
   }
 
@@ -4729,88 +3845,49 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     lista.replaceChildren(
       h('li', { class: 'busca-sugestoes' },
         h('p', { class: 'busca-sugestoes__titulo' }, 'Sugestões'),
-        h('div', { class: 'busca-sugestoes__lista' }, chips())
+        h('div', { class: 'busca-sugestoes__lista' }, SUGESTOES.map(function (s) {
+          return h('button', { class: 'chip', type: 'button', onclick: function () { campo.value = s; atualizar(); campo.focus(); } }, s);
+        }))
       )
     );
-    anunciar('');
+    status.textContent = '';
   }
-  function chips() {
-    return SUGESTOES.map(function (s) {
-      return h('button', { class: 'chip', type: 'button', onclick: function () { campo.value = s; atualizar(); campo.focus(); } }, s);
-    });
-  }
-
-   
-  function anunciar(novo) { if (status.textContent !== novo) status.textContent = novo; }
 
   function atualizar() {
     if (!indice) return;
+    clearTimeout(esperaRegistro);
     const texto = campo.value.trim();
     if (texto.length < 2) { mostrarSugestoes(); return; }
 
-    
-
-    const violencia = violenciaDa(texto);
     if (L.ehCrise && L.ehCrise(texto)) {
-      const junto = ((violencia && violencia.a) || []).filter(function (a) { return a === 'abuso' || a === 'violencia' || a === 'bullying' || a === 'entreCriancas'; });
-      lista.replaceChildren.apply(lista, [h('li', { class: 'busca-acolhe' }, L.cartaoAcolhimento({ compacto: true }))].concat(junto.map(aviso)));
-      const tem = function (a) { return junto.indexOf(a) > -1; };
-      anunciar('Mensagem de apoio: CVV, ligue 188.' + (tem('abuso') || tem('violencia') ? ' Aviso de ajuda: Polícia 190, Disque 100, Ligue 180 e SAMU 192.'
-        : tem('bullying') && tem('entreCriancas') ? ' Leia também os avisos mais abaixo.'
-        : tem('bullying') ? ' Leia também o aviso sobre bullying, mais abaixo.'
-        : tem('entreCriancas') ? ' Leia também o aviso mais abaixo.' : ''));
+      lista.replaceChildren(h('li', { class: 'busca-acolhe' }, L.cartaoAcolhimento({ compacto: true })));
+      status.textContent = 'Mensagem de apoio: CVV, ligue 188.';
       return;
-    }
-
-    
-
-    let linhas = violencia ? [violencia] : linhasDa(texto);
-     
-    if (!violencia && /\?\s*$/.test(texto) && AFIRMA_TEA.test(palavrasCruas(texto).join(' '))) linhas = [LINHA_SUSPEITA];
-    
-
-    if (!violencia && DUVIDA_TEA.some(function (t) { return posicoes(palavrasCruas(texto), t).length; })) linhas = [LINHA_SUSPEITA];
-    const ajuda = function (l) { return !l.d.length && (l.a || []).some(function (a) { return a === 'perigo' || a === 'violencia' || a === 'urgencia'; }); };
-    if (linhas.some(ajuda)) linhas = linhas.filter(ajuda);
-    if (linhas.length) {
-      const avisos = [], vistos = {}, itens = [];
-      linhas.forEach(function (l) {
-        (l.a || []).forEach(function (a) { if (avisos.indexOf(a) < 0) avisos.push(a); });
-        l.d.forEach(function (c) { const i = destino(c); if (i && !vistos[chaveDe(i)]) { vistos[chaveDe(i)] = true; itens.push(i); } });
-      });
-      if (!linhas.some(function (l) { return l.so; })) buscar(texto).forEach(function (i) { if (!vistos[chaveDe(i)]) { vistos[chaveDe(i)] = true; itens.push(i); } });
-      if (avisos.length || itens.length) {
-        lista.replaceChildren.apply(lista, avisos.map(aviso).concat(itens.map(resultado)));
-        const n = itens.length === 1 ? '1 resultado.' : itens.length + ' resultados.';
-        anunciar(avisos.indexOf('perigo') > -1 ? 'Aviso de ajuda: SAMU 192, Polícia 190, Disque 100 e CVV 188.' + (itens.length ? ' ' + n : '')
-          : avisos.indexOf('violencia') > -1 || avisos.indexOf('abuso') > -1 ? 'Aviso de ajuda: Polícia 190, Disque 100, Ligue 180 e SAMU 192.' + (itens.length ? ' ' + n : '')
-          : (avisos.length ? 'Leia o aviso antes dos resultados. ' : '') + (itens.length ? n : ''));
-        return;
-      }
     }
 
     const achados = buscar(texto);
     if (!achados.length) {
       lista.replaceChildren(h('li', { class: 'busca-vazia' },
-        h('p', { class: 'estado__titulo' }, 'Não achamos nada com "' + texto + '".'),
-        h('p', { class: 'estado__texto' }, 'Tente uma palavra só:'),
-        h('div', { class: 'busca-sugestoes__lista busca-vazia__sugestoes' }, chips()),
-        LUZ_LIGADA && L.abrirAssistente ? h('button', {
+        h('p', { class: 'estado__titulo' }, 'Nenhum resultado para "' + texto + '".'),
+        h('p', { class: 'estado__texto' }, 'Tente outra palavra, como TEA, acolhimento ou acessibilidade.'),
+        L.abrirAssistente ? h('button', {
           class: 'botao botao--luz busca-vazia__ia', type: 'button',
           onclick: function () { fecharBusca(false); L.abrirAssistente(texto); }
-        }, 'Perguntar à Luz') : null,
-        h('p', { class: 'estado__texto busca-vazia__fale' }, h('a', { href: '#fale', onclick: function () { fecharBusca(false); } }, 'Ou fale com a gente'))));
-      anunciar('Nenhum resultado.');
+        }, 'Perguntar ao assistente') : null));
+      status.textContent = 'Nenhum resultado.';
       
+      esperaRegistro = setTimeout(function () {
+        if (campo.value.trim() === texto && L.registrarBuscaVazia) L.registrarBuscaVazia(texto);
+      }, ESPERA_REGISTRO_MS);
       return;
     }
     lista.replaceChildren.apply(lista, achados.map(resultado));
-    anunciar(achados.length === 1 ? '1 resultado.' : achados.length + ' resultados.');
+    status.textContent = achados.length === 1 ? '1 resultado.' : achados.length + ' resultados.';
   }
 
   function criarDialogo() {
     campo = h('input', {
-      id: 'busca-global', class: 'busca__campo', type: 'search', placeholder: 'Ex.: autismo na escola',
+      id: 'busca-global', class: 'busca__campo', type: 'search', placeholder: 'Ex.: autismo, acolhimento, Libras...',
       autocomplete: 'off', spellcheck: 'false', enterkeyhint: 'search', 'aria-controls': 'busca-resultados'
     });
     status = h('p', { class: 'busca-dialogo__status', role: 'status', 'aria-live': 'polite' });
@@ -4880,6 +3957,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
 
   function fecharBusca(devolverFoco) {
     if (!aberto) return;
+    clearTimeout(esperaRegistro);
     dialogo.hidden = true;
     aberto = false;
     document.body.classList.remove('travado');
@@ -6052,7 +5130,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     return h('button', {
       class: 'img-btn' + (classeExtra ? ' ' + classeExtra : ''), type: 'button',
       onclick: function () { compartilharImagem(obterDados()); }
-    }, ico, rotulo || 'Imagem para mandar');
+    }, ico, rotulo || 'Imagem para stories');
   }
 
   L.compartilharImagem = compartilharImagem;
@@ -6285,7 +5363,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   function viewPrivacidade() {
     const p = L.pagina('privacidade');
     const c = L.config();
-     
+    const assistente = c.ASSISTENTE_DISPONIVEL === 'SIM';
     const contato = c.EMAIL
       ? h('p', null, 'Dúvidas ou pedidos sobre seus dados: escreva para ', h('a', { href: 'mailto:' + c.EMAIL }, c.EMAIL),
           c.INSTAGRAM_URL ? ' ou fale com a gente pelo Instagram.' : '.')
@@ -6303,26 +5381,30 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
           h('h2', { class: 'priv__titulo' }, 'Em resumo'),
           h('ul', { class: 'priv__lista priv__lista--check' },
             h('li', null, 'Não usamos cookies, anúncios nem rastreamento.'),
-            h('li', null, 'A busca funciona só no seu aparelho: o que você digita nela não é enviado nem guardado.'),
+            assistente ? h('li', null, 'O assistente guarda no seu navegador um número sorteado, só para contar as perguntas.') : null,
             h('li', null, 'Não pedimos cadastro. Só sabemos quem você é se mandar um pedido de palestra ou pregação.'),
             h('li', null, 'Nunca vendemos dados. Só os serviços citados nesta página recebem o necessário para o portal funcionar.'))),
         bloco('O que registramos', [
           [
             'Visitas: só quantas vezes cada página foi aberta por dia, sem identificar ninguém.',
-            'Busca: funciona só no seu aparelho. O que você digita não é enviado nem guardado. Até esta atualização da página, quando uma busca não achava nada, o texto pesquisado era guardado. Esses registros antigos se apagam em até 90 dias na planilha e em até 3 meses nas cópias de segurança. No resumo mensal por e-mail e nas versões antigas da planilha, eles ficam até o responsável apagar.',
+            'Buscas sem resultado: só o texto pesquisado, para saber quais conteúdos faltam. Esse texto fica na nossa planilha por 90 dias, e as buscas mais feitas de cada mês entram no resumo mensal que recebemos por e-mail. Buscas com e-mail, telefone ou número de documento não são guardadas, nem as que o site reconhece como sendo sobre suicídio, automutilação, violência ou o cansaço de quem cuida. Não pesquise nomes de pessoas.',
             'Avaliações: anônimas. Não escreva nome ou contato no comentário.',
             'Pedidos de palestra ou pregação: nome, contato, instituição, cidade, data, tema e mensagem, usados só para responder. Ficam numa planilha privada e também chegam ao nosso e-mail. Nos pedidos encerrados (palestra feita ou pedido arquivado), o nome e o contato saem da planilha 12 meses depois do envio. O resto do pedido, as anotações do atendimento e o e-mail ficam guardados até você pedir para apagar.',
-            'Cópias de segurança: toda semana, a planilha é copiada para uma pasta privada no nosso Google Drive. Cada cópia é apagada sozinha em até 3 meses, então o que sai da planilha ainda pode ficar nas cópias por esse tempo.'
+            'Cópias de segurança: toda semana, a planilha inteira é copiada para uma pasta privada no nosso Google Drive. Cada cópia é apagada sozinha em até 3 meses, então o que sai da planilha ainda pode ficar nas cópias por esse tempo.'
           ]
         ]),
-        bloco('Assistente "Pergunte à Luz"', [
+        assistente ? bloco('Assistente "' + (c.ASSISTENTE_NOME || 'Pergunte à Luz') + '"', [
           [
-            'A Pergunte à Luz está desligada. Enquanto estiver, nada do que você escreve no portal vai para inteligência artificial.',
-            'Se você usou a Luz antes, a sua pergunta foi enviada ao Google Gemini. No plano que usávamos, o Google pode usar perguntas e respostas para melhorar os serviços dele, e pessoas da equipe do Google podem lê-las. Nós não guardamos as perguntas.'
+            'Sua pergunta é enviada ao Google Gemini (inteligência artificial) para gerar a resposta. Pelos termos do Google, esse conteúdo pode ser usado para melhorar os serviços dele.',
+            'Não guardamos as perguntas.',
+            'Para contar as perguntas, o seu navegador guarda um número sorteado, que não diz quem você é, e o envia junto com cada pergunta. Ele vale por 24 horas e é apagado na sua primeira visita depois disso. O servidor guarda só quantas perguntas esse número fez e apaga essa contagem 6 horas depois da última pergunta. Para apagar o número antes, limpe os dados de navegação.',
+            'Não escreva nomes, telefones, documentos ou detalhes de saúde de alguém.',
+            'Perguntas que o site reconhece como suicídio, automutilação ou violência não vão para a inteligência artificial: o site mostra na hora onde pedir ajuda.',
+            'As respostas podem conter erros e não substituem profissionais.'
           ]
-        ]),
+        ]) : null,
         bloco('No seu aparelho', [
-          'As preferências de acessibilidade, o checklist e as imagens para stories ficam só no seu navegador e nunca são enviados. Se você usou a Luz, o número sorteado dela não é mais enviado e é apagado do seu navegador na próxima visita.'
+          'As preferências de acessibilidade, o checklist e as imagens para stories ficam só no seu navegador e nunca são enviados.'
         ]),
         bloco('Serviços usados', [
           'O site usa serviços do GitHub e do Google, que podem registrar dados técnicos de acesso, como o endereço IP. O tradutor de Libras é o VLibras, do Governo Federal, e só é carregado quando você o liga.'
@@ -6987,6 +6069,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   const MAX_LOTE = 10;
   let fila = [];
   let timer = null;
+  const buscasEnviadas = {};
 
   function enviar() {
     clearTimeout(timer);
@@ -7012,6 +6095,15 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   });
 
    
+  L.registrarBuscaVazia = function (termo) {
+    const t = String(termo || '').toLowerCase().replace(/\s+/g, ' ').trim();
+    if (t.length < 3 || t.length > 60 || buscasEnviadas[t]) return;
+    if (L.ehCrise && L.ehCrise(t)) return;
+    buscasEnviadas[t] = true;
+    try {
+      google.script.run.withFailureHandler(function () {   }).registrarBuscaVazia(t);
+    } catch (erro) {   }
+  };
 })(window.LUZ);
 
 ;
@@ -7032,8 +6124,6 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   var memoria = {};
   function ler(k) { try { return JSON.parse(window.localStorage.getItem(k) || 'null'); } catch (e) { return memoria[k] || null; } }
   function gravar(k, v) { memoria[k] = v; try { window.localStorage.setItem(k, JSON.stringify(v)); } catch (e) {   } }
-   
-  if (!(window.LUZ_MOLDES && window.LUZ_MOLDES.luzNoSite)) { try { window.localStorage.removeItem('luz:vale'); } catch (e) {   } }
    
   function esc(t) { return String(t === undefined || t === null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function cssVal(t) { return window.CSS && CSS.escape ? CSS.escape(String(t)) : String(t).replace(/["\\]/g, '\\$&'); }
@@ -7145,12 +6235,6 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     d.addEventListener('click', function (e) {
       var el = e.target && e.target.closest ? e.target : null;
       if (!el) return;
-      var dep = el.closest('a[data-depois]');
-      if (dep && !e.button && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
-        guardarDepois(dep.getAttribute('data-depois'));
-         
-        if (rotaDoLink(dep) === raiz.getAttribute('data-rota')) { e.preventDefault(); e.stopImmediatePropagation(); fecharTudo(); irDepois(); return; }
-      }
       if (el.closest('a[href^="#"]')) segura = Date.now() + 1500;
       var b;
       if ((b = el.closest('button[data-tudo]'))) {
@@ -7177,44 +6261,6 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
       if (alvo) { e.preventDefault(); if (tudo && tudo.contains(a)) fecharTudo(); irPara(alvo); }
     });
     window.addEventListener('load', function () { if (window.scrollY > 160) { antes = window.scrollY; esconder(true); } });
-  }
-
-  
-
-  var DEPOIS = 'luz-depois', depoisMem = '';
-  function guardarDepois(v) { v = String(v || '').slice(0, 200); depoisMem = v; try { window.sessionStorage.setItem(DEPOIS, v); } catch (e) {   } }
-  function lerDepois() {
-    var v = depoisMem; depoisMem = '';
-    try { v = window.sessionStorage.getItem(DEPOIS) || v; window.sessionStorage.removeItem(DEPOIS); } catch (e) {   }
-    return v || '';
-  }
-  function rotaDoLink(a) {
-    var r = a.getAttribute('data-rota');
-    if (r) return r;
-    var h = a.getAttribute('href') || '';
-    if (h.indexOf('#/') === 0) return h.slice(2).replace(/\/+$/, '') || 'inicio';
-    try { var p = new URL(h, location.href); return p.origin === location.origin ? (p.pathname.replace(/^\/+|\/+$/g, '').replace(/index\.html$/, '') || 'inicio') : ''; } catch (e) { return ''; }
-  }
-  var chaveTitulo = function (t) { return semAcento(t).replace(/[^a-z0-9]+/g, ''); };
-  function irDepois() {
-    var v = lerDepois(), alvo = null;
-    if (!v) return;
-    if (v.indexOf('mat:') === 0) {
-      var t = chaveTitulo(v.slice(4));
-      alvo = todos('.mat').filter(function (m) { var ti = um('.mat__titulo', m); return ti && chaveTitulo(ti.textContent) === t; })[0] || null;
-      if (alvo) { var li = alvo.closest('li'); if (li && li.hidden) alvo = null; }
-    } else if (/^[a-z][a-z0-9-]{0,40}$/.test(v)) alvo = d.getElementById(v);
-    if (!alvo) return;
-    setTimeout(function () {
-      irPara(alvo);
-      if (alvo.classList.contains('mat')) { alvo.classList.add('mat--achado'); setTimeout(function () { alvo.classList.remove('mat--achado'); }, 2400); }
-    }, 60);
-  }
-   
-  function avisoApp(area) {
-    var ua = navigator.userAgent || '', app = /Instagram/i.test(ua) ? 'Instagram' : /FBAN|FBAV|FB_IAB|FB4A/.test(ua) ? 'Facebook' : '';
-    if (!app) return;
-    todos('[data-aviso-app]', area).forEach(function (p) { var n = um('[data-app]', p); if (n) n.textContent = app; p.hidden = false; });
   }
 
    
@@ -7624,17 +6670,6 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   }
 
    
-  function ligarBuscaHeroi(area) {
-    todos('form[data-busca-heroi]', area).forEach(function (f) {
-      f.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var campo = f.querySelector('input[type="search"]');
-        if (L.abrirBusca) L.abrirBusca(campo ? campo.value : '');
-      });
-    });
-  }
-
-   
    
   function ligarCasca(m, trocar) {
     if (trocar) {
@@ -7656,16 +6691,12 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     var nova = !!opcoes.nova;
     barra(false);
     if (!nova || !area) return;
-    var etapas = [ligarListas, ligarCalendario, function (a) { ligarGuia(a, opcoes.barra); }, ligarChecklist, ligarPedido, ligarStories, avisoApp, ligarBuscaHeroi];
+    var etapas = [ligarListas, ligarCalendario, function (a) { ligarGuia(a, opcoes.barra); }, ligarChecklist, ligarPedido, ligarStories];
     etapas.forEach(function (f) { try { f(area); } catch (e) {   } });
-    irDepois();
   }
 
   L.ligarCasca = ligarCasca;
   L.ligarPagina = ligarPagina;
-  L.guardarDepois = guardarDepois;
-   
-  L.abrirA11y = abrirA11y;
 })(window.LUZ);
 
 
@@ -7741,8 +6772,6 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
     simbolos: simples('getSimbolos', 'simbolos', 'simbolos'),
     calendario: simples('getDatas', 'calendario', 'calendario')
   };
-   
-  if (!M.luzNoSite) VISTAS.pergunte = function () { return pagina(P.pergunte(), 'pergunte'); };
   Object.keys(VISTAS).forEach(function (id) {
     L.registrarView(id, function () { configurar(); return VISTAS[id].apply(null, arguments); });
   });
@@ -7750,7 +6779,7 @@ window.LUZ_FIXOS = {"icones":{"livro":"\u003cpath d=\"M12 7v14\"/\u003e\u003cpat
   
 
   var embrulhar = function (no) { var caixa = d.createElement('div'); caixa.className = 'legado'; if (no) caixa.appendChild(no); return caixa; };
-  ['fe-e-inclusao', 'pergunte'].filter(function (rota) { return !VISTAS[rota]; }).forEach(function (rota) {
+  ['fe-e-inclusao', 'pergunte'].forEach(function (rota) {
     var antiga = L.obterView && L.obterView(rota);
     if (!antiga) return;
     L.registrarView(rota, function (sub, id) {
