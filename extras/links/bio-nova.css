@@ -78,9 +78,13 @@ a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0
 .porta__bt .ico { width: 24px; height: 24px; stroke-width: 2.4; transition: transform .18s var(--curva); }
 @media (hover: hover) { a.porta:hover .porta__bt .ico { transform: translateX(3px); } }
 .porta--kids .porta__bt { background: #DF1126; } /* o botão do Kids no vermelho da marca (4,9:1 com o branco) */
+html:not(.a11y-contraste) a.porta--kids:active .porta__bt { background: #BD0E20; } /* toque: 6,5:1 com o branco */
+@media (hover: hover) { html:not(.a11y-contraste) a.porta--kids:hover .porta__bt { background: #BD0E20; } }
 .porta__palco { position: absolute; z-index: 1; top: 30px; right: -8px; width: 140px; height: 186px; pointer-events: none; }
 .porta__palco .porta__ondas { left: 6px; top: 40px; width: 132px; height: 132px; }
-.porta--portal .o1, .porta--kids .o1 { fill: #C6D3F6; } .porta--portal .o2, .porta--kids .o2 { fill: #D9E2FA; } .porta--portal .o3, .porta--kids .o3 { fill: #E8EDFB; }
+.porta--portal .o1, .porta--kids .o1 { fill: #C6D3F6; } .porta--portal .o2 { fill: #D9E2FA; } .porta--portal .o3 { fill: #E8EDFB; }
+/* no Kids, o círculo é mais azul, para o contorno branco do passarinho aparecer */
+.porta--kids .o2 { fill: #B8CBFA; } .porta--kids .o3 { fill: #CBD9FF; }
 .porta__menino { position: absolute; right: 0; bottom: 0; width: 140px; height: auto; }
 /* o passarinho: na mesma caixa do menino (140 x 186), sempre inteiro (contain, sem corte nem filtro); o azul-claro é o
    fundo, atrás dele. Outra pose da pasta do Kids entra só trocando o arquivo no HTML (e o crédito, se for do 2º conjunto). */
