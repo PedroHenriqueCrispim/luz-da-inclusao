@@ -77,6 +77,7 @@ a.porta:active, summary.porta:active { transform: translateY(3px); box-shadow: 0
   border-radius: 16px; background: var(--azul); color: #FFFFFF; font-weight: 700; font-size: 1.125rem; line-height: 1.2; }
 .porta__bt .ico { width: 24px; height: 24px; stroke-width: 2.4; transition: transform .18s var(--curva); }
 @media (hover: hover) { a.porta:hover .porta__bt .ico { transform: translateX(3px); } }
+.porta--kids .porta__bt { background: #DF1126; } /* o botão do Kids no vermelho da marca (4,9:1 com o branco) */
 .porta__palco { position: absolute; z-index: 1; top: 30px; right: -8px; width: 140px; height: 186px; pointer-events: none; }
 .porta__palco .porta__ondas { left: 6px; top: 40px; width: 132px; height: 132px; }
 .porta--portal .o1, .porta--kids .o1 { fill: #C6D3F6; } .porta--portal .o2, .porta--kids .o2 { fill: #D9E2FA; } .porta--portal .o3, .porta--kids .o3 { fill: #E8EDFB; }
